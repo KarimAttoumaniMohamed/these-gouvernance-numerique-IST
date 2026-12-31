@@ -1,0 +1,61 @@
+meeting,year,dates,location,scope,onsite,online,total,source_url,source_locator,physical_venue,venue_africa,country_breakdown_available_in_extract
+65,2006,March 19-24,"Dallas, United States",unspecified,,,1264,https://datatracker.ietf.org/meeting/past,lines 686–688,True,0.0,False
+66,2006,July 9-14,"Montreal, Canada",unspecified,,,1257,https://datatracker.ietf.org/meeting/past,lines 676–678,True,0.0,False
+67,2006,November 5-10,"San Diego, United States",unspecified,,,1245,https://datatracker.ietf.org/meeting/past,lines 666–668,True,0.0,False
+68,2007,March 18-23,"Prague, Czechia",unspecified,,,1193,https://datatracker.ietf.org/meeting/past,lines 656–658,True,0.0,False
+69,2007,July 22-27,"Chicago, United States",unspecified,,,1175,https://datatracker.ietf.org/meeting/past,lines 647–649,True,0.0,False
+70,2007,December 2-7,"Vancouver, Canada",unspecified,,,1128,https://datatracker.ietf.org/meeting/past,lines 637–639,True,0.0,False
+71,2008,March 9-14,"Philadelphia, United States",unspecified,,,1174,https://datatracker.ietf.org/meeting/past,lines 627–629,True,0.0,False
+72,2008,July 27 - August 1,"Dublin, Ireland",unspecified,,,1181,https://datatracker.ietf.org/meeting/past,lines 617–619,True,0.0,False
+73,2008,November 16-21,"Minneapolis, United States",unspecified,,,962,https://datatracker.ietf.org/meeting/past,lines 608–610,True,0.0,False
+74,2009,March 22-27,"San Francisco, United States",unspecified,,,1185,https://datatracker.ietf.org/meeting/past,lines 598–600,True,0.0,False
+75,2009,July 26-31,"Stockholm, Sweden",unspecified,,,1124,https://datatracker.ietf.org/meeting/past,lines 588–590,True,0.0,False
+76,2009,November 8-13,"Hiroshima, Japan",unspecified,,,1152,https://datatracker.ietf.org/meeting/past,lines 578–580,True,0.0,False
+77,2010,March 21-26,"Anaheim, United States",unspecified,,,1248,https://datatracker.ietf.org/meeting/past,lines 571–573,True,0.0,False
+78,2010,July 25-30,"Maastricht, Netherlands",unspecified,,,1192,https://datatracker.ietf.org/meeting/past,lines 561–563,True,0.0,False
+79,2010,November 7-12,"Beijing, China",unspecified,,,1207,https://datatracker.ietf.org/meeting/past,lines 551–553,True,0.0,False
+80,2011,March 27 - April 1,"Prague, Czechia",unspecified,,,1231,https://datatracker.ietf.org/meeting/past,lines 542–544,True,0.0,False
+81,2011,July 24-29,"Quebec, Canada",unspecified,,,1127,https://datatracker.ietf.org/meeting/past,lines 532–534,True,0.0,False
+82,2011,November 13-18,"Taipei, Taiwan",unspecified,,,948,https://datatracker.ietf.org/meeting/past,lines 522–524,True,0.0,False
+83,2012,March 25-30,"Paris, France",unspecified,,,1395,https://datatracker.ietf.org/meeting/past,lines 512–514,True,0.0,False
+84,2012,July 29 - August 3,"Vancouver, BC, Canada",unspecified,,,1199,https://datatracker.ietf.org/meeting/past,lines 503–505,True,0.0,False
+85,2012,November 4-9,"Atlanta, GA, USA, United States",unspecified,,,1157,https://datatracker.ietf.org/meeting/past,lines 493–495,True,0.0,False
+86,2013,March 10-15,"Orlando, United States",unspecified,,,1115,https://datatracker.ietf.org/meeting/past,lines 483–485,True,0.0,False
+87,2013,July 28 - August 2,"Berlin, Germany",unspecified,,,1435,https://datatracker.ietf.org/meeting/past,lines 474–476,True,0.0,False
+88,2013,November 3-8,"Vancouver, Canada",unspecified,,,1189,https://datatracker.ietf.org/meeting/past,lines 464–466,True,0.0,False
+89,2014,March 2-7,"London, United Kingdom",unspecified,,,1400,https://datatracker.ietf.org/meeting/past,lines 454–456,True,0.0,False
+90,2014,July 20-25,"Toronto, Canada",unspecified,,,1237,https://datatracker.ietf.org/meeting/past,lines 445–447,True,0.0,False
+91,2014,November 9-14,"Honolulu, United States",hybrid,1109.0,361.0,1470,https://datatracker.ietf.org/meeting/past,lines 435–437,True,0.0,False
+92,2015,March 22-27,"Dallas, United States",hybrid,1221.0,421.0,1642,https://datatracker.ietf.org/meeting/past,lines 425–427,True,0.0,False
+93,2015,July 19-24,"Prague, Czechia",hybrid,1387.0,387.0,1774,https://datatracker.ietf.org/meeting/past,lines 416–418,True,0.0,False
+94,2015,November 1-6,"Yokohama, Japan",hybrid,1319.0,358.0,1677,https://datatracker.ietf.org/meeting/past,lines 406–408,True,0.0,False
+95,2016,April 3-8,"Buenos Aires, Argentina",hybrid,1043.0,614.0,1657,https://datatracker.ietf.org/meeting/past,lines 396–398,True,0.0,False
+96,2016,July 17-22,"Berlin, Germany",hybrid,1423.0,368.0,1791,https://datatracker.ietf.org/meeting/past,lines 387–389,True,0.0,False
+97,2016,November 13-18,"Seoul, South Korea",hybrid,1042.0,367.0,1409,https://datatracker.ietf.org/meeting/past,lines 377–379,True,0.0,False
+98,2017,March 26-31,"Chicago, United States",hybrid,1127.0,315.0,1442,https://datatracker.ietf.org/meeting/past,lines 368–370,True,0.0,False
+99,2017,July 16-21,"Prague, Czechia",hybrid,1230.0,506.0,1736,https://datatracker.ietf.org/meeting/past,lines 358–360,True,0.0,False
+100,2017,November 11-17,"Singapore, Singapore",hybrid,1018.0,468.0,1486,https://datatracker.ietf.org/meeting/past,lines 349–351,True,0.0,False
+101,2018,March 17-23,"London, United Kingdom",hybrid,1235.0,575.0,1810,https://datatracker.ietf.org/meeting/past,lines 339–341,True,0.0,False
+102,2018,July 14-20,"Montreal, Canada",hybrid,1078.0,547.0,1625,https://datatracker.ietf.org/meeting/past,lines 330–332,True,0.0,False
+103,2018,November 3-9,"Bangkok, Thailand",hybrid,879.0,521.0,1400,https://datatracker.ietf.org/meeting/past,lines 320–322,True,0.0,False
+104,2019,March 23-29,"Prague, Czechia",hybrid,1213.0,864.0,2077,https://datatracker.ietf.org/meeting/past,lines 311–313,True,0.0,False
+105,2019,July 20-26,"Montreal, Canada",hybrid,1103.0,861.0,1964,https://datatracker.ietf.org/meeting/past,lines 301–303,True,0.0,False
+106,2019,November 16-22,"Singapore, Singapore",hybrid,1004.0,607.0,1611,https://datatracker.ietf.org/meeting/past,lines 292–294,True,0.0,False
+107,2020,March 23-27,"Virtual, Canada",online,0.0,701.0,701,https://datatracker.ietf.org/meeting/past,lines 282–284,False,,False
+108,2020,July 27-31,"Online, Spain",online,0.0,1102.0,1102,https://datatracker.ietf.org/meeting/past,lines 273–275,False,,False
+109,2020,November 16-20,"Online, Thailand",online,0.0,1061.0,1061,https://datatracker.ietf.org/meeting/past,lines 263–265,False,,False
+110,2021,March 8-12,"Online, Czechia",online,0.0,1327.0,1327,https://datatracker.ietf.org/meeting/past,lines 253–255,False,,False
+111,2021,July 26-30,"Online, United States",online,0.0,1409.0,1409,https://datatracker.ietf.org/meeting/past,lines 244–246,False,,False
+112,2021,November 8-12,"Online, Spain",online,0.0,1344.0,1344,https://datatracker.ietf.org/meeting/past,lines 234–236,False,,False
+113,2022,March 19-25,"Vienna, Austria",hybrid,314.0,976.0,1290,https://datatracker.ietf.org/meeting/past,lines 224–226,True,0.0,False
+114,2022,July 23-29,"Philadelphia, United States",hybrid,618.0,679.0,1297,https://datatracker.ietf.org/meeting/past,lines 215–217,True,0.0,False
+115,2022,November 5-11,"London, United Kingdom",hybrid,849.0,666.0,1515,https://datatracker.ietf.org/meeting/past,lines 205–207,True,0.0,False
+116,2023,March 25-31,"Yokohama, Japan",hybrid,993.0,586.0,1579,https://datatracker.ietf.org/meeting/past,lines 196–198,True,0.0,False
+117,2023,July 22-28,"San Francisco, United States",hybrid,890.0,544.0,1434,https://datatracker.ietf.org/meeting/past,lines 186–188,True,0.0,False
+118,2023,November 4-10,"Prague, Czechia",hybrid,1049.0,588.0,1637,https://datatracker.ietf.org/meeting/past,lines 179–181,True,0.0,False
+119,2024,March 16-22,"Brisbane, Australia",hybrid,674.0,597.0,1271,https://datatracker.ietf.org/meeting/past,lines 169–171,True,0.0,False
+120,2024,July 20-26,"Vancouver, Canada",hybrid,813.0,571.0,1384,https://datatracker.ietf.org/meeting/past,lines 160–162,True,0.0,False
+121,2024,November 2-8,"Dublin, Ireland",hybrid,982.0,501.0,1483,https://datatracker.ietf.org/meeting/past,lines 150–152,True,0.0,False
+122,2025,March 15-21,"Bangkok, Thailand",hybrid,752.0,545.0,1297,https://datatracker.ietf.org/meeting/past,lines 141–143,True,0.0,False
+123,2025,July 19-25,"Madrid, Spain",hybrid,1089.0,543.0,1632,https://datatracker.ietf.org/meeting/past,lines 131–133,True,0.0,False
+124,2025,November 1-7,"Montreal, Canada",hybrid,942.0,683.0,1625,https://datatracker.ietf.org/meeting/past,lines 122–124,True,0.0,False

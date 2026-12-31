@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Simulateur I-S-T</title>
+<meta name="description" content="Simulateur interactif des modèles de la thèse de Karim Attoumani Mohamed sur la gouvernance du numérique (I-S-T, DTI, énergie de l'IA, DSGM).">
+<style>[hidden]{display:none!important} body{margin:0}</style>
+<style>
+/* Layout : bandeau titre, onglets par chapitre, colonne de réglages à gauche et résultats à droite (empilés sur téléphone) */
+:root {
+  --bg: #f6f7f6; --surface: #fcfcfb; --raised: #ffffff; --line: #dfe3e1; --line-strong: #c3cac7;
+  --fg: #141816; --fg-2: #4d5652; --fg-3: #737c78;
+  --accent: #0f6a64; --accent-soft: #e2efed; --accent-fg: #ffffff;
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --s4: #eda100; --s5: #e87ba4; --s6: #008300;
+  --good: #0ca30c; --warn: #fab219; --serious: #ec835a; --crit: #d03b3b;
+  --band: rgba(27,175,122,.10); --grid: #e7ebe9;
+  --f-display: "IBM Plex Sans Condensed", "Arial Narrow", system-ui, sans-serif;
+  --f-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121614; --surface: #1a1a19; --raised: #20231f; --line: #2e3431; --line-strong: #434b47;
+  --fg: #eef1ef; --fg-2: #b9c1bd; --fg-3: #8d9692;
+  --accent: #4fb8ae; --accent-soft: #19302d; --accent-fg: #0b1513;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; --s5: #d55181; --s6: #008300;
+  --band: rgba(25,158,112,.16); --grid: #272c29; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121614; --surface: #1a1a19; --raised: #20231f; --line: #2e3431; --line-strong: #434b47;
+  --fg: #eef1ef; --fg-2: #b9c1bd; --fg-3: #8d9692;
+  --accent: #4fb8ae; --accent-soft: #19302d; --accent-fg: #0b1513;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; --s5: #d55181; --s6: #008300;
+  --band: rgba(25,158,112,.16); --grid: #272c29; color-scheme: dark }
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--fg); font: 14px/1.5 var(--f-body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 20px 48px }
+.wrap { max-width: 1280px; margin: 0 auto; display: grid; gap: 18px }
+h1, h2, h3 { font-family: var(--f-display); font-weight: 600; text-wrap: balance; margin: 0; letter-spacing: .005em }
+h1 { font-size: 1.9rem; line-height: 1.1 }
+h2 { font-size: 1.25rem }
+h3 { font-size: .95rem; font-weight: 500; color: var(--fg-2) }
+p { margin: 0 }
+.lede { color: var(--fg-2); max-width: 70ch }
+.eyebrow { font: 500 .72rem/1 var(--f-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--accent) }
+header.top { display: grid; gap: 8px; padding-bottom: 4px }
+.meta { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: .8rem; color: var(--fg-3) }
+.meta a { color: var(--accent) }
+nav.tabs { display: flex; gap: 4px; flex-wrap: wrap; border-bottom: 1px solid var(--line) }
+nav.tabs button { font: 500 .9rem var(--f-body); background: none; border: 0; color: var(--fg-2); padding: 10px 14px 9px; border-bottom: 2px solid transparent; cursor: pointer; display: grid; text-align: left; gap: 1px }
+nav.tabs button small { font: .7rem var(--f-mono); color: var(--fg-3) }
+nav.tabs button[aria-selected="true"] { color: var(--fg); border-bottom-color: var(--accent) }
+nav.tabs button:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.panel { display: grid; grid-template-columns: minmax(280px, 340px) minmax(0, 1fr); gap: 18px; align-items: start }
+@media (max-width: 900px) { .panel { grid-template-columns: minmax(0, 1fr) } }
+.controls { display: grid; gap: 14px; position: sticky; top: env(safe-area-inset-top, 0px); max-height: calc(100vh - 20px); overflow: auto; padding-right: 4px }
+@media (max-width: 900px) { .controls { position: static; max-height: none; overflow: visible } }
+.box { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 14px; display: grid; gap: 10px; min-width: 0 }
+.results { display: grid; gap: 14px; min-width: 0 }
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center }
+.grow { flex: 1 1 auto }
+label.f { display: grid; grid-template-columns: minmax(0,1fr) 76px; align-items: center; gap: 2px 8px; font-size: .82rem; color: var(--fg-2) }
+label.f input[type=range] { grid-column: 1 / -1; width: 100%; accent-color: var(--accent); margin: 0 }
+label.f input[type=number] { width: 76px }
+input[type=number], select, input[type=text] { font: 13px var(--f-mono); color: var(--fg); background: var(--raised); border: 1px solid var(--line-strong); border-radius: 4px; padding: 4px 6px; min-width: 0 }
+input[type=text] { font-family: var(--f-body) }
+.grid2 { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px 12px }
+.grid3 { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 8px 10px }
+.btn { font: 500 .82rem var(--f-body); border: 1px solid var(--line-strong); background: var(--raised); color: var(--fg); border-radius: 4px; padding: 6px 10px; cursor: pointer }
+.btn:hover { border-color: var(--accent) }
+.btn.primary { background: var(--accent); color: var(--accent-fg); border-color: var(--accent) }
+.btn.ghost { border-color: transparent; background: none; color: var(--fg-2); padding: 4px 6px }
+.chk { display: inline-flex; gap: 6px; align-items: center; font-size: .82rem; color: var(--fg-2) }
+.chk input { accent-color: var(--accent) }
+details > summary { cursor: pointer; font-weight: 500; font-size: .85rem; color: var(--fg); list-style: none; display: flex; justify-content: space-between }
+details > summary::after { content: "+"; font-family: var(--f-mono); color: var(--fg-3) }
+details[open] > summary::after { content: "−" }
+.note { font-size: .78rem; color: var(--fg-3); line-height: 1.45 }
+.scard { border: 1px solid var(--line); border-radius: 6px; padding: 10px; display: grid; gap: 8px; background: var(--raised) }
+.scard .head { display: flex; gap: 8px; align-items: center }
+.key { width: 18px; height: 3px; border-radius: 2px; flex: none }
+.scard input[type=text] { flex: 1 1 auto; font-weight: 500 }
+.mini { display: grid; grid-template-columns: auto repeat(3, minmax(0,1fr)); gap: 4px 6px; align-items: center; font-size: .75rem; color: var(--fg-3) }
+.mini input { width: 100%; font-size: 12px; padding: 3px 4px }
+.mini span.h { font: 500 .68rem var(--f-mono); text-transform: uppercase; letter-spacing: .05em }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px }
+.kpi { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 12px; display: grid; gap: 4px; align-content: start }
+.kpi .name { display: flex; gap: 8px; align-items: center; font-size: .82rem; color: var(--fg-2) }
+.kpi .val { font: 500 1.6rem/1.1 var(--f-mono); font-variant-numeric: tabular-nums }
+.kpi .sub { font-size: .76rem; color: var(--fg-3) }
+.pill { display: inline-flex; gap: 6px; align-items: center; font-size: .72rem; font-weight: 500; padding: 2px 8px 2px 6px; border-radius: 99px; border: 1px solid var(--line-strong); color: var(--fg); width: fit-content }
+.pill::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--dot, var(--fg-3)) }
+.pill.good { --dot: var(--good) } .pill.warn { --dot: var(--warn) } .pill.serious { --dot: var(--serious) } .pill.crit { --dot: var(--crit) }
+.charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px }
+.chart { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px 6px; display: grid; gap: 4px; min-width: 0; position: relative }
+.chart .ttl { display: flex; justify-content: space-between; gap: 8px; align-items: baseline }
+.chart .ttl b { font: 600 .9rem var(--f-display) }
+.chart .ttl span { font: .72rem var(--f-mono); color: var(--fg-3) }
+.chart svg { max-width: 100%; display: block; overflow: visible; touch-action: pan-y }
+.chart.wide { grid-column: 1 / -1 }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .78rem; color: var(--fg-2) }
+.legend span { display: inline-flex; gap: 6px; align-items: center }
+.tip { position: absolute; pointer-events: none; background: var(--raised); border: 1px solid var(--line-strong); border-radius: 4px; padding: 6px 8px; font-size: .75rem; box-shadow: 0 2px 8px rgba(0,0,0,.12); z-index: 5; min-width: 120px; display: grid; gap: 2px }
+.tip .t { color: var(--fg-3); font-family: var(--f-mono) }
+.tip .r { display: grid; grid-template-columns: 14px auto minmax(0,1fr); gap: 6px; align-items: center }
+.tip .r b { font: 500 .8rem var(--f-mono) }
+.tip .r i { font-style: normal; color: var(--fg-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.tablewrap { overflow-x: auto }
+table { border-collapse: collapse; width: 100%; font-size: .8rem; font-variant-numeric: tabular-nums }
+th, td { text-align: right; padding: 5px 8px; border-bottom: 1px solid var(--line); white-space: nowrap }
+th:first-child, td:first-child { text-align: left }
+th { font: 500 .72rem var(--f-mono); letter-spacing: .02em; color: var(--fg-3) }
+td.num { font-family: var(--f-mono) }
+.eq { font: .8rem var(--f-mono); color: var(--fg-2); background: var(--accent-soft); border-radius: 4px; padding: 8px 10px; overflow-x: auto; white-space: pre }
+.status { font-size: .8rem; color: var(--fg-2) }
+section[hidden] { display: none }
+@media (prefers-reduced-motion: no-preference) { .chart svg path.ln { transition: d .2s } }
+.controls > *, .box > *, #g-scen, #g-scen > * { min-width: 0 }
+.controls, .box, .scard, #g-scen { grid-template-columns: minmax(0, 1fr) }
+.row > select { min-width: 0; max-width: 100%; flex: 0 1 auto }
+.scard input[type=text] { width: 0 }
+label.f.stack { grid-template-columns: minmax(0, 1fr) }
+#s-pi label.f { grid-template-columns: minmax(0, 1fr); align-content: end } #s-pi label.f input { width: 100% }
+#via-tab th, #via-tab td { white-space: normal; text-align: left; vertical-align: top }
+</style>
+</head>
+<body>
+
+
+<div class="wrap">
+  <header class="top">
+    <span class="eyebrow">Thèse de doctorat · Université de Toamasina · 2026</span>
+    <h1>Simulateur I-S-T</h1>
+    <p class="lede">Les modèles de la thèse, recalculés dans le navigateur à partir des équations du dépôt : choisissez les paramètres, composez des scénarios et comparez les trajectoires. Les valeurs par défaut sont celles du manuscrit.</p>
+    <div class="meta"><span>Code de référence : <a href="https://github.com/KarimAttoumaniMohamed/these-gouvernance-numerique-IST" target="_blank" rel="noopener">these-gouvernance-numerique-IST</a> v3.2.0</span><span>DOI <a href="https://doi.org/10.5281/zenodo.20242474" target="_blank" rel="noopener">10.5281/zenodo.20242474</a></span><span>Simulation exploratoire : paramètres fixés par hypothèse, non estimés sur données</span></div>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" id="tab-g" aria-controls="p-g" aria-selected="true">Gouvernance G(t)<small>Chapitre 6</small></button>
+    <button role="tab" id="tab-dti" aria-controls="p-dti" aria-selected="false">Confiance · DTI<small>Chapitre 5</small></button>
+    <button role="tab" id="tab-e" aria-controls="p-e" aria-selected="false">Énergie de l'IA<small>Chapitre 4</small></button>
+    <button role="tab" id="tab-d" aria-controls="p-d" aria-selected="false">Participation · DSGM<small>Chapitre 3</small></button>
+  </nav>
+
+  <!-- ===================== G(t) ===================== -->
+  <section id="p-g" role="tabpanel" aria-labelledby="tab-g">
+    <div class="panel">
+      <aside class="controls">
+        <div class="box">
+          <div class="row"><h2 class="grow">Scénarios</h2>
+            <select id="g-preset" aria-label="Jeu de scénarios">
+              <option value="com" selected>Comores (§ 6.3)</option>
+              <option value="four">Quatre scénarios (§ 6.1)</option>
+            </select></div>
+          <label class="f">Horizon (périodes)<input type="number" id="g-T" min="5" max="60" step="1" value="25"></label>
+          <div id="g-scen" style="display:grid;gap:8px"></div>
+          <div class="row"><button class="btn" id="g-add">Ajouter un scénario</button><span class="note">4 au maximum</span></div>
+          <p class="note">A<sub>t</sub> = min(plafond ; A₀ + pente·t) ; X<sub>t</sub> = max(plancher ; X₀ + pente·t). Leviers : π politiques d'inclusion, ν investissements et architectures frugales, M audit et transparence.</p>
+        </div>
+        <div class="box">
+          <details id="g-params-d"><summary>Paramètres du modèle (21)</summary>
+            <div style="display:grid;gap:8px;margin-top:10px">
+              <div class="grid3" id="g-params"></div>
+              <div class="row"><button class="btn ghost" id="g-reset">Rétablir les valeurs de la thèse</button></div>
+            </div>
+          </details>
+        </div>
+        <div class="box">
+          <h2>Robustesse</h2>
+          <p class="note">Tirages simultanés de tous les paramètres dans ±x % de leur valeur (cf. § 6.1.8 : 2 000 tirages à ±50 %).</p>
+          <div class="grid2">
+            <label class="f">Amplitude ±%<input type="number" id="mc-amp" min="5" max="90" step="5" value="50"></label>
+            <label class="f">Tirages<input type="number" id="mc-n" min="100" max="5000" step="100" value="2000"></label>
+          </div>
+          <button class="btn primary" id="mc-run">Lancer les tirages</button>
+          <div id="mc-out" class="status"></div>
+        </div>
+      </aside>
+      <div class="results">
+        <div class="kpis" id="g-kpis"></div>
+        <div class="charts" id="g-charts"></div>
+        <div class="box">
+          <h2>Région de viabilité K</h2>
+          <p class="note">K : I ≥ 0,40, S ≥ 0,45 et T ≥ 0,50 (§ 6.2.3). Ces seuils sont des objectifs normatifs, fixés par le décideur. Les quatre conditions sont évaluées avec les coefficients affichés, pour les valeurs maximales de A et de X sur l'horizon. Réunies, elles garantissent qu'aucun état de K n'en sort ; une trajectoire isolée peut rester dans K sans les satisfaire toutes.</p>
+          <div class="tablewrap"><table id="via-tab"></table></div>
+        </div>
+        <div class="box">
+          <div class="row"><h2 class="grow">Leviers : plan factoriel</h2>
+            <select id="lev-sc" aria-label="Scénario de base"></select></div>
+          <p class="note">Gain de G final par rapport au même scénario sans levier, pour chacune des 8 combinaisons (cf. § 6.1.8).</p>
+          <div class="tablewrap"><table id="lev-tab"></table></div>
+        </div>
+        <div class="box">
+          <div class="row"><h2 class="grow">Trajectoires (tableau)</h2><button class="btn" id="g-copy">Copier en CSV</button></div>
+          <div class="tablewrap" style="max-height:320px;overflow:auto"><table id="g-tab"></table></div>
+        </div>
+        <div class="box"><h3>Équations simulées</h3>
+<div class="eq">R(t) = r₁·A·I·(1−S) + r₂·(1−T)·X + r₃·A·X                          (2.3)
+G(t) = α·I^γ + β·S^δ + χ·T^θ − φ·R                                 (2.4)
+I(t+1) = I + c_TI·T + c_SI·max(0 ; S_c − S) + π·c_π                (6.1)
+S(t+1) = S + c_AS·A + ν·c_ν                                        (6.2)
+T(t+1) = T·e^(−κ·max(0 ; R − Rc)) + c_ST·S(t+1) + M·c_M + c_XT·X   (6.3)
+chaque variable est ramenée dans [0 ; 1] après sa mise à jour</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DTI ===================== -->
+  <section id="p-dti" role="tabpanel" aria-labelledby="tab-dti" hidden>
+    <div class="panel">
+      <aside class="controls">
+        <div class="box">
+          <div class="row"><h2 class="grow">Profil</h2>
+            <select id="d-preset" aria-label="Profil prédéfini">
+              <option value="com">Comores 2025-2026</option>
+              <option value="A">Scénario A (risque élevé)</option>
+              <option value="B">Scénario B (mature)</option>
+            </select></div>
+          <h3>Facteurs de confiance S<sub>i</sub></h3><div id="d-S" style="display:grid;gap:8px"></div>
+          <h3>Facteurs de risque R<sub>j</sub></h3><div id="d-R" style="display:grid;gap:8px"></div>
+        </div>
+        <div class="box">
+          <details><summary>Interactions λ<sub>jk</sub> et paramètres</summary>
+            <div style="display:grid;gap:8px;margin-top:10px">
+              <div class="grid2" id="d-lam"></div>
+              <div class="grid2" id="d-par"></div>
+            </div>
+          </details>
+        </div>
+      </aside>
+      <div class="results">
+        <div class="kpis" id="d-kpis"></div>
+        <div class="charts" id="d-charts"></div>
+        <div class="box"><h3>Décomposition (équations 5.2 et 5.3)</h3><div class="tablewrap"><table id="d-tab"></table></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Énergie ===================== -->
+  <section id="p-e" role="tabpanel" aria-labelledby="tab-e" hidden>
+    <div class="panel">
+      <aside class="controls">
+        <div class="box">
+          <h2>Hypothèses 2030</h2>
+          <label class="f">Utilisateurs (millions)<input type="number" id="e-users" min="10" max="1500" step="10" value="600"></label>
+          <label class="f">Taux d'adoption de l'IA (%)<input type="range" id="e-adopt-r" min="1" max="100" step="1" value="50"><input type="number" id="e-adopt" min="1" max="100" step="1" value="50"></label>
+          <label class="f">Requêtes par utilisateur et par jour<input type="range" id="e-req-r" min="1" max="200" step="1" value="30"><input type="number" id="e-req" min="1" max="200" step="1" value="30"></label>
+          <label class="f">Coefficient d'orchestration λ<input type="range" id="e-lam-r" min="1" max="100" step="1" value="1"><input type="number" id="e-lam" min="1" max="100" step="1" value="1"></label>
+          <p class="note">λ multiplie les requêtes effectives (Q' = Q·λ, § 4.2.4). Le Tableau 4.I est calculé avec λ = 1.</p>
+        </div>
+        <div class="box">
+          <details><summary>Intensités par requête</summary>
+            <div class="grid2" style="margin-top:10px">
+              <label class="f">Basse min (Wh)<input type="number" id="e-l0" step="0.01" value="0.24"></label>
+              <label class="f">Basse max (Wh)<input type="number" id="e-l1" step="0.01" value="0.30"></label>
+              <label class="f">Haute min (Wh)<input type="number" id="e-h0" step="0.1" value="2.9"></label>
+              <label class="f">Haute max (Wh)<input type="number" id="e-h1" step="0.1" value="5.0"></label>
+              <label class="f">Données min (Mo)<input type="number" id="e-m0" step="0.5" value="2"></label>
+              <label class="f">Données max (Mo)<input type="number" id="e-m1" step="0.5" value="5"></label>
+              <label class="f">kgCO₂e par kWh<input type="number" id="e-ci" step="0.01" value="0.456"></label>
+              <label class="f">Production (TWh/an)<input type="number" id="e-prod" step="5" value="965"></label>
+            </div>
+            <p class="note" style="margin-top:8px">Hypothèse basse : mesures publiées en 2025 (Epoch AI ; Google). Haute : estimations publiées en 2023. Production africaine 2024 : Ember (2026).</p>
+          </details>
+        </div>
+      </aside>
+      <div class="results">
+        <div class="kpis" id="e-kpis"></div>
+        <div class="charts" id="e-charts"></div>
+        <div class="box"><h3>Profils du Tableau 4.I (λ = 1)</h3><div class="tablewrap"><table id="e-tab"></table></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DSGM ===================== -->
+  <section id="p-d" role="tabpanel" aria-labelledby="tab-d" hidden>
+    <div class="panel">
+      <aside class="controls">
+        <div class="box">
+          <h2>Politique d'inclusion</h2>
+          <label class="f stack">Scénario<select id="s-mode"><option value="none">Référence (sans intervention)</option><option value="moderate" selected>Intervention modérée</option><option value="aggressive">Intervention forte</option></select></label>
+          <label class="f">Activation à t =<input type="number" id="s-tact" min="0" max="40" step="1" value="6"></label>
+          <label class="f">Horizon (périodes)<input type="number" id="s-T" min="5" max="60" step="1" value="20"></label>
+          <h3>Intensité π<sub>i</sub> par acteur</h3>
+          <div class="grid2" id="s-pi"></div>
+        </div>
+        <div class="box">
+          <details><summary>Paramètres DSGM</summary>
+            <div class="grid2" id="s-par" style="margin-top:10px"></div>
+          </details>
+          <p class="note">P<sub>i</sub>(t+1) = α·P<sub>i</sub> + β·S<sub>i</sub> − γ·(O<sub>i</sub> + μ·I) + δ·π<sub>i</sub>, borné dans [0,05 ; 0,95] (éq. 3.2). Activation par défaut : t = 6 (modérée), t = 5 (forte).</p>
+          <p class="note"><b>Lecture.</b> Paramètres posés, non estimés : ces courbes illustrent un mécanisme, elles ne prévoient rien. Les plateaux à 0,05 et 0,95 viennent des bornes du code. Les poids d'influence W n'entrent pas dans cette équation. Le R² = 0,82 de Karim &amp; Velo (2025a) n'est pas reproduit (§ 3.3.4).</p>
+        </div>
+      </aside>
+      <div class="results">
+        <div class="kpis" id="s-kpis"></div>
+        <div class="charts" id="s-charts"></div>
+      </div>
+    </div>
+  </section>
+  <p class="note">Les calculs sont comparés à ceux du code Python du dépôt par le test <code>test_concordance.py</code> (repères : Comores, G final −0,205 en statu quo et 0,654 en gouvernance équilibrée ; DTI des Comores −0,908). Simulateur autonome : il ne charge aucune ressource externe et n'envoie aucune donnée. Les tirages de robustesse utilisent un générateur différent de celui de Python : les proportions sont proches, pas identiques.</p>
+</div>
+
+<script>
+/* ======================= Modèles (portage des scripts Python du dépôt) ======================= */
+const IST = (() => {
+  const clip = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+  const GDEF = { alpha: 0.35, beta: 0.35, chi: 0.30, gamma: 1.15, delta: 1.55, theta: 1.35,
+    r1: 0.40, r2: 0.35, r3: 0.25, phi: 0.50, Rc: 0.62, kappa: 7.0,
+    c_T_to_I: 0.08, c_S_to_I: -0.10, c_pi: 0.05, c_A_to_S: -0.12, c_inv_S: 0.06,
+    c_S_to_T: 0.09, c_M_to_T: 0.07, c_X_to_T: -0.08, S_critical: 0.40 };
+  function runG(sc, p, T) {
+    let I = sc.I0, S = sc.S0, Tt = sc.T0;
+    const h = { I: [], S: [], T: [], R: [], G: [], A: [], X: [] };
+    for (let t = 0; t < T; t++) {
+      const A = sc.A[Math.min(t, sc.A.length - 1)], X = sc.X[Math.min(t, sc.X.length - 1)];
+      const R = p.r1 * A * I * (1 - S) + p.r2 * (1 - Tt) * X + p.r3 * A * X;
+      const G = p.alpha * I ** p.gamma + p.beta * S ** p.delta + p.chi * Tt ** p.theta - p.phi * R;
+      h.I.push(I); h.S.push(S); h.T.push(Tt); h.R.push(R); h.G.push(G); h.A.push(A); h.X.push(X);
+      const dI = p.c_T_to_I * Tt + p.c_S_to_I * Math.max(0, p.S_critical - S) + (sc.pi ? p.c_pi : 0);
+      const Sn = clip(S + p.c_A_to_S * A + (sc.inv ? p.c_inv_S : 0));
+      const Td = Tt * Math.exp(-p.kappa * Math.max(0, R - p.Rc));
+      const Tn = clip(Td + p.c_S_to_T * Sn + (sc.M ? p.c_M_to_T : 0) + p.c_X_to_T * X);
+      I = clip(I + dI); S = Sn; Tt = Tn;
+    }
+    return h;
+  }
+  /* Région de viabilité K (thèse, § 6.2.3) : conditions au pire point de K, puis lecture de la trajectoire */
+  const K = { I: 0.40, S: 0.45, T: 0.50 };
+  function viability(sc, p, h) {
+    const Am = Math.max(...sc.A), Xm = Math.max(...sc.X), e = 1e-12;
+    const S = p.c_A_to_S * Am + (sc.inv ? p.c_inv_S : 0) >= -e;
+    const T = p.c_S_to_T * K.S + (sc.M ? p.c_M_to_T : 0) + p.c_X_to_T * Xm >= -e;
+    const I = p.c_T_to_I * K.T + p.c_S_to_I * Math.max(0, p.S_critical - K.S) + (sc.pi ? p.c_pi : 0) >= -e;
+    const R = p.r1 * Am * (1 - K.S) + p.r2 * (1 - K.T) * Xm + p.r3 * Am * Xm <= p.Rc + e;
+    const inK = h.I.map((_, t) => h.I[t] >= K.I - e && h.S[t] >= K.S - e && h.T[t] >= K.T - e);
+    const first = inK.indexOf(true), out = first < 0 ? -1 : inK.indexOf(false, first);
+    const path = first < 0 ? "n'atteint pas K" : (first === 0 ? 'part de K' : `entre dans K à t = ${first}`) + (out < 0 ? ` et y reste jusqu'à t = ${h.I.length - 1}` : `, en sort à t = ${out}`);
+    return { S, T, I, R, all: S && T && I && R, first, out, path };
+  }
+  const profile = (v0, slope, bound, T, isCap) =>
+    Array.from({ length: T }, (_, t) => isCap ? Math.min(bound, v0 + slope * t) : Math.max(bound, v0 + slope * t));
+  function dti(S, R, pairs, g = 1.15, d = 1.55, k = 7.0, Rc = 0.62) {
+    const Sb = S.reduce((a, b) => a + b, 0) / S.length, Rb = R.reduce((a, b) => a + b, 0) / R.length;
+    const L = pairs.reduce((a, [l, j, m]) => a + l * R[j] * R[m], 0), Ls = pairs.reduce((a, [l]) => a + l, 0);
+    const rho = (Rb ** d + L) / (1 + Ls), T = Sb ** g - rho, f = Math.exp(-k * Math.max(0, Rb - Rc));
+    const D = -1 + (1 + T) * f;
+    return { Sb, Rb, Sg: Sb ** g, Rd: Rb ** d, L, Ls, rho, T, f, DTI: D, tau: (1 + D) / 2 };
+  }
+  function energy(o) {
+    const n = o.users * o.adoption * o.req * o.lambda;
+    const gwh = n * o.wh / 1e9, pb = n * o.mb / 1e9, prodDay = o.prodTWh * 1e3 / 365;
+    return { n, gwh, share: 100 * gwh / prodDay, pb, mt: gwh * 365 * 1e6 * o.ci / 1e9, prodDay };
+  }
+  const DSGM_DEF = { a: 0.90, b: 0.15, g: 0.30, d: 0.40, mu: 0.10 };
+  const ACTORS = ['États', 'Secteur privé', 'Société civile', 'Communauté technique', 'Utilisateurs finaux', 'Organisations internationales'];
+  const DSGM_INIT = { P: [0.40, 0.35, 0.20, 0.28, 0.10, 0.35], w: [1.0, 1.0, 1.2, 1.1, 1.3, 1.0],
+    O: [0.10, 0.10, 0.42, 0.32, 0.52, 0.20], S: [0.80, 0.70, 0.30, 0.52, 0.20, 0.60] };
+  const POLICIES = { none: [0, 0, 0, 0, 0, 0], moderate: [0, 0, 0.30, 0.20, 0.40, 0.10], aggressive: [0, 0, 0.55, 0.40, 0.75, 0.20] };
+  /* renvoie les états t = 0..T (T transitions) ; H est divisée par ln(n) */
+  function dsgm(p, init, pi, tAct, T) {
+    let P = init.P.slice(); const out = [];
+    for (let t = 0; t <= T; t++) {
+      const mx = Math.max(...P), sum = P.reduce((a, b) => a + b, 0);
+      const I = P.reduce((a, x, i) => a + (x / mx) * init.w[i], 0) / P.length;
+      const H = -P.reduce((a, x) => a + (x / sum) * Math.log(x / sum), 0) / Math.log(P.length);
+      out.push({ P: P.slice(), I, H });
+      const act = t >= tAct;
+      P = P.map((x, i) => clip(p.a * x + p.b * init.S[i] - p.g * (init.O[i] + p.mu * I) + p.d * (act ? pi[i] : 0), 0.05, 0.95));
+    }
+    return out;
+  }
+  function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed);
+    t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  return { GDEF, runG, K, viability, profile, dti, energy, DSGM_DEF, ACTORS, DSGM_INIT, POLICIES, dsgm, rng, clip };
+})();
+
+/* ======================= Utilitaires ======================= */
+const $ = s => document.querySelector(s);
+const el = (tag, attrs = {}, ...kids) => { const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) { if (k === 'class') e.className = v; else if (k === 'text') e.textContent = v; else e.setAttribute(k, v); }
+  kids.forEach(k => e.append(k)); return e; };
+const nf = (x, d = 3) => Number.isFinite(x) ? x.toLocaleString('fr-FR', { minimumFractionDigits: d, maximumFractionDigits: d }) : '—';
+const cssv = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const SLOTS = ['--s1', '--s2', '--s3', '--s4', '--s5', '--s6'];
+const NS = 'http://www.w3.org/2000/svg';
+const sv = (tag, attrs = {}) => { const e = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v); return e; };
+
+/* Graphique en lignes SVG : axe unique, réticule et info-bulle listant toutes les séries */
+function lineChart(host, o) {
+  host.textContent = '';
+  const W = Math.max(260, Math.floor(host.clientWidth - 24)), H = o.h || 200, m = { l: 46, r: 12, t: 12, b: 30 };
+  const ttl = el('div', { class: 'ttl' }, el('b', { text: o.title }), el('span', { text: o.unit || '' }));
+  host.append(ttl);
+  const svg = sv('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H, role: 'img', 'aria-label': o.title });
+  host.append(svg);
+  const xs = o.x, n = xs.length;
+  const all = o.series.flatMap(s => s.values).filter(Number.isFinite);
+  let lo = o.yMin ?? Math.min(...all, ...(o.refs || []).map(r => r.y)), hi = o.yMax ?? Math.max(...all, ...(o.refs || []).map(r => r.y));
+  if (o.log) { lo = Math.log10(Math.max(lo, 1e-6)); hi = Math.log10(hi); lo = Math.floor(lo); hi = Math.ceil(hi); }
+  else { if (hi - lo < 1e-9) { hi += 0.5; lo -= 0.5; } const pad = (hi - lo) * 0.06; if (o.yMin === undefined) lo -= pad; if (o.yMax === undefined) hi += pad; }
+  const X = i => m.l + (W - m.l - m.r) * (n === 1 ? 0 : (xs[i] - xs[0]) / (xs[n - 1] - xs[0]));
+  const Y = v => { const u = o.log ? Math.log10(Math.max(v, 1e-6)) : v; return m.t + (H - m.t - m.b) * (1 - (u - lo) / (hi - lo)); };
+  const ink = cssv('--fg-3'), grid = cssv('--grid');
+  // ticks
+  let ticks = [];
+  if (o.log) for (let e = lo; e <= hi; e++) ticks.push(10 ** e);
+  else { const step = niceStep((hi - lo) / 4); for (let v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) ticks.push(+v.toFixed(10)); }
+  ticks.forEach(v => { const y = Y(v);
+    svg.append(sv('line', { x1: m.l, x2: W - m.r, y1: y, y2: y, stroke: grid, 'stroke-width': 1 }));
+    const tx = sv('text', { x: m.l - 6, y: y + 3.5, 'text-anchor': 'end', 'font-size': 10.5, fill: ink, 'font-family': 'IBM Plex Mono, monospace' });
+    tx.textContent = o.log ? fmtLog(v) : nf(v, Math.abs(v) < 10 && v % 1 ? (Math.abs(v * 10 % 1) > 1e-9 ? 2 : 1) : 0); svg.append(tx); });
+  const xt = niceStep((xs[n - 1] - xs[0]) / 5) || 1;
+  for (let v = Math.ceil(xs[0] / xt) * xt; v <= xs[n - 1]; v += xt) { const i = xs.indexOf(v); if (i < 0) continue;
+    const tx = sv('text', { x: X(i), y: H - 10, 'text-anchor': 'middle', 'font-size': 10.5, fill: ink, 'font-family': 'IBM Plex Mono, monospace' }); tx.textContent = nf(v, 0); svg.append(tx); }
+  if (o.xLabel) { const tx = sv('text', { x: W - m.r, y: H - 0, 'text-anchor': 'end', 'font-size': 10, fill: ink }); tx.textContent = o.xLabel; svg.append(tx); }
+  if (o.band) { const [a, b] = o.band; svg.append(sv('rect', { x: m.l, width: W - m.l - m.r, y: Y(b), height: Math.max(0, Y(a) - Y(b)), fill: cssv('--band') })); }
+  (o.refs || []).forEach(r => { const y = Y(r.y);
+    svg.append(sv('line', { x1: m.l, x2: W - m.r, y1: y, y2: y, stroke: cssv('--fg-2'), 'stroke-dasharray': '3 3', 'stroke-width': 1 }));
+    const tx = sv('text', { x: m.l + 6, y: y - 4, 'text-anchor': 'start', 'font-size': 10.5, fill: cssv('--fg-2') }); tx.textContent = r.label; svg.append(tx); });
+  if (!o.log && lo < 0 && hi > 0) svg.append(sv('line', { x1: m.l, x2: W - m.r, y1: Y(0), y2: Y(0), stroke: ink, 'stroke-width': 1 }));
+  if (o.vline !== undefined) { const i = xs.indexOf(o.vline); if (i >= 0) svg.append(sv('line', { x1: X(i), x2: X(i), y1: m.t, y2: H - m.b, stroke: ink, 'stroke-dasharray': '2 3' })); }
+  o.series.forEach(s => {
+    const d = s.values.map((v, i) => `${i ? 'L' : 'M'}${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join('');
+    svg.append(sv('path', { d, fill: 'none', stroke: cssv(s.color), 'stroke-width': s.w || 2, 'stroke-dasharray': s.dash || '', 'stroke-linejoin': 'round', 'stroke-linecap': 'round', class: 'ln' }));
+    const li = n - 1; svg.append(sv('circle', { cx: X(li), cy: Y(s.values[li]), r: 3, fill: cssv(s.color), stroke: cssv('--surface'), 'stroke-width': 2 }));
+  });
+  if (o.series.length > 1 && !o.noLegend) {
+    const lg = el('div', { class: 'legend' });
+    o.series.forEach(s => { const k = el('span'); const ln = el('i', { class: 'key' }); ln.style.background = s.dash ? `repeating-linear-gradient(90deg, var(${s.color}) 0 5px, transparent 5px 8px)` : `var(${s.color})`;
+      k.append(ln, document.createTextNode(s.name)); lg.append(k); });
+    host.append(lg);
+  }
+  // hover
+  const cross = sv('line', { y1: m.t, y2: H - m.b, stroke: cssv('--fg-2'), 'stroke-width': 1, visibility: 'hidden' }); svg.append(cross);
+  const hit = sv('rect', { x: m.l, y: m.t, width: W - m.l - m.r, height: H - m.t - m.b, fill: 'transparent', tabindex: 0 }); svg.append(hit);
+  const tip = el('div', { class: 'tip' }); tip.hidden = true; host.append(tip);
+  const show = i => {
+    cross.setAttribute('x1', X(i)); cross.setAttribute('x2', X(i)); cross.setAttribute('visibility', 'visible');
+    tip.textContent = ''; tip.append(el('div', { class: 't', text: `${o.xName || 't'} = ${nf(xs[i], 0)}` }));
+    o.series.forEach(s => { const r = el('div', { class: 'r' }); const k = el('i', { class: 'key' }); k.style.background = `var(${s.color})`;
+      r.append(k, el('b', { text: o.fmt ? o.fmt(s.values[i]) : nf(s.values[i]) }), el('i', { text: s.name })); tip.append(r); });
+    tip.hidden = false;
+    const bx = host.getBoundingClientRect(), sb = svg.getBoundingClientRect(); const px = (X(i) / W) * sb.width + (sb.left - bx.left);
+    const tw = tip.offsetWidth; tip.style.left = Math.min(Math.max(4, px + 10), bx.width - tw - 4) + 'px'; tip.style.top = (sb.top - bx.top + 8) + 'px';
+  };
+  const pick = ev => { const sb = svg.getBoundingClientRect(); const vx = (ev.clientX - sb.left) / sb.width * W;
+    let best = 0, bd = 1e9; for (let i = 0; i < n; i++) { const dd = Math.abs(X(i) - vx); if (dd < bd) { bd = dd; best = i; } } show(best); };
+  hit.addEventListener('pointermove', pick); hit.addEventListener('pointerdown', pick);
+  hit.addEventListener('pointerleave', () => { tip.hidden = true; cross.setAttribute('visibility', 'hidden'); });
+  let fi = n - 1; hit.addEventListener('focus', () => show(fi)); hit.addEventListener('blur', () => { tip.hidden = true; cross.setAttribute('visibility', 'hidden'); });
+  hit.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { fi = Math.min(n - 1, fi + 1); show(fi); } if (e.key === 'ArrowLeft') { fi = Math.max(0, fi - 1); show(fi); } });
+}
+function niceStep(r) { if (!(r > 0)) return 1; const p = 10 ** Math.floor(Math.log10(r)), f = r / p; return (f < 1.5 ? 1 : f < 3 ? 2 : f < 7 ? 5 : 10) * p; }
+function fmtLog(v) { return v >= 1 ? nf(v, 0) : nf(v, Math.min(4, -Math.floor(Math.log10(v)))); }
+function chartBox(parent, wide) { const c = el('div', { class: 'chart' + (wide ? ' wide' : '') }); parent.append(c); return c; }
+function numField(label, id, val, step, min, max, onInput) {
+  const l = el('label', { class: 'f' }, document.createTextNode(label));
+  const i = el('input', { type: 'number', id, step: String(step), value: String(val) }); if (min !== undefined) i.min = min; if (max !== undefined) i.max = max;
+  i.addEventListener('input', onInput); l.append(i); return l;
+}
+function sliderField(label, id, val, min, max, step, onInput) {
+  const l = el('label', { class: 'f' }, document.createTextNode(label));
+  const r = el('input', { type: 'range', id: id + '-r', min, max, step, value: val }); const i = el('input', { type: 'number', id, min, max, step, value: val });
+  r.addEventListener('input', () => { i.value = r.value; onInput(); }); i.addEventListener('input', () => { r.value = i.value; onInput(); });
+  l.append(r, i); return l;
+}
+const val = id => parseFloat(document.getElementById(id).value);
+function copyText(txt, btn) {
+  const done = () => { const o = btn.textContent; btn.textContent = 'Copié'; setTimeout(() => btn.textContent = o, 1400); };
+  try { navigator.clipboard.writeText(txt).then(done, () => fallback()); } catch (e) { fallback(); }
+  function fallback() { const ta = el('textarea'); ta.value = txt; document.body.append(ta); ta.select(); try { document.execCommand('copy'); done(); } catch (e) {} ta.remove(); }
+}
+
+/* ======================= Onglets ======================= */
+const TABS = { g: 'p-g', dti: 'p-dti', e: 'p-e', d: 'p-d' };
+function openTab(k) {
+  for (const [key, pid] of Object.entries(TABS)) { const on = key === k; document.getElementById('tab-' + key).setAttribute('aria-selected', on); document.getElementById(pid).hidden = !on; }
+  try { localStorage.setItem('ist-tab', k); } catch (e) {}
+  RENDER[k]();
+}
+document.querySelectorAll('nav.tabs button').forEach(b => b.addEventListener('click', () => openTab(b.id.slice(4))));
+
+/* ======================= Chapitre 6 : G(t) ======================= */
+const PRESETS = {
+  four: { T: 20, sc: [
+    { name: 'Scénario 1 : expansion non maîtrisée', I0: .60, S0: .40, T0: .55, a0: .70, as: .01, ac: 1, x0: .85, xs: 0, xf: .85, pi: 1, inv: 0, M: 0 },
+    { name: 'Scénario 2 : dépendance technologique', I0: .50, S0: .55, T0: .60, a0: .50, as: 0, ac: .5, x0: .85, xs: 0, xf: .85, pi: 0, inv: 0, M: 0 },
+    { name: 'Scénario 3 : stabilisation par contrainte', I0: .35, S0: .65, T0: .65, a0: .30, as: 0, ac: .3, x0: .65, xs: 0, xf: .65, pi: 0, inv: 1, M: 1 },
+    { name: 'Scénario 4 : gouvernance équilibrée', I0: .50, S0: .55, T0: .55, a0: .50, as: 0, ac: .5, x0: .70, xs: -.015, xf: .40, pi: 1, inv: 1, M: 1 }] },
+  com: { T: 25, sc: [
+    { name: 'Comores : gouvernance équilibrée', I0: .33, S0: .40, T0: .45, a0: .25, as: .02, ac: .65, x0: .80, xs: -.015, xf: .45, pi: 1, inv: 1, M: 1 },
+    { name: 'Comores : statu quo', I0: .33, S0: .40, T0: .45, a0: .25, as: .02, ac: .65, x0: .80, xs: 0, xf: .80, pi: 0, inv: 0, M: 0 }] }
+};
+const PLABELS = { alpha: 'α', beta: 'β', chi: 'χ', gamma: 'γ', delta: 'δ', theta: 'θ', r1: 'r₁', r2: 'r₂', r3: 'r₃', phi: 'φ', Rc: 'Rc', kappa: 'κ',
+  c_T_to_I: 'c T→I', c_S_to_I: 'c S→I', c_pi: 'c π', c_A_to_S: 'c A→S', c_inv_S: 'c ν', c_S_to_T: 'c S→T', c_M_to_T: 'c M', c_X_to_T: 'c X→T', S_critical: 'S_c' };
+let gState = { T: 25, sc: structuredClone(PRESETS.com.sc), p: { ...IST.GDEF } };
+const toSc = (s, T) => ({ I0: IST.clip(s.I0), S0: IST.clip(s.S0), T0: IST.clip(s.T0), A: IST.profile(s.a0, s.as, s.ac, T, true).map(v => IST.clip(v)), X: IST.profile(s.x0, s.xs, s.xf, T, false).map(v => IST.clip(v)), pi: !!s.pi, inv: !!s.inv, M: !!s.M });
+function buildScenarioCards() {
+  const host = $('#g-scen'); host.textContent = '';
+  gState.sc.forEach((s, k) => {
+    const card = el('div', { class: 'scard' });
+    const key = el('i', { class: 'key' }); key.style.background = `var(${SLOTS[k]})`;
+    const nm = el('input', { type: 'text', id: `sc${k}-name`, value: s.name, 'aria-label': 'Nom du scénario' }); nm.addEventListener('input', () => { s.name = nm.value; renderG(); });
+    const del = el('button', { class: 'btn ghost', text: 'Retirer', 'aria-label': 'Retirer ce scénario' }); del.disabled = gState.sc.length < 2;
+    del.addEventListener('click', () => { gState.sc.splice(k, 1); buildScenarioCards(); renderG(); });
+    card.append(el('div', { class: 'head' }, key, nm, del));
+    const mini = el('div', { class: 'mini' });
+    const cell = (f, step) => { const i = el('input', { type: 'number', id: `sc${k}-${f}`, step: String(step), value: String(s[f]), 'aria-label': f });
+      i.addEventListener('input', () => { const v = parseFloat(i.value); if (Number.isFinite(v)) { s[f] = v; renderG(); } }); return i; };
+    mini.append(el('span'), el('span', { class: 'h', text: 'I₀' }), el('span', { class: 'h', text: 'S₀' }), el('span', { class: 'h', text: 'T₀' }));
+    mini.append(el('span', { text: 'Initial' }), cell('I0', .01), cell('S0', .01), cell('T0', .01));
+    mini.append(el('span'), el('span', { class: 'h', text: 'départ' }), el('span', { class: 'h', text: 'pente' }), el('span', { class: 'h', text: 'borne' }));
+    mini.append(el('span', { text: 'A (IA)' }), cell('a0', .01), cell('as', .005), cell('ac', .01));
+    mini.append(el('span', { text: 'X (dép.)' }), cell('x0', .01), cell('xs', .005), cell('xf', .01));
+    card.append(mini);
+    const lev = el('div', { class: 'row' });
+    [['pi', 'π inclusion'], ['inv', 'ν investissement'], ['M', 'M audit']].forEach(([f, lab]) => {
+      const c = el('input', { type: 'checkbox', id: `sc${k}-${f}` }); c.checked = !!s[f]; c.addEventListener('change', () => { s[f] = c.checked ? 1 : 0; renderG(); });
+      lev.append(el('label', { class: 'chk' }, c, document.createTextNode(lab))); });
+    card.append(lev); host.append(card);
+  });
+  $('#g-add').disabled = gState.sc.length >= 4;
+  const ls = $('#lev-sc'); const prev = ls.value; ls.textContent = '';
+  gState.sc.forEach((s, k) => ls.append(el('option', { value: k, text: s.name }))); if (prev && +prev < gState.sc.length) ls.value = prev;
+}
+function buildParams() {
+  const host = $('#g-params'); host.textContent = '';
+  Object.keys(IST.GDEF).forEach(k => {
+    const l = el('label', { class: 'mini', style: 'grid-template-columns:1fr;gap:2px' }, el('span', { class: 'h', text: PLABELS[k] }));
+    const i = el('input', { type: 'number', id: 'gp-' + k, step: '0.01', value: String(gState.p[k]) });
+    i.addEventListener('input', () => { const v = parseFloat(i.value); if (Number.isFinite(v)) { gState.p[k] = v; renderG(); } });
+    l.append(i); host.append(l);
+  });
+}
+function gStatus(G) {
+  if (G < 0) return ['crit', 'G négatif'];
+  if (G < 0.3) return ['serious', 'sous la bande'];
+  if (G <= 0.7) return ['warn', 'bande indicative'];
+  return ['good', 'au-dessus de la bande'];
+}
+let gHist = [];
+function renderG() {
+  const T = gState.T, p = gState.p;
+  gHist = gState.sc.map(s => IST.runG(toSc(s, T), p, T));
+  const xs = Array.from({ length: T }, (_, i) => i);
+  // KPI
+  const kp = $('#g-kpis'); kp.textContent = '';
+  gState.sc.forEach((s, k) => { const h = gHist[k], G0 = h.G[0], Gf = h.G[T - 1]; const [cls, lab] = gStatus(Gf);
+    const tR = h.R.findIndex(r => r > p.Rc), tS = h.S.findIndex(v => v < p.S_critical);
+    const key = el('i', { class: 'key' }); key.style.background = `var(${SLOTS[k]})`;
+    kp.append(el('div', { class: 'kpi' }, el('div', { class: 'name' }, key, document.createTextNode(s.name)),
+      el('div', { class: 'val', text: nf(Gf) }),
+      el('div', { class: 'sub', text: `G final (t = ${T - 1}) · ${Gf >= G0 ? '+' : ''}${nf(Gf - G0)} depuis t = 0` }),
+      el('span', { class: 'pill ' + cls, text: lab }),
+      el('div', { class: 'sub', text: (tR >= 0 ? `R franchit Rc à t = ${tR}` : 'R reste sous Rc') + ' · ' + (tS >= 0 ? `S < S_c dès t = ${tS}` : 'S reste ≥ S_c') }))); });
+  // charts
+  const ch = $('#g-charts'); ch.textContent = '';
+  const ser = v => gState.sc.map((s, k) => ({ name: s.name, color: SLOTS[k], values: gHist[k][v] }));
+  lineChart(chartBox(ch, true), { title: 'Gouvernance G(t)', unit: 'éq. 2.4', x: xs, xLabel: 'période t', series: ser('G'), band: [0.3, 0.7], h: 240 });
+  lineChart(chartBox(ch), { title: 'Inclusion I(t)', x: xs, series: ser('I'), yMin: 0, yMax: 1, noLegend: true });
+  lineChart(chartBox(ch), { title: 'Soutenabilité S(t)', x: xs, series: ser('S'), yMin: 0, yMax: 1, refs: [{ y: p.S_critical, label: 'S_c = ' + nf(p.S_critical, 2) }], noLegend: true });
+  lineChart(chartBox(ch), { title: 'Confiance T(t)', x: xs, series: ser('T'), yMin: 0, yMax: 1, noLegend: true });
+  lineChart(chartBox(ch), { title: 'Risque systémique R(t)', unit: 'éq. 2.3', x: xs, series: ser('R'), yMin: 0, refs: [{ y: p.Rc, label: 'Rc = ' + nf(p.Rc, 2) }], noLegend: true });
+  // table
+  const tb = $('#g-tab'); tb.textContent = '';
+  const hd = el('tr', {}, el('th', { text: 't' })); gState.sc.forEach((s, k) => ['I', 'S', 'T', 'R', 'G'].forEach(v => hd.append(el('th', { text: `${v}·${k + 1}` }))));
+  tb.append(el('thead', {}, hd)); const body = el('tbody');
+  xs.forEach(t => { const r = el('tr', {}, el('td', { class: 'num', text: t })); gHist.forEach(h => ['I', 'S', 'T', 'R', 'G'].forEach(v => r.append(el('td', { class: 'num', text: nf(h[v][t]) })))); body.append(r); });
+  tb.append(body);
+  renderViability(); renderLevers();
+}
+function renderViability() {
+  const p = gState.p, tb = $('#via-tab'); tb.textContent = '';
+  tb.append(el('thead', {}, el('tr', {}, ...['Scénario', 'S : ν compense A', 'T : audit ou X limité', 'I progresse', 'R ≤ Rc sur K', 'Trajectoire simulée'].map(h => el('th', { text: h })))));
+  const body = el('tbody'), ok = b => b ? 'oui' : 'non';
+  gState.sc.forEach((s, k) => { const v = IST.viability(toSc(s, gState.T), p, gHist[k]);
+    body.append(el('tr', {}, el('td', { text: s.name }), el('td', { text: ok(v.S) }), el('td', { text: ok(v.T) }), el('td', { text: ok(v.I) }), el('td', { text: ok(v.R) }), el('td', { text: v.path }))); });
+  tb.append(body);
+}
+function renderLevers() {
+  const k = +($('#lev-sc').value || 0), s = gState.sc[k]; if (!s) return; const T = gState.T, p = gState.p;
+  const combos = [[0,0,0],[1,0,0],[0,1,0],[0,0,1],[1,1,0],[1,0,1],[0,1,1],[1,1,1]];
+  const base = IST.runG(toSc({ ...s, pi: 0, inv: 0, M: 0 }, T), p, T).G[T - 1];
+  const tb = $('#lev-tab'); tb.textContent = '';
+  tb.append(el('thead', {}, el('tr', {}, ...['Combinaison', 'π', 'ν', 'M', 'G final', 'Gain'].map(h => el('th', { text: h })))));
+  const body = el('tbody');
+  combos.forEach(c => { const g = IST.runG(toSc({ ...s, pi: c[0], inv: c[1], M: c[2] }, T), p, T).G[T - 1];
+    const nm = c.every(x => !x) ? 'aucun levier' : ['π', 'ν', 'M'].filter((_, i) => c[i]).join(' + ');
+    body.append(el('tr', {}, el('td', { text: nm }), ...c.map(x => el('td', { text: x ? 'oui' : '—' })), el('td', { class: 'num', text: nf(g) }), el('td', { class: 'num', text: (g - base >= 0 ? '+' : '') + nf(g - base) }))); });
+  tb.append(body);
+}
+function runMC() {
+  const amp = Math.min(90, Math.max(1, val('mc-amp'))) / 100, N = Math.min(5000, Math.max(50, Math.round(val('mc-n'))));
+  const T = gState.T, base = gState.p, scs = gState.sc.map(s => toSc(s, T)), r = IST.rng(2026);
+  const ref = scs.map(sc => IST.runG(sc, base, T).G); const refDir = ref.map(g => Math.sign(g[T - 1] - g[0]));
+  const refRank = ref.map((g, i) => i).sort((a, b) => ref[b][T - 1] - ref[a][T - 1]);
+  let keepDir = scs.map(() => 0), keepRank = 0, keepTop = 0, keepThesis = 0;
+  for (let n = 0; n < N; n++) {
+    const p = {}; for (const k in base) p[k] = base[k] * (1 - amp + 2 * amp * r());
+    const G = scs.map(sc => IST.runG(sc, p, T).G);
+    G.forEach((g, i) => { if (Math.sign(g[T - 1] - g[0]) === refDir[i]) keepDir[i]++; });
+    const rank = G.map((g, i) => i).sort((a, b) => G[b][T - 1] - G[a][T - 1]);
+    if (rank.join() === refRank.join()) keepRank++; if (rank[0] === refRank[0]) keepTop++;
+    if (G.length === 4) { const f = G.map(g => g[T - 1]), o = G.map(g => g[0]), top2 = rank.slice(0, 2);
+      if (f[0] < o[0] && f[1] < o[1] && f[2] > o[2] && f[3] > o[3] && top2.includes(2) && top2.includes(3)) keepThesis++; }
+  }
+  const out = $('#mc-out'); out.textContent = '';
+  const ul = el('div', { style: 'display:grid;gap:4px' });
+  gState.sc.forEach((s, i) => ul.append(el('div', { text: `${s.name} : sens d'évolution de G conservé dans ${nf(100 * keepDir[i] / N, 1)} % des tirages (${refDir[i] >= 0 ? 'hausse' : 'baisse'} en référence)` })));
+  if (scs.length === 4 && gState.sc.every((s, i) => s.name === PRESETS.four.sc[i].name)) ul.append(el('div', { text: `Trois propriétés du § 6.1.8 (S1 et S2 finissent sous leur valeur initiale, S3 et S4 au-dessus, S3 et S4 aux deux premières places) : ${nf(100 * keepThesis / N, 1)} % des tirages`, style: 'font-weight:600;color:var(--fg)' }));
+  if (scs.length > 1) { ul.append(el('div', { text: `Meilleur scénario inchangé : ${nf(100 * keepTop / N, 1)} %` })); ul.append(el('div', { class: 'note', text: `Ordre complet des ${scs.length} scénarios inchangé : ${nf(100 * keepRank / N, 1)} %. Critère plus strict que ceux de la thèse : l'ordre relatif de S1 et S2 varie avec les coefficients (§ 6.1.8).` })); }
+  ul.append(el('div', { class: 'note', text: `${N} tirages, paramètres à ±${Math.round(amp * 100)} %, graine 2026.` }));
+  out.append(ul);
+}
+function initG() {
+  buildScenarioCards(); buildParams();
+  $('#g-preset').addEventListener('change', e => { const pr = PRESETS[e.target.value]; gState.sc = structuredClone(pr.sc); gState.T = pr.T; $('#g-T').value = pr.T; buildScenarioCards(); renderG(); $('#mc-out').textContent = ''; });
+  $('#g-T').addEventListener('input', () => { const v = Math.round(val('g-T')); if (v >= 5 && v <= 60) { gState.T = v; renderG(); } });
+  $('#g-add').addEventListener('click', () => { if (gState.sc.length >= 4) return; const s = structuredClone(gState.sc[gState.sc.length - 1]); s.name = 'Nouveau scénario'; gState.sc.push(s); buildScenarioCards(); renderG(); });
+  $('#g-reset').addEventListener('click', () => { gState.p = { ...IST.GDEF }; buildParams(); renderG(); });
+  $('#lev-sc').addEventListener('change', renderLevers);
+  $('#mc-run').addEventListener('click', () => { $('#mc-out').textContent = 'Calcul en cours…'; setTimeout(runMC, 20); });
+  $('#g-copy').addEventListener('click', e => { const rows = [['scenario', 't', 'I', 'S', 'T', 'R', 'G', 'A', 'X'].join(';')];
+    gHist.forEach((h, k) => h.G.forEach((_, t) => rows.push([gState.sc[k].name, t, ...['I', 'S', 'T', 'R', 'G', 'A', 'X'].map(v => h[v][t].toFixed(4))].join(';'))));
+    copyText(rows.join('\n'), e.target); });
+}
+
+/* ======================= Chapitre 5 : DTI ======================= */
+const SNAMES = ['S₁ Maturité cybersécurité', 'S₂ Disponibilité infrastructure réseau', 'S₃ Adoption services financiers numériques', 'S₄ Maturité identité numérique', 'S₅ Capacité gouvernance numérique'];
+const RNAMES = ['R₁ Défaut d\'application protection des données', 'R₂ Lacune protection consommateur', 'R₃ Lacune KYC / enregistrement SIM', 'R₄ Faiblesse performance réseau', 'R₅ Lacune flux de données transfrontaliers', 'R₆ Fraude et incidents de confiance'];
+const DPRE = { com: { S: [.392, .797, .212, .695, .240], R: [.750, 1, 1, .833, 1, .750] },
+  A: { S: [.50, .75, .25, .50, .25], R: [.75, .75, .50, .75, .50, 1.00] }, B: { S: [.75, .75, .50, .75, .75], R: [.25, 0, .25, 0, .25, 0] } };
+const PAIRS = [[0.30, 0, 2, 'R₁×R₃'], [0.20, 1, 2, 'R₂×R₃'], [0.10, 3, 1, 'R₄×R₂'], [0.15, 0, 5, 'R₁×R₆']];
+function initDTI() {
+  const S = $('#d-S'), R = $('#d-R');
+  SNAMES.forEach((n, i) => S.append(sliderField(n, 'dS' + i, DPRE.com.S[i], 0, 1, 0.001, renderDTI)));
+  RNAMES.forEach((n, i) => R.append(sliderField(n, 'dR' + i, DPRE.com.R[i], 0, 1, 0.001, renderDTI)));
+  PAIRS.forEach((p, i) => $('#d-lam').append(numField('λ ' + p[3], 'dL' + i, p[0], 0.01, 0, 1, renderDTI)));
+  [['γ', 'dg', 1.15], ['δ', 'dd', 1.55], ['κ', 'dk', 7.0], ['Rc', 'drc', 0.62], ['C₀', 'dc0', 0.5], ['ω', 'dw', 0.8], ['η', 'deta', 1.4]].forEach(([l, id, v]) => $('#d-par').append(numField(l, id, v, 0.01, undefined, undefined, renderDTI)));
+  $('#d-preset').addEventListener('change', e => { const p = DPRE[e.target.value];
+    p.S.forEach((v, i) => { $('#dS' + i).value = v; $('#dS' + i + '-r').value = v; }); p.R.forEach((v, i) => { $('#dR' + i).value = v; $('#dR' + i + '-r').value = v; }); renderDTI(); });
+}
+function renderDTI() {
+  const S = SNAMES.map((_, i) => val('dS' + i)), R = RNAMES.map((_, i) => val('dR' + i));
+  const pairs = PAIRS.map((p, i) => [val('dL' + i), p[1], p[2]]);
+  const g = val('dg'), d = val('dd'), k = val('dk'), Rc = val('drc'), C0 = val('dc0'), w = val('dw'), eta = val('deta');
+  const r = IST.dti(S, R, pairs, g, d, k, Rc), cost = C0 + w / Math.max(r.tau, 1e-6) ** eta;
+  const collapse = r.Rb > Rc;
+  const [cls, lab] = collapse ? ['crit', 'R̄ au-delà de Rc : décroissance vers −1'] : r.DTI < 0 ? ['serious', 'sous le seuil, score négatif'] : ['good', 'sous le seuil, score positif'];
+  const kp = $('#d-kpis'); kp.textContent = '';
+  kp.append(el('div', { class: 'kpi' }, el('div', { class: 'name', text: 'Indice de confiance numérique' }), el('div', { class: 'val', text: nf(r.DTI) }), el('div', { class: 'sub', text: 'DTI, échelle de −1 à 1 (éq. 5.3)' }), el('span', { class: 'pill ' + cls, text: lab })));
+  kp.append(el('div', { class: 'kpi' }, el('div', { class: 'name', text: 'Facteurs moyens' }), el('div', { class: 'val', text: `${nf(r.Sb)} / ${nf(r.Rb)}` }), el('div', { class: 'sub', text: `S̄ / R̄ · seuil Rc = ${nf(Rc, 2)}` })));
+  kp.append(el('div', { class: 'kpi' }, el('div', { class: 'name', text: 'Coût de transaction (unités du modèle)' }), el('div', { class: 'val', text: nf(cost, 2) }), el('div', { class: 'sub', text: `soit ${nf(cost / (C0 + w), 2)} fois le coût à confiance entière (τ = 1) · C = C₀ + ω/τ^η, τ = (1 + DTI)/2 = ${nf(r.tau)} (éq. 5.4)` })));
+  // courbe DTI selon R̄ : on fait varier tous les R_j proportionnellement autour du profil
+  const ch = $('#d-charts'); ch.textContent = '';
+  const grid = Array.from({ length: 101 }, (_, i) => i / 100);
+  const scale = Rt => { const m = r.Rb || 1e-6; return R.map(x => IST.clip(r.Rb > 0 ? x * Rt / m : Rt)); };
+  const curve = grid.map(Rt => IST.dti(S, scale(Rt), pairs, g, d, k, Rc).DTI);
+  const lin = grid.map(Rt => r.Sb - Rt);
+  lineChart(chartBox(ch, true), { title: 'DTI selon le risque moyen R̄', unit: 'S̄ fixé au profil', x: grid.map(v => Math.round(v * 100)), xName: 'R̄ (%)', xLabel: 'R̄ (en %)', yMin: -1.05, yMax: 1,
+    series: [{ name: 'UAMINIFU (éq. 5.3)', color: '--s1', values: curve }, { name: 'Modèle linéaire S̄ − R̄', color: '--s2', values: lin, dash: '5 4' }],
+    refs: [{ y: -1, label: 'plancher −1' }], vline: Math.round(Rc * 100), h: 250 });
+  // contribution de chaque R_j : DTI quand R_j varie seul
+  lineChart(chartBox(ch, true), { title: 'Sensibilité du DTI à chaque facteur de risque', unit: 'les autres facteurs au profil', x: grid.map(v => Math.round(v * 100)), xName: 'R_j (%)', xLabel: 'valeur de R_j (en %)',
+    series: RNAMES.map((n, j) => ({ name: n.split(' ')[0], color: SLOTS[j], values: grid.map(v => { const rr = R.slice(); rr[j] = v; return IST.dti(S, rr, pairs, g, d, k, Rc).DTI; }) })), h: 250 });
+  const tb = $('#d-tab'); tb.textContent = '';
+  tb.append(el('thead', {}, el('tr', {}, el('th', { text: 'Composante' }), el('th', { text: 'Valeur' }))));
+  const b = el('tbody'); [['S̄ (moyenne des Sᵢ)', r.Sb], ['S̄^γ', r.Sg], ['R̄ (moyenne des Rⱼ)', r.Rb], ['R̄^δ', r.Rd], ['Σ λⱼₖ·Rⱼ·Rₖ', r.L], ['Σ λⱼₖ', r.Ls], ['ρ = (R̄^δ + Σλ·R·R)/(1 + Σλ)', r.rho], ['T = S̄^γ − ρ', r.T], ['f = e^(−κ·max(0 ; R̄ − Rc))', r.f], ['DTI = −1 + (1 + T)·f', r.DTI]]
+    .forEach(([a, v]) => b.append(el('tr', {}, el('td', { text: a }), el('td', { class: 'num', text: nf(v, 4) })))); tb.append(b);
+}
+
+/* ======================= Chapitre 4 : énergie ======================= */
+function initE() {
+  ['adopt', 'req', 'lam'].forEach(k => { const r = $('#e-' + k + '-r'), i = $('#e-' + k); r.addEventListener('input', () => { i.value = r.value; renderE(); }); i.addEventListener('input', () => { r.value = i.value; renderE(); }); });
+  ['users', 'l0', 'l1', 'h0', 'h1', 'm0', 'm1', 'ci', 'prod'].forEach(k => $('#e-' + k).addEventListener('input', renderE));
+}
+function renderE() {
+  const o = { users: val('e-users') * 1e6, adoption: val('e-adopt') / 100, req: val('e-req'), lambda: val('e-lam'), ci: val('e-ci'), prodTWh: val('e-prod') };
+  const L = [val('e-l0'), val('e-l1')], Hh = [val('e-h0'), val('e-h1')], MB = [val('e-m0'), val('e-m1')];
+  const E = (wh, mb, ad = o.adoption) => IST.energy({ ...o, adoption: ad, wh, mb });
+  const lo = [E(L[0], MB[0]), E(L[1], MB[1])], hi = [E(Hh[0], MB[0]), E(Hh[1], MB[1])];
+  const rng = (a, b, d) => `${nf(a, d)} – ${nf(b, d)}`;
+  const kp = $('#e-kpis'); kp.textContent = '';
+  const sh = s => s >= 10 ? ['crit', '≥ 10 % de la production'] : s >= 1 ? ['serious', '≥ 1 % de la production'] : ['good', '< 1 % de la production'];
+  const [c1, l1] = sh(lo[1].share), [c2, l2] = sh(hi[1].share);
+  kp.append(el('div', { class: 'kpi' }, el('div', { class: 'name', text: 'Demande, hypothèse basse' }), el('div', { class: 'val', text: rng(lo[0].gwh, lo[1].gwh, 2) }), el('div', { class: 'sub', text: `GWh/jour · ${rng(lo[0].share, lo[1].share, 2)} % de la production` }), el('span', { class: 'pill ' + c1, text: l1 })));
+  kp.append(el('div', { class: 'kpi' }, el('div', { class: 'name', text: 'Demande, hypothèse haute' }), el('div', { class: 'val', text: rng(hi[0].gwh, hi[1].gwh, 1) }), el('div', { class: 'sub', text: `GWh/jour · ${rng(hi[0].share, hi[1].share, 1)} % de la production` }), el('span', { class: 'pill ' + c2, text: l2 })));
+  kp.append(el('div', { class: 'kpi' }, el('div', { class: 'name', text: 'Volume de données' }), el('div', { class: 'val', text: rng(lo[0].pb, lo[1].pb, 0) }), el('div', { class: 'sub', text: `Po/jour · ${nf(lo[0].n / 1e9, 1)} milliards de requêtes effectives par jour` })));
+  kp.append(el('div', { class: 'kpi' }, el('div', { class: 'name', text: 'Émissions annuelles' }), el('div', { class: 'val', text: rng(lo[0].mt, hi[1].mt, 2) }), el('div', { class: 'sub', text: `MtCO₂e/an, de l'hypothèse basse à la haute · ${nf(o.ci, 3)} kgCO₂e/kWh` })));
+  const ch = $('#e-charts'); ch.textContent = '';
+  const ads = Array.from({ length: 96 }, (_, i) => i + 5);
+  const ser = (wh, nm, col, dash) => ({ name: nm, color: col, dash, values: ads.map(a => E(wh, MB[0], a / 100).gwh) });
+  lineChart(chartBox(ch, true), { title: 'Demande d\'électricité en 2030 selon l\'adoption', unit: 'GWh/jour, échelle log', x: ads, xName: 'adoption (%)', xLabel: 'part des utilisateurs qui recourent à l\'IA (%)', log: true,
+    series: [ser(Hh[1], `haute, ${nf(Hh[1], 1)} Wh/req.`, '--s2'), ser(Hh[0], `haute, ${nf(Hh[0], 1)} Wh/req.`, '--s2', '5 4'), ser(L[1], `basse, ${nf(L[1], 2)} Wh/req.`, '--s1'), ser(L[0], `basse, ${nf(L[0], 2)} Wh/req.`, '--s1', '5 4')],
+    refs: [{ y: lo[0].prodDay * 0.01, label: '1 % de la production africaine' }], vline: Math.round(o.adoption * 100), fmt: v => nf(v, 2) + ' GWh', h: 260 });
+  const lams = Array.from({ length: 100 }, (_, i) => i + 1);
+  lineChart(chartBox(ch, true), { title: 'Effet du coefficient d\'orchestration λ', unit: '% de la production, échelle log', x: lams, xName: 'λ', xLabel: 'λ', log: true,
+    series: [{ name: 'haute (max)', color: '--s2', values: lams.map(l => IST.energy({ ...o, lambda: l, wh: Hh[1], mb: MB[0] }).share) }, { name: 'basse (max)', color: '--s1', values: lams.map(l => IST.energy({ ...o, lambda: l, wh: L[1], mb: MB[0] }).share) }],
+    refs: [{ y: 100, label: '100 % de la production' }], vline: 40, fmt: v => nf(v, 2) + ' %', h: 230 });
+  const tb = $('#e-tab'); tb.textContent = '';
+  tb.append(el('thead', {}, el('tr', {}, ...['Profil', 'Adoption', 'Req./jour', 'Basse (GWh/j)', 'Basse (%)', 'Haute (GWh/j)', 'Haute (%)', 'Données (Po/j)'].map(h => el('th', { text: h })))));
+  const b = el('tbody');
+  [['Faible', .25, 10], ['Intermédiaire', .5, 30], ['Intensif', 1, 100]].forEach(([nm, a, q]) => {
+    const f = (wh, mb) => IST.energy({ ...o, adoption: a, req: q, lambda: 1, wh, mb });
+    b.append(el('tr', {}, el('td', { text: nm }), el('td', { class: 'num', text: Math.round(a * 100) + ' %' }), el('td', { class: 'num', text: q }),
+      el('td', { class: 'num', text: rng(f(L[0], 0).gwh, f(L[1], 0).gwh, 2) }), el('td', { class: 'num', text: rng(f(L[0], 0).share, f(L[1], 0).share, 2) }),
+      el('td', { class: 'num', text: rng(f(Hh[0], 0).gwh, f(Hh[1], 0).gwh, 1) }), el('td', { class: 'num', text: rng(f(Hh[0], 0).share, f(Hh[1], 0).share, 1) }),
+      el('td', { class: 'num', text: rng(f(0, MB[0]).pb, f(0, MB[1]).pb, 0) }))); });
+  tb.append(b);
+}
+
+/* ======================= Chapitre 3 : DSGM ======================= */
+const DLAB = { a: 'α (persistance)', b: 'β (soutien institutionnel)', g: 'γ (obstacles)', d: 'δ (politiques)', mu: 'μ (terme −γμI)' };
+function initD() {
+  IST.ACTORS.forEach((a, i) => $('#s-pi').append(numField(a, 'spi' + i, IST.POLICIES.moderate[i], 0.05, 0, 1, renderD)));
+  Object.entries(IST.DSGM_DEF).forEach(([k, v]) => $('#s-par').append(numField(DLAB[k], 'sp-' + k, v, 0.01, 0, 2, renderD)));
+  $('#s-mode').addEventListener('change', e => { const m = e.target.value; IST.POLICIES[m].forEach((v, i) => $('#spi' + i).value = v);
+    $('#s-tact').value = m === 'aggressive' ? 5 : m === 'moderate' ? Math.floor(val('s-T') / 3) : 0; renderD(); });
+  ['s-tact', 's-T'].forEach(id => $('#' + id).addEventListener('input', renderD));
+}
+function renderD() {
+  const T = Math.max(5, Math.min(60, Math.round(val('s-T')))), tAct = Math.round(val('s-tact'));
+  const p = {}; Object.keys(IST.DSGM_DEF).forEach(k => p[k] = val('sp-' + k));
+  const pi = IST.ACTORS.map((_, i) => val('spi' + i));
+  const out = IST.dsgm(p, IST.DSGM_INIT, pi, tAct, T), ref = IST.dsgm(p, IST.DSGM_INIT, [0, 0, 0, 0, 0, 0], 0, T);
+  const xs = Array.from({ length: T + 1 }, (_, i) => i), last = out[T], lr = ref[T];
+  const kp = $('#s-kpis'); kp.textContent = '';
+  kp.append(el('div', { class: 'kpi' }, el('div', { class: 'name', text: 'Indice d\'inclusivité I(t)' }), el('div', { class: 'val', text: nf(last.I) }), el('div', { class: 'sub', text: `t = ${T} · référence sans intervention : ${nf(lr.I)}` })));
+  kp.append(el('div', { class: 'kpi' }, el('div', { class: 'name', text: 'Entropie normalisée H(t) / ln 6' }), el('div', { class: 'val', text: nf(last.H) }), el('div', { class: 'sub', text: `1 = participation égale des six catégories · référence : ${nf(lr.H)}` })));
+  const lo = IST.ACTORS.filter((_, i) => last.P[i] <= 0.05 + 1e-9), hi = IST.ACTORS.filter((_, i) => last.P[i] >= 0.95 - 1e-9);
+  kp.append(el('div', { class: 'kpi' }, el('div', { class: 'name', text: 'Catégories sur une borne' }), el('div', { class: 'val', text: String(lo.length + hi.length) }),
+    el('div', { class: 'sub', text: `plancher 0,05 : ${lo.join(', ') || 'aucune'} · plafond 0,95 : ${hi.join(', ') || 'aucune'}` })));
+  const ch = $('#s-charts'); ch.textContent = '';
+  lineChart(chartBox(ch, true), { title: 'Participation P_i(t) par catégorie d\'acteurs', x: xs, xLabel: 'période t', yMin: 0, yMax: 1, vline: tAct <= T && pi.some(v => v > 0) ? tAct : undefined,
+    series: IST.ACTORS.map((a, i) => ({ name: a, color: SLOTS[i], values: out.map(o => o.P[i]) })), h: 260 });
+  lineChart(chartBox(ch), { title: 'Inclusivité I(t)', unit: 'éq. 3.3', x: xs, yMin: 0, yMax: 1.15,
+    series: [{ name: 'politique choisie', color: '--s1', values: out.map(o => o.I) }, { name: 'sans intervention', color: '--s2', dash: '5 4', values: ref.map(o => o.I) }] });
+  lineChart(chartBox(ch), { title: 'Entropie H(t) / ln 6', unit: 'éq. 3.4, normalisée', x: xs,
+    series: [{ name: 'politique choisie', color: '--s1', values: out.map(o => o.H) }, { name: 'sans intervention', color: '--s2', dash: '5 4', values: ref.map(o => o.H) }] });
+}
+
+/* ======================= Démarrage ======================= */
+const RENDER = { g: renderG, dti: renderDTI, e: renderE, d: renderD };
+initG(); initDTI(); initE(); initD();
+let start = 'g'; try { const s = localStorage.getItem('ist-tab'); if (s && TABS[s]) start = s; } catch (e) {}
+const h = (location.hash || '').slice(1); if (TABS[h]) start = h;
+openTab(start);
+const mq = window.matchMedia('(prefers-color-scheme: dark)'); const rerender = () => { for (const k in TABS) if (!document.getElementById(TABS[k]).hidden) RENDER[k](); };
+mq.addEventListener?.('change', rerender);
+let rz; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(rerender, 150); }); new MutationObserver(rerender).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+</script>
+
+</body>
+</html>

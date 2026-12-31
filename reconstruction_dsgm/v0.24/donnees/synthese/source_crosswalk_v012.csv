@@ -1,0 +1,16 @@
+output,field_prefix_or_group,frozen_source,unit_scope,interpretation
+integrated_annual,igf_,igf_empirical_annual_2006_2025_v05.csv,annual IGF reported scope,heterogeneous participation populations; qualifiers preserved
+integrated_annual,ietf_roster_,ietf_roster_africa_annual.csv,registration roster occurrences,missing meetings flagged
+integrated_annual,ietf_meeting_,ietf_annual_2006_2025.csv,meeting aggregates,not necessarily roster population
+integrated_annual,isoc_,isoc_fellowships_annual_2006_2025_v06.csv,awards occurrences,not complete denominator
+integrated_annual,ietf_finance_,ietf_finance_annual_2006_2025_v07.csv,nominal USD budgets and audited measures,no targeted actor allocation
+integrated_annual,production_,ietf_contribution_annual_2006_2025_v010.csv,RFC and latest draft revision,not first submissions
+integrated_annual,itu_,itu_core_regional_panel_2006_2025_v08.csv,ITU region and group definitions,groups may overlap
+integrated_annual,WDI_economies_ and M49_Africa_,wdi_weighted_context_v012.csv,population-weighted observed subset,not official global estimates
+integrated_annual,rfc_all_ and rfc_ietf_,rfc_geo_missingness_sensitivity_v012.csv,author slots,deterministic bounds
+integrated_country_year,WDI indicators,wdi_country_year_panel_2006_2025.csv,country or economy year,missing WDI values retained
+integrated_country_year,ietf_roster_,ietf_country_mode_roster_2006_2025.csv,roster occurrences,country record absent stays blank
+integrated_country_year,rfc_,rfc_affiliation_slots_v012.csv,explicit country signature count,zero is absence of coded signature only
+integrated_country_year,region_m49,un_m49_country_mapping.csv,M49 region,missing mapping retained
+rfc_dsgm_node_sensitivity,all,rfc_affiliation_slots_v012.csv,signature occurrence,strict and expanded mapping proxies not P
+identifiability,all,igf_stakeholder_proxy_panel_v03.csv and rfc_affiliation_slots_v012.csv,candidate measurement audit,no model-ready rows

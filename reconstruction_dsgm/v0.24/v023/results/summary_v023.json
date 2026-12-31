@@ -1,0 +1,105 @@
+{
+  "verified_inputs": 5,
+  "n_blocks": 21,
+  "n_years": 18,
+  "report_years": 12,
+  "web_years": 6,
+  "strict_main_series_years": [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019
+  ],
+  "full_original_dsgm_r2": null,
+  "primary_historical_test": [
+    {
+      "spec": "onsite_primary",
+      "model": "mean_train",
+      "split": "historical_test",
+      "n_years": 3,
+      "n_cells": 12,
+      "rmse_pp": 3.19668199364431,
+      "mae_pp": 2.356364536899456,
+      "r2_pooled": 0.9163545236409156,
+      "r2_centered_by_group": -2.6770792095504317,
+      "skill_vs_frozen_training_mean": 0.0
+    },
+    {
+      "spec": "onsite_primary",
+      "model": "persistence",
+      "split": "historical_test",
+      "n_years": 3,
+      "n_cells": 12,
+      "rmse_pp": 2.3992558130067074,
+      "mae_pp": 1.757099224038303,
+      "r2_pooled": 0.9528809310177391,
+      "r2_centered_by_group": -1.0713678308704755,
+      "skill_vs_frozen_training_mean": 0.4366812046119274
+    },
+    {
+      "spec": "onsite_primary",
+      "model": "linear_shrinkage",
+      "split": "historical_test",
+      "n_years": 3,
+      "n_cells": 12,
+      "rmse_pp": 3.19668199364431,
+      "mae_pp": 2.356364536899456,
+      "r2_pooled": 0.9163545236409156,
+      "r2_centered_by_group": -2.6770792095504317,
+      "skill_vs_frozen_training_mean": 0.0
+    }
+  ],
+  "annex_H4": [
+    {
+      "year": 2022,
+      "variant": "main",
+      "H4": 0.9773112256473079,
+      "H4_rounding_min": 0.9738197880972959,
+      "H4_rounding_max": 0.9804929749984553
+    },
+    {
+      "year": 2023,
+      "variant": "main",
+      "H4": 0.9677740972129115,
+      "H4_rounding_min": 0.9644389471232006,
+      "H4_rounding_max": 0.970794217900442
+    },
+    {
+      "year": 2024,
+      "variant": "civil_society_graphic_alternative",
+      "H4": 0.892940526278536,
+      "H4_rounding_min": 0.8859065649355911,
+      "H4_rounding_max": 0.8995942060887463
+    },
+    {
+      "year": 2024,
+      "variant": "main",
+      "H4": 0.890786331967393,
+      "H4_rounding_min": 0.8836681208047504,
+      "H4_rounding_max": 0.8975181046842987
+    },
+    {
+      "year": 2025,
+      "variant": "main",
+      "H4": 0.9859276902680507,
+      "H4_rounding_min": 0.9831584672094446,
+      "H4_rounding_max": 0.9883968570303441
+    }
+  ],
+  "params": [
+    {
+      "spec": "onsite_primary",
+      "lambda_fitted": 0.0,
+      "train_target_years": "2015;2016",
+      "test_target_years": "2017;2018;2019"
+    },
+    {
+      "spec": "include_2013_badges_sensitivity",
+      "lambda_fitted": 0.0,
+      "train_target_years": "2014;2015;2016",
+      "test_target_years": "2017;2018;2019"
+    }
+  ]
+}

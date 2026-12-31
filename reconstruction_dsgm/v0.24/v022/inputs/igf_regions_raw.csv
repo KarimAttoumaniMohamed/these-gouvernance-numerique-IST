@@ -1,0 +1,126 @@
+year,basis,category,value,unit,source,locator,note
+2008,onsite,Africa,5.0,percentage,https://media.intgovforum.org/en/content/attendance-breakdown-of-the-hyderabad-meeting,Fig. 2,
+2008,onsite,Asia except host,15.0,percentage,https://media.intgovforum.org/en/content/attendance-breakdown-of-the-hyderabad-meeting,Fig. 2,
+2008,onsite,Eastern Europe,3.0,percentage,https://media.intgovforum.org/en/content/attendance-breakdown-of-the-hyderabad-meeting,Fig. 2,
+2008,onsite,GRULAC,3.0,percentage,https://media.intgovforum.org/en/content/attendance-breakdown-of-the-hyderabad-meeting,Fig. 2,
+2008,onsite,Host country,56.0,percentage,https://media.intgovforum.org/en/content/attendance-breakdown-of-the-hyderabad-meeting,Fig. 2,
+2008,onsite,North America,5.0,percentage,https://media.intgovforum.org/en/content/attendance-breakdown-of-the-hyderabad-meeting,Fig. 2,
+2008,onsite,Oceania,1.0,percentage,https://media.intgovforum.org/en/content/attendance-breakdown-of-the-hyderabad-meeting,Fig. 2,
+2008,onsite,Western Europe,12.0,percentage,https://media.intgovforum.org/en/content/attendance-breakdown-of-the-hyderabad-meeting,Fig. 2,
+2009,reported_participants,Africa,32.0,percentage,IGF 2009 sharm el sheikh.pdf,PDF 9,Incomplete/rounding; no residual allocation
+2009,reported_participants,Asia,17.0,percentage,IGF 2009 sharm el sheikh.pdf,PDF 9,Incomplete/rounding; no residual allocation
+2009,reported_participants,Eastern Europe,5.0,percentage,IGF 2009 sharm el sheikh.pdf,PDF 9,Incomplete/rounding; no residual allocation
+2009,reported_participants,GRULAC,5.0,percentage,IGF 2009 sharm el sheikh.pdf,PDF 9,Incomplete/rounding; no residual allocation
+2009,reported_participants,North America,12.0,percentage,IGF 2009 sharm el sheikh.pdf,PDF 9,Incomplete/rounding; no residual allocation
+2009,reported_participants,Western Europe,27.0,percentage,IGF 2009 sharm el sheikh.pdf,PDF 9,Incomplete/rounding; no residual allocation
+2010,combined_hubs_badges,Africa,18.0,percentage,IGF 2010 Vilnius.pdf,PDF 362–363,
+2010,combined_hubs_badges,Asia,16.0,percentage,IGF 2010 Vilnius.pdf,PDF 362–363,
+2010,combined_hubs_badges,Eastern Europe,24.0,percentage,IGF 2010 Vilnius.pdf,PDF 362–363,
+2010,combined_hubs_badges,North America,7.0,percentage,IGF 2010 Vilnius.pdf,PDF 362–363,
+2010,combined_hubs_badges,Oceania,2.0,percentage,IGF 2010 Vilnius.pdf,PDF 362–363,
+2010,combined_hubs_badges,South America,15.0,percentage,IGF 2010 Vilnius.pdf,PDF 362–363,
+2010,combined_hubs_badges,Western Europe,18.0,percentage,IGF 2010 Vilnius.pdf,PDF 362–363,
+2010,onsite,Africa,7.0,percentage,IGF 2010 Vilnius.pdf,PDF 362–363,
+2010,onsite,Asia,8.0,percentage,IGF 2010 Vilnius.pdf,PDF 362–363,
+2010,onsite,Eastern Europe,37.0,percentage,IGF 2010 Vilnius.pdf,PDF 362–363,
+2010,onsite,North America,11.0,percentage,IGF 2010 Vilnius.pdf,PDF 362–363,
+2010,onsite,Oceania,2.0,percentage,IGF 2010 Vilnius.pdf,PDF 362–363,
+2010,onsite,South America,5.0,percentage,IGF 2010 Vilnius.pdf,PDF 362–363,
+2010,onsite,Western Europe,30.0,percentage,IGF 2010 Vilnius.pdf,PDF 362–363,
+2010,remote_hubs,Africa,30.0,percentage,IGF 2010 Vilnius.pdf,PDF 362–363,
+2010,remote_hubs,Asia,26.0,percentage,IGF 2010 Vilnius.pdf,PDF 362–363,
+2010,remote_hubs,Eastern Europe,10.0,percentage,IGF 2010 Vilnius.pdf,PDF 362–363,
+2010,remote_hubs,North America,3.0,percentage,IGF 2010 Vilnius.pdf,PDF 362–363,
+2010,remote_hubs,Oceania,2.0,percentage,IGF 2010 Vilnius.pdf,PDF 362–363,
+2010,remote_hubs,South America,25.0,percentage,IGF 2010 Vilnius.pdf,PDF 362–363,
+2010,remote_hubs,Western Europe,4.0,percentage,IGF 2010 Vilnius.pdf,PDF 362–363,
+2011,reported_participants,Africa,30.0,percentage,IGF 2011 Nairobi.pdf,PDF 512,Partial values only
+2011,reported_participants,Eastern Europe,4.0,percentage,IGF 2011 Nairobi.pdf,PDF 512,Partial values only
+2011,reported_participants,GRULAC,7.0,percentage,IGF 2011 Nairobi.pdf,PDF 512,Partial values only
+2011,reported_participants,WEOG,43.0,percentage,IGF 2011 Nairobi.pdf,PDF 512,Partial values only
+2012,reported_participants,Africa,8.0,percentage,IGF 2012 Baku.pdf,PDF 267 (printed 525),Pre-event version date; tentative
+2012,reported_participants,Asia-Pacific,14.0,percentage,IGF 2012 Baku.pdf,PDF 267 (printed 525),Pre-event version date; tentative
+2012,reported_participants,Eastern Europe,10.0,percentage,IGF 2012 Baku.pdf,PDF 267 (printed 525),Pre-event version date; tentative
+2012,reported_participants,GRULAC,4.0,percentage,IGF 2012 Baku.pdf,PDF 267 (printed 525),Pre-event version date; tentative
+2012,reported_participants,Host country,28.0,percentage,IGF 2012 Baku.pdf,PDF 267 (printed 525),Pre-event version date; tentative
+2012,reported_participants,WEOG,36.0,percentage,IGF 2012 Baku.pdf,PDF 267 (printed 525),Pre-event version date; tentative
+2013,onsite,Africa,7.0,percentage,IGF 2013 Bali.pdf,PDF 19,
+2013,onsite,Asia-Pacific,21.0,percentage,IGF 2013 Bali.pdf,PDF 19,
+2013,onsite,Eastern Europe,3.0,percentage,IGF 2013 Bali.pdf,PDF 19,
+2013,onsite,GRULAC,7.0,percentage,IGF 2013 Bali.pdf,PDF 19,
+2013,onsite,Host country,29.0,percentage,IGF 2013 Bali.pdf,PDF 19,
+2013,onsite,WEOG,33.0,percentage,IGF 2013 Bali.pdf,PDF 19,
+2014,onsite,Africa,190.0,count,2014 IGF final.pdf,PDF 17,
+2014,onsite,Asia-Pacific,405.0,count,2014 IGF final.pdf,PDF 17,
+2014,onsite,Eastern Europe,133.0,count,2014 IGF final.pdf,PDF 17,
+2014,onsite,GRULAC,150.0,count,2014 IGF final.pdf,PDF 17,
+2014,onsite,Host country,745.0,count,2014 IGF final.pdf,PDF 17,
+2014,onsite,WEOG,780.0,count,2014 IGF final.pdf,PDF 17,
+2015,onsite,Africa,5.0,percentage,2015 IGF Report Part I.pdf,PDF 374,
+2015,onsite,Asia-Pacific,8.0,percentage,2015 IGF Report Part I.pdf,PDF 374,
+2015,onsite,Eastern Europe,3.0,percentage,2015 IGF Report Part I.pdf,PDF 374,
+2015,onsite,GRULAC,9.0,percentage,2015 IGF Report Part I.pdf,PDF 374,
+2015,onsite,Host country,49.0,percentage,2015 IGF Report Part I.pdf,PDF 374,
+2015,onsite,WEOG,26.0,percentage,2015 IGF Report Part I.pdf,PDF 374,
+2016,onsite,GRULAC,51.1,percentage,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,Regional Group of Onsite Participants,Only labelled slices; other categories not numerically labelled
+2016,onsite,WEOG,26.9,percentage,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,Regional Group of Onsite Participants,Only labelled slices; other categories not numerically labelled
+2017,online,Africa,367.0,count,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart2/chart6 pie_data,
+2017,online,Asia-Pacific,337.0,count,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart2/chart6 pie_data,
+2017,online,Eastern Europe,98.0,count,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart2/chart6 pie_data,
+2017,online,GRULAC,250.0,count,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart2/chart6 pie_data,
+2017,online,IGO,121.0,count,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart2/chart6 pie_data,
+2017,online,WEOG,488.0,count,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart2/chart6 pie_data,
+2017,onsite,Africa,216.0,count,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart2/chart6 pie_data,
+2017,onsite,Asia-Pacific,367.0,count,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart2/chart6 pie_data,
+2017,onsite,Eastern Europe,161.0,count,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart2/chart6 pie_data,
+2017,onsite,GRULAC,235.0,count,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart2/chart6 pie_data,
+2017,onsite,IGO,122.0,count,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart2/chart6 pie_data,
+2017,onsite,WEOG,918.0,count,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart2/chart6 pie_data,
+2018,onsite,Africa,25.0,percentage,https://www.intgovforum.org/system/files/filedepot/102/igf2018_chairssummary_final_21feb_1.pdf,"Table I, p.2",
+2018,onsite,Asia-Pacific,16.0,percentage,https://www.intgovforum.org/system/files/filedepot/102/igf2018_chairssummary_final_21feb_1.pdf,"Table I, p.2",
+2018,onsite,Eastern Europe,6.0,percentage,https://www.intgovforum.org/system/files/filedepot/102/igf2018_chairssummary_final_21feb_1.pdf,"Table I, p.2",
+2018,onsite,GRULAC,9.0,percentage,https://www.intgovforum.org/system/files/filedepot/102/igf2018_chairssummary_final_21feb_1.pdf,"Table I, p.2",
+2018,onsite,IGO,6.0,percentage,https://www.intgovforum.org/system/files/filedepot/102/igf2018_chairssummary_final_21feb_1.pdf,"Table I, p.2",
+2018,onsite,WEOG,38.0,percentage,https://www.intgovforum.org/system/files/filedepot/102/igf2018_chairssummary_final_21feb_1.pdf,"Table I, p.2",
+2019,onsite,Africa,10.0,percentage,igf_2019_chairs_summary.pdf,PDF 9,
+2019,onsite,Asia-Pacific,12.0,percentage,igf_2019_chairs_summary.pdf,PDF 9,
+2019,onsite,Eastern Europe,9.0,percentage,igf_2019_chairs_summary.pdf,PDF 9,
+2019,onsite,GRULAC,9.0,percentage,igf_2019_chairs_summary.pdf,PDF 9,
+2019,onsite,IGO,5.0,percentage,igf_2019_chairs_summary.pdf,PDF 9,
+2019,onsite,WEOG,55.0,percentage,igf_2019_chairs_summary.pdf,PDF 9,
+2020,online_registrations,Africa,15.0,percentage,https://www.intgovforum.org/en/filedepot_download/4099/2502,IGF 2020 Progress Report p.13,
+2020,online_registrations,Asia-Pacific,17.0,percentage,https://www.intgovforum.org/en/filedepot_download/4099/2502,IGF 2020 Progress Report p.13,
+2020,online_registrations,Eastern Europe,12.0,percentage,https://www.intgovforum.org/en/filedepot_download/4099/2502,IGF 2020 Progress Report p.13,
+2020,online_registrations,GRULAC,13.0,percentage,https://www.intgovforum.org/en/filedepot_download/4099/2502,IGF 2020 Progress Report p.13,
+2020,online_registrations,IGO,8.0,percentage,https://www.intgovforum.org/en/filedepot_download/4099/2502,IGF 2020 Progress Report p.13,
+2020,online_registrations,WEOG,35.0,percentage,https://www.intgovforum.org/en/filedepot_download/4099/2502,IGF 2020 Progress Report p.13,
+2021,combined_reported,Africa,19.0,percentage,IGF 2021 Report Final export.pdf,PDF 51,
+2021,combined_reported,Asia-Pacific,13.0,percentage,IGF 2021 Report Final export.pdf,PDF 51,
+2021,combined_reported,Eastern Europe,32.0,percentage,IGF 2021 Report Final export.pdf,PDF 51,
+2021,combined_reported,GRULAC,6.0,percentage,IGF 2021 Report Final export.pdf,PDF 51,
+2021,combined_reported,IGO,7.0,percentage,IGF 2021 Report Final export.pdf,PDF 51,
+2021,combined_reported,WEOG,23.0,percentage,IGF 2021 Report Final export.pdf,PDF 51,
+2022,combined_reported,Africa,44.0,percentage,IGF2022_summaryreport_final.pdf,PDF 43,
+2022,combined_reported,Asia-Pacific,15.0,percentage,IGF2022_summaryreport_final.pdf,PDF 43,
+2022,combined_reported,Eastern Europe,4.0,percentage,IGF2022_summaryreport_final.pdf,PDF 43,
+2022,combined_reported,GRULAC,8.0,percentage,IGF2022_summaryreport_final.pdf,PDF 43,
+2022,combined_reported,IGO,8.0,percentage,IGF2022_summaryreport_final.pdf,PDF 43,
+2022,combined_reported,WEOG,21.0,percentage,IGF2022_summaryreport_final.pdf,PDF 43,
+2023,combined_reported,Africa,8.0,percentage,IGF 2023 Summary Report.pdf,PDF 48,
+2023,combined_reported,Asia-Pacific,57.0,percentage,IGF 2023 Summary Report.pdf,PDF 48,
+2023,combined_reported,Eastern Europe,3.0,percentage,IGF 2023 Summary Report.pdf,PDF 48,
+2023,combined_reported,GRULAC,7.0,percentage,IGF 2023 Summary Report.pdf,PDF 48,
+2023,combined_reported,IGO,5.0,percentage,IGF 2023 Summary Report.pdf,PDF 48,
+2023,combined_reported,WEOG,20.0,percentage,IGF 2023 Summary Report.pdf,PDF 48,
+2024,combined_reported,Africa,11.0,percentage,IGF 2024 Summary Report Final _0.pdf,PDF 51–52,2024 reported table sums 84%; no normalization
+2024,combined_reported,Asia-Pacific,50.0,percentage,IGF 2024 Summary Report Final _0.pdf,PDF 51–52,2024 reported table sums 84%; no normalization
+2024,combined_reported,Eastern Europe,4.0,percentage,IGF 2024 Summary Report Final _0.pdf,PDF 51–52,2024 reported table sums 84%; no normalization
+2024,combined_reported,GRULAC,2.0,percentage,IGF 2024 Summary Report Final _0.pdf,PDF 51–52,2024 reported table sums 84%; no normalization
+2024,combined_reported,IGO,1.0,percentage,IGF 2024 Summary Report Final _0.pdf,PDF 51–52,2024 reported table sums 84%; no normalization
+2024,combined_reported,WEOG,16.0,percentage,IGF 2024 Summary Report Final _0.pdf,PDF 51–52,2024 reported table sums 84%; no normalization
+2025,combined_reported,Africa,14.0,percentage,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,PDF 61,
+2025,combined_reported,Asia-Pacific,16.0,percentage,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,PDF 61,
+2025,combined_reported,Eastern Europe,5.0,percentage,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,PDF 61,
+2025,combined_reported,GRULAC,9.0,percentage,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,PDF 61,
+2025,combined_reported,IGO,6.0,percentage,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,PDF 61,
+2025,combined_reported,WEOG,50.0,percentage,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,PDF 61,

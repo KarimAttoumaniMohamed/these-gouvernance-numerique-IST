@@ -1,0 +1,12 @@
+meeting,year,snapshot_date,total_reg,onsite_reg,remote_reg,remote_granted,remote_used,waiver_unspecified,remote_usd,onsite_usd,total_usd,ietf_onsite_requests,ietf_onsite_granted,irtf_onsite_requests,irtf_onsite_granted,irtf_travel_awards,source_url,notes
+109,2020,,1246,,,,,250,,,,,,,,,https://datatracker.ietf.org/meeting/109/materials/slides-109-ietf-sessa-ietf-109-administrative-and-operations-plenary-01#page=14,Status of waivers unspecified
+111,2021,,1369,,,,,299,,,,,,,,,https://datatracker.ietf.org/meeting/111/materials/slides-111-ietf-sessa-all-slides-ietf-111-plenary-00.pdf#page=8,Status unspecified
+112,2021,2021-11-02,1037,,,,,210,,,,,,,,,https://datatracker.ietf.org/meeting/112/materials/slides-112-ietf-sessa-all-slides-ietf-112-plenary-02.pdf#page=8,Status unspecified
+114,2022,2022-07-27,1395,619,776,276,234,,,,,2,1,7,6,,https://datatracker.ietf.org/meeting/114/materials/slides-114-ietf-sessa-all-slides-ietf-114-plenary-02#page=11,
+118,2023,2023-11-08,,,,351,,,,,,,,,,,https://datatracker.ietf.org/meeting/118/materials/minutes-118-ietf-202311081600-00#page=3,Almost all used; no numeric exact count
+119,2024,2024-03-20,1429,687,742,310,294,,,,,10,6,1,1,5,https://datatracker.ietf.org/meeting/119/materials/slides-119-ietf-sessa-all-slides-ietf-119-plenary-00#page=11,IRTF travel separately reported; APNIC 20 granted
+120,2024,2024-07-24,1514,833,681,273,258,,,,,25,10,5,2,7,https://datatracker.ietf.org/meeting/120/materials/slides-120-ietf-sessa-all-slides-ietf-120-plenary-01.pdf#page=11,IRTF travel separately reported
+121,2024,2024-11-06,1552,993,559,,240,,70580,12895,83475,20,13,6,3,8,https://datatracker.ietf.org/meeting/121/materials/slides-121-ietf-sessa-ietf-chair-and-iesg-report-slides-00#page=3,Slide reports 44 percent; arithmetic gives 42.93 percent
+122,2025,2025-03-18,1370,764,606,,230,,66040,10465,76505,13,10,11,7,5,https://datatracker.ietf.org/meeting/122/materials/slides-122-ietf-sessa-ietf-122-plenary-slides-00#page=9,IRTF travel included in reported grant count; two IETF requests withdrawn
+123,2025,2025-07-23,1695,1098,597,,283,,85174,14955,100129,29,10,13,11,7,https://datatracker.ietf.org/meeting/123/materials/slides-123-ietf-sessb-ietf-chair-and-iesg-report-slides-00#page=2,IRTF travel included in grant count; two IETF requests withdrawn
+124,2025,2025-11-05,1751,956,795,,413,,112619,20790,133409,23,10,11,11,4,https://datatracker.ietf.org/meeting/124/materials/slides-124-ietf-sessc-ietf-chair-and-iesg-report-slides-00#page=2,IRTF travel included in grant count; one IETF request withdrawn

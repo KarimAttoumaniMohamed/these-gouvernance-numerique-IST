@@ -1,0 +1,17 @@
+year,basis,category,value,unit,source,locator,note
+2006,registrations,Government,28,percentage,IGF 2006-2007 Athens and Rio.pdf,PDF 75 Figure 1,Replaces combined Government and parliament row with disaggregated chart labels
+2006,registrations,Legislator,2,percentage,IGF 2006-2007 Athens and Rio.pdf,PDF 75 Figure 1,Disaggregated chart labels
+2006,registrations,Academic and technical,11,percentage,IGF 2006-2007 Athens and Rio.pdf,PDF 75 Figure 1,Combined category
+2006,registrations,IGO,5,percentage,IGF 2006-2007 Athens and Rio.pdf,PDF 75 Figure 1,Intergovernmental organizations
+2006,registrations,Media,12,percentage,IGF 2006-2007 Athens and Rio.pdf,PDF 75 Figure 1,Media separate
+2007,registrations,Legislator,1,percentage,IGF 2006-2007 Athens and Rio.pdf,PDF 78 Figure 4,New chart label
+2007,registrations,IGO,5,percentage,IGF 2006-2007 Athens and Rio.pdf,PDF 78 Figure 4,New chart label
+2007,registrations,Media,7,percentage,IGF 2006-2007 Athens and Rio.pdf,PDF 78 Figure 4,New chart label
+2008,onsite,International Organizations,3,percentage,https://www.intgovforum.org/en/content/attendance-breakdown-of-the-hyderabad-meeting,Figure 1 table,Not explicitly intergovernmental; broad scenario only
+2008,onsite,Media,14,percentage,https://www.intgovforum.org/en/content/attendance-breakdown-of-the-hyderabad-meeting,Figure 1 table,133 media stated in text among 1280 participants incompatible with 14%; keep published share and flag
+2009,onsite_badges,Civil society,277,count,https://intgovforum.org/en/content/igf-sharm-el-sheikh-attendance-statistics,Attendance paragraph and footnote 1,Badge count
+2009,onsite_badges,Government,416,count,https://intgovforum.org/en/content/igf-sharm-el-sheikh-attendance-statistics,Attendance paragraph and footnote 1,Badge count
+2009,onsite_badges,Private sector,243,count,https://intgovforum.org/en/content/igf-sharm-el-sheikh-attendance-statistics,Attendance paragraph and footnote 1,Business entities
+2009,onsite_badges,IGO,142,count,https://intgovforum.org/en/content/igf-sharm-el-sheikh-attendance-statistics,Attendance paragraph and footnote 1,Intergovernmental organizations
+2009,onsite_badges,Academic and technical,275,count,https://intgovforum.org/en/content/igf-sharm-el-sheikh-attendance-statistics,Attendance paragraph and footnote 1,Combined category
+2009,onsite_badges,Media,127,count,https://intgovforum.org/en/content/igf-sharm-el-sheikh-attendance-statistics,Attendance paragraph and footnote 1,Badge count

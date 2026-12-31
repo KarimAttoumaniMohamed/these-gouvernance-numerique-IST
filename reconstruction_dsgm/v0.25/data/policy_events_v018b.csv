@@ -1,0 +1,20 @@
+﻿year,source_id,pdf_page,dimension,status,target,evidence,measurement
+2012,CS19,7,financial_support,recommendation,developing countries/LDCs,Increase funding and fellowship opportunities for participants lacking own resources,documented policy or implementation; not quantified individual exposure
+2012,CS19,8,remote_access,recommendation,remote participants,Accommodate low-bandwidth connections; retain live transcripts,documented policy or implementation; not quantified individual exposure
+2012,CS19,8,language,recommendation,linguistic groups,Link remote platform with onsite interpretation; expand linguistic diversity subject to resources,documented policy or implementation; not quantified individual exposure
+2012,CS19,8,disability_access,recommendation,persons with disabilities,Improve venue and website accessibility,documented policy or implementation; not quantified individual exposure
+2013,CS09,7,mag_funding,reported_implementation,MAG,39 trips supported; priority to MAG members from developing countries,documented policy or implementation; not quantified individual exposure
+2013,CS09,8,remote_access,reported_implementation,remote participants,All workshops and focus sessions open to remote participants,documented policy or implementation; not quantified individual exposure
+2015,TF15,13,mag_funding,reported_implementation,developing and least-developed countries,MAG missions and eligibility criteria,documented policy or implementation; not quantified individual exposure
+2016,TF18,18,fellowship,reported_implementation,young people,Secretariat fellowship includes young people; fellow joined in 2016,documented policy or implementation; not quantified individual exposure
+2017,TF10,10,remote_access,reported_implementation,remote participants,"Webex participation, live transcripts, manuals and training",documented policy or implementation; not quantified individual exposure
+2018,TF03,16,remote_access,reported_implementation,remote participants,Technical conditions improved toward equal treatment online and onsite,documented policy or implementation; not quantified individual exposure
+2019,TF35,24,travel_support,reported_implementation,eligible applicants,Selection priority to LDC/LLDC/SIDS and underrepresented groups,documented policy or implementation; not quantified individual exposure
+2020,TF22,23,connectivity_support,reported_implementation,eligible online participants,Internet connection cost support,documented policy or implementation; not quantified individual exposure
+2020,TF22,19,disability_access,reported_implementation,visually impaired people,Schedule designed for users with visual impairment,documented policy or implementation; not quantified individual exposure
+2021,TF42,23,nri_grants,reported_implementation,NRI communities,"20 NRI grants; USD 96,518 allocated",documented policy or implementation; not quantified individual exposure
+2022,TF32,25,accessibility_language,reported_implementation,website users,"Website enhancements, W3C-WAI standards and multilingual content reported",documented policy or implementation; not quantified individual exposure
+2022,TF32,28,travel_support,reported_implementation,eligible applicants,Travel assistance and eligibility preferences for underrepresented countries/groups,documented policy or implementation; not quantified individual exposure
+2023,TF02,28,travel_support,reported_implementation,eligible applicants,Travel assistance and eligibility preferences for underrepresented countries/groups,documented policy or implementation; not quantified individual exposure
+2024,TF23,31,travel_support,reported_implementation,eligible applicants,Travel assistance and eligibility preferences for underrepresented countries/groups,documented policy or implementation; not quantified individual exposure
+2025,TF19,40,travel_support,reported_implementation,eligible applicants,Travel assistance and eligibility preferences for underrepresented countries/groups,documented policy or implementation; not quantified individual exposure

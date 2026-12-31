@@ -1,0 +1,21 @@
+year,meetings_in_supplied_extract,meetings_with_award_count,meetings_original_complete_flag,meetings_joint_count_discrepancy,awards_counted_or_reported,country_coded_awards,africa_coded_awards,official_review_chart_approx_awards,official_review_chart_source,official_review_chart_status,annual_coverage_note
+2006,2,2,2,0,5.0,5.0,2.0,5.0,https://www.internetsociety.org/wp-content/uploads/2016/12/TechFellowsToIETF_FINAL.pdf#page=4,approximate_chart_reading,two 2006 pilots only; verified total
+2007,3,1,0,0,5.0,3.0,1.0,15.0,https://www.internetsociety.org/wp-content/uploads/2016/12/TechFellowsToIETF_FINAL.pdf#page=4,approximate_chart_reading,cohort-level lower coverage; see meeting statuses
+2008,3,1,1,0,6.0,6.0,2.0,22.0,https://www.internetsociety.org/wp-content/uploads/2016/12/TechFellowsToIETF_FINAL.pdf#page=4,approximate_chart_reading,cohort-level lower coverage; see meeting statuses
+2009,3,3,2,0,31.0,27.0,9.0,31.0,https://www.internetsociety.org/wp-content/uploads/2016/12/TechFellowsToIETF_FINAL.pdf#page=4,approximate_chart_reading,cohort-level lower coverage; see meeting statuses
+2010,3,0,0,0,,,,30.0,https://www.internetsociety.org/wp-content/uploads/2016/12/TechFellowsToIETF_FINAL.pdf#page=4,approximate_chart_reading,cohort-level lower coverage; see meeting statuses
+2011,3,1,1,1,12.0,12.0,3.0,27.0,https://www.internetsociety.org/wp-content/uploads/2016/12/TechFellowsToIETF_FINAL.pdf#page=4,approximate_chart_reading,cohort-level lower coverage; see meeting statuses
+2012,3,3,3,1,38.0,38.0,9.0,39.0,https://www.internetsociety.org/wp-content/uploads/2016/12/TechFellowsToIETF_FINAL.pdf#page=4,approximate_chart_reading,cohort-level lower coverage; see meeting statuses
+2013,3,3,3,0,45.0,45.0,8.0,45.0,https://www.internetsociety.org/wp-content/uploads/2016/12/TechFellowsToIETF_FINAL.pdf#page=4,approximate_chart_reading,cohort-level lower coverage; see meeting statuses
+2014,3,1,1,0,11.0,11.0,1.0,32.0,https://www.internetsociety.org/wp-content/uploads/2016/12/TechFellowsToIETF_FINAL.pdf#page=4,approximate_chart_reading,cohort-level lower coverage; see meeting statuses
+2015,3,3,2,0,42.0,28.0,3.0,43.0,https://www.internetsociety.org/wp-content/uploads/2016/12/TechFellowsToIETF_FINAL.pdf#page=4,approximate_chart_reading,cohort-level lower coverage; see meeting statuses
+2016,3,3,3,0,39.0,39.0,7.0,,,unobserved,not reconciled with independent official cumulative total
+2017,3,3,3,0,41.0,41.0,9.0,,,unobserved,not reconciled with independent official cumulative total
+2018,3,3,3,0,33.0,33.0,11.0,,,unobserved,not reconciled with independent official cumulative total
+2019,1,1,1,0,9.0,9.0,3.0,,,unobserved,last published cohort only; later meetings unknown
+2020,0,0,0,0,,,,,,unobserved,programme archive does not establish an annual zero
+2021,0,0,0,0,,,,,,unobserved,programme archive does not establish an annual zero
+2022,0,0,0,0,,,,,,unobserved,programme archive does not establish an annual zero
+2023,0,0,0,0,,,,,,unobserved,programme archive does not establish an annual zero
+2024,0,0,0,0,,,,,,unobserved,programme archive does not establish an annual zero
+2025,0,0,0,0,,,,,,unobserved,programme archive does not establish an annual zero

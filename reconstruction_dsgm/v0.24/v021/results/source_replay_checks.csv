@@ -1,0 +1,7 @@
+implementation,n_compared_cells,max_abs_error,pass_check
+colab_static,160,2.7755575615628914e-16,True
+colab_dashboard_on,160,6.661338147750939e-16,True
+colab_dashboard_off,160,2.220446049250313e-16,True
+thesis_none,160,3.3306690738754696e-16,True
+thesis_moderate,160,3.3306690738754696e-16,True
+thesis_aggressive,160,4.440892098500626e-16,True

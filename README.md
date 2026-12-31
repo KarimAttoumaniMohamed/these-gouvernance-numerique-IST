@@ -96,6 +96,7 @@ these-gouvernance-numerique-IST/
 │   ├── icann86_codage.py            ← Codage I-S-T des 25 sessions de l'ICANN86 (Annexe C)
 │   └── en/                          ← Scripts des figures de la version anglaise (étiquettes traduites)
 │
+├── simulateur/                      ← Simulateur interactif (page autonome) et test de concordance
 ├── resultats/                       ← Sorties numériques de référence des scripts
 ├── figures_these/                   ← Figures du manuscrit (numérotation de la thèse)
 ├── figures_these_en/                ← Figures de la version anglaise du manuscrit
@@ -107,12 +108,17 @@ these-gouvernance-numerique-IST/
     └── README_data_EN.md            ← Version anglaise
 ```
 
+### Reconstruction empirique du DSGM (v3.2.0)
+
+Le dossier `reconstruction_dsgm/` contient les données agrégées IGF et IETF (2006-2025), leurs sources, les scripts et les tests menés après la soutenance. **Il ne réplique pas le R² = 0,82 de l'article et ne valide pas la dynamique du DSGM.** Par catégorie d'acteurs, le modèle réduit fait à peine mieux que la moyenne de chaque acteur (R² de test : 0,47 contre 0,42). Le sous-dossier `v0.24/` ajoute la base IGF issue des rapports, la composition à quatre groupes et celle des signatures de RFC ; son README en donne la lecture. Les tables agrégées de toutes les sources et le catalogue des documents (titre, empreinte SHA-256, site d'origine) sont dans `v0.24/donnees/`. Le sous-dossier `v0.25/` produit les figures 3.3 à 3.8 et les spécifications réduites du chapitre 3. Les rapports sources et les listes nominatives ne sont pas redistribués.
+
 ### Correspondance entre figures du manuscrit et scripts
 
 | Figure du manuscrit | Script | Fichier produit |
 |---|---|---|
-| 3.1 | `generate_figures.py` → `generate_figure_3_1` | `Figure_3_1_DSGM_reseau_participation` |
-| 3.2 | `generate_figures.py` → `generate_figure_3_2` | `Figure_3_2_participation_scenarios` |
+| 3.1 | `figure_3_1_dsgm.py` | `Figure_3_1_DSGM_reseau` |
+| 3.2 | `figure_3_2_dsgm.py` | `Figure_3_2_participation_scenarios` |
+| 3.3 à 3.8 | `reconstruction_dsgm/v0.25/analysis.py` | `reconstruction_dsgm/v0.25/figures/fig_3_3` à `fig_3_8` |
 | 4.1 | `energie.py` | `Figure_4_1_demande_IA` |
 | 4.2 | `generate_figures.py` → `generate_figure_4_2` | `Figure_4_2_lambda_orchestration` |
 | 5.1 | `figure_5_1_dti.py` | `Figure_5_1_DTI` |
@@ -121,11 +127,11 @@ these-gouvernance-numerique-IST/
 | 6.3 | `figure_6_2_6_3.py` | `Figure_6_3_sensibilite_lambda` |
 | 6.4 | `figure_6_4_comores.py` | `Figure_6_4_cas_Comores` |
 
-Les fonctions `generate_figure_4_1`, `generate_figure_5_1`, `generate_figure_6_1`, `generate_figure_6_2` et `generate_figure_6_3` de `generate_figures.py` produisent les figures de la version 2.0 ; elles sont conservées pour l'historique et ne correspondent plus au manuscrit. `figure_6_2_6_3.py` reprend les simulations de `generate_figure_6_1` et `generate_figure_6_2` (mêmes scénarios, mêmes paramètres) dans la mise en page du manuscrit. Le dossier `figures_these/` contient les neuf figures sous la numérotation du manuscrit.
+Les fonctions `generate_figure_4_1`, `generate_figure_5_1`, `generate_figure_6_1`, `generate_figure_6_2` et `generate_figure_6_3` de `generate_figures.py` produisent les figures de la version 2.0 ; elles sont conservées pour l'historique et ne correspondent plus au manuscrit. `figure_6_2_6_3.py` reprend les simulations de `generate_figure_6_1` et `generate_figure_6_2` (mêmes scénarios, mêmes paramètres) dans la mise en page du manuscrit. Le dossier `figures_these/` contient neuf figures sous la numérotation du manuscrit (3.1, 3.2 et 4.1 à 6.4).
 
 ### Version anglaise du manuscrit
 
-Une traduction anglaise de la thèse (version complémentaire, le dépôt officiel restant en français) utilise six figures régénérées avec des étiquettes en anglais et des décimales à point. Les scripts se trouvent dans `simulation/en/` ; ils importent les fonctions du modèle depuis `simulation/` (`generate_figures.py`, `dti.py`) et n'en modifient aucun paramètre : seules les étiquettes changent. Les figures 3.1, 3.2 et 4.2, déjà en anglais (articles IEEE), ne sont pas dupliquées.
+Une traduction anglaise de la thèse (version complémentaire, le dépôt officiel restant en français) utilise six figures régénérées avec des étiquettes en anglais et des décimales à point. Les scripts se trouvent dans `simulation/en/` ; ils importent les fonctions du modèle depuis `simulation/` (`generate_figures.py`, `dti.py`) et n'en modifient aucun paramètre : seules les étiquettes changent. La figure 4.2, déjà en anglais (article IEEE), n'est pas dupliquée. Les figures 3.1 et 3.2, refaites en v3.2.0 avec des étiquettes en français, restent à traduire.
 
 | Figure | Script (`simulation/en/`) | Fichier produit (`figures_these_en/`) |
 |---|---|---|
@@ -162,7 +168,7 @@ Paramètres : `ModelParameters` dans `generate_figures.py` (α = 0,35 ; β = 0,3
 
 - **Reproductibles depuis ce dépôt** : toutes les simulations et tous les calculs des chapitres 4, 5 et 6 (Tableaux 4.I, 5.IV, 6.II ; analyses de robustesse ; Figures 4.1 à 6.4). Les sorties de référence figurent dans `resultats/`.
 - **Reproductibles avec les transcriptions de l'ICANN** : le codage des 25 sessions de l'ICANN86 (section 6.3.7, Annexe C). `data/icann86_sessions.csv` contient les comptages par session, dont `icann86_codage.py` tire la synthèse de l'Annexe C. Le même script recalcule les comptages à partir des transcriptions VTT publiées par l'ICANN (`--transcripts DOSSIER`), qui ne sont pas redistribuées ici ; les fils de discussion (chat) des sessions ne sont pas utilisés.
-- **Partiellement reproductibles** : le chapitre 3. Les scripts régénèrent les visualisations et simulations du DSGM (Figures 3.1 et 3.2) à partir de poids et de paramètres renseignés dans le code. Ils ne refont ni l'extraction des données historiques IGF/IETF ni les calculs statistiques de l'article (R² = 0,82, intervalle de confiance) : ces valeurs sont reprises de Karim & Velo (2025a) et ne sont pas recalculées. Les jeux de données historiques ne sont pas inclus dans ce dépôt.
+- **Partiellement reproductibles** : le chapitre 3. Les scripts régénèrent les visualisations et simulations du DSGM (Figures 3.1 et 3.2) à partir de poids et de paramètres renseignés dans le code. Ils ne refont ni l'extraction des données historiques IGF/IETF ni les calculs statistiques de l'article (R² = 0,82, intervalle de confiance) : ces valeurs sont reprises de Karim & Velo (2025a) et ne sont pas recalculées. Les données agrégées reconstruites après la soutenance sont dans `reconstruction_dsgm/`.
 - **Non publiés** : les réponses individuelles aux deux questionnaires (n = 8 et n = 9), qui contiennent des données personnelles ; seuls des résultats agrégés figurent dans la thèse.
 
 ---
@@ -191,9 +197,13 @@ pip install -r requirements.txt
 
 ## Utilisation
 
+### Explorer les modèles sans installer Python
+
+Ouvrir `simulateur/index.html` dans un navigateur. La page fonctionne hors connexion et n'envoie aucune donnée. Elle recalcule G(t) (chapitre 6), le DTI (chapitre 5), la demande énergétique (chapitre 4) et le DSGM (chapitre 3) avec les paramètres du manuscrit, modifiables. Les paramètres sont posés, non estimés : c'est un outil d'exploration, pas de prévision. Voir `simulateur/README.md`.
+
 ### Générer les figures du manuscrit
 
-Les neuf figures du manuscrit s'obtiennent avec les commandes de la section « Reproduire les résultats du manuscrit » ci-dessus, complétées par `generate_figures.py` pour les Figures 3.1, 3.2 et 4.2. Chaque script enregistre ses figures dans le répertoire courant, en PNG et en SVG (sauf la Figure 6.1, en PNG).
+Neuf figures du manuscrit (3.1, 3.2 et 4.1 à 6.4) s'obtiennent avec les commandes de la section « Reproduire les résultats du manuscrit » ci-dessus, complétées par `figure_3_1_dsgm.py`, `figure_3_2_dsgm.py` et `generate_figures.py` (Figure 4.2). Chaque script enregistre ses figures dans le répertoire courant, en PNG et en SVG (sauf la Figure 6.1, en PNG).
 
 `python simulation/generate_figures.py` produit en outre les huit figures historiques de la version 2.0 (dossier `figures/`), qui ne correspondent plus au manuscrit pour 4.1, 5.1 et 6.1 à 6.3.
 
@@ -236,7 +246,7 @@ hist = g.run_simulation_G(sc_custom, g.ModelParameters(), T)
 
 ## Figures produites
 
-Les neuf figures du manuscrit sont dans `figures_these/`, par exemple :
+Neuf figures du manuscrit (3.1, 3.2 et 4.1 à 6.4) sont dans `figures_these/`, par exemple :
 
 ![Figure 5.1](figures_these/Figure_5_1_DTI.png)
 
@@ -253,9 +263,9 @@ la section [Écarts articles → thèse](#écarts-articles--thèse-versions-20-e
 ### Asymétries de participation (Figure 3.1 — Karim & Velo, 2025a)
 - 92 % des positions de leadership à l'IETF sont détenues par le Nord global
 - La proximité géographique des lieux de réunion explique 68 % de la variance
-  de la participation (R² = 0,68, p < 0,01)
+  de la participation (R² = 0,68, p < 0,01 ; valeur de l'article, non recalculée)
 - Des réformes ciblées pourraient accroître la participation du Sud global
-  de 120 à 150 % en cinq ans (modèle DSGM, R² = 0,82)
+  de 120 à 150 % en cinq ans (résultat rapporté par l'article Karim & Velo, 2025a ; non répliqué, voir `reconstruction_dsgm/`)
 
 ### Contraintes énergétiques (Figures 4.1 et 4.2 — Karim & Velo, 2025b)
 - Une interaction IA consomme 145 à 250 fois plus d'énergie qu'un usage web
@@ -294,7 +304,7 @@ la section [Écarts articles → thèse](#écarts-articles--thèse-versions-20-e
 
 ## Écarts articles → thèse (versions 2.0 et 3.x)
 
-La version 3.0 (octobre 2026) accompagne la révision du manuscrit : DTI révisé (borné et monotone), projections énergétiques recalculées sans double projection pour l'année 2030, X₀ = 0,80 pour les Comores, analyses de robustesse et figures sous la numérotation de la thèse. Les calculs correspondants sont dans les scripts ajoutés listés plus haut. La version 3.0.1 harmonise les libellés de la Figure 5.1 (script et image) avec le manuscrit ; les résultats numériques sont inchangés. La version 3.1.0 consolide le dépôt pour les versions française et anglaise du manuscrit : `figure_6_2_6_3.py` produit les Figures 6.2 et 6.3 dans la mise en page du manuscrit (le dossier `figures_these/` contenait jusque-là les versions de `generate_figures.py`, aux données identiques mais à la mise en page différente) ; scripts et figures de la version anglaise (`simulation/en/`, `figures_these_en/`) ; codage des sessions de l'ICANN86 (`icann86_codage.py`, `data/icann86_sessions.csv`), annoncé dans la thèse mais absent des versions précédentes ; documentation en anglais (`README_EN.md`, `data/README_data_EN.md`) ; métadonnées de citation (`CITATION.cff`, `.zenodo.json`). Les résultats numériques sont inchangés.
+La version 3.0 (octobre 2026) accompagne la révision du manuscrit : DTI révisé (borné et monotone), projections énergétiques recalculées sans double projection pour l'année 2030, X₀ = 0,80 pour les Comores, analyses de robustesse et figures sous la numérotation de la thèse. Les calculs correspondants sont dans les scripts ajoutés listés plus haut. La version 3.0.1 harmonise les libellés de la Figure 5.1 (script et image) avec le manuscrit ; les résultats numériques sont inchangés. La version 3.1.0 consolide le dépôt pour les versions française et anglaise du manuscrit : `figure_6_2_6_3.py` produit les Figures 6.2 et 6.3 dans la mise en page du manuscrit (le dossier `figures_these/` contenait jusque-là les versions de `generate_figures.py`, aux données identiques mais à la mise en page différente) ; scripts et figures de la version anglaise (`simulation/en/`, `figures_these_en/`) ; codage des sessions de l'ICANN86 (`icann86_codage.py`, `data/icann86_sessions.csv`), annoncé dans la thèse mais absent des versions précédentes ; documentation en anglais (`README_EN.md`, `data/README_data_EN.md`) ; métadonnées de citation (`CITATION.cff`, `.zenodo.json`). Les résultats numériques sont inchangés. La version 3.2.0 (décembre 2026) accompagne les corrections postérieures à la soutenance ; voir `CHANGELOG.md`.
 
 
 La version 1.0 de ce dépôt (2025) reprenait les résultats des articles. La
@@ -343,8 +353,8 @@ https://doi.org/10.1038/sdata.2016.18
 
 | Version | DOI |
 |---|---|
-| Toutes versions (DOI de concept, renvoie à la dernière version) | [10.5281/zenodo.20242474](https://doi.org/10.5281/zenodo.20242474) |
-| v3.1.0 — consolidation des versions française et anglaise, codage ICANN86 ; version citée dans la thèse | [10.5281/zenodo.23591446](https://doi.org/10.5281/zenodo.23591446) |
+| Toutes versions (DOI de concept, renvoie à la dernière version) ; à citer avec « version 3.2.0 » | [10.5281/zenodo.20242474](https://doi.org/10.5281/zenodo.20242474) |
+| v3.1.0 — consolidation des versions française et anglaise, codage ICANN86 | [10.5281/zenodo.23591446](https://doi.org/10.5281/zenodo.23591446) |
 | v3.0 — version révisée de la thèse (octobre 2026) | [10.5281/zenodo.23557473](https://doi.org/10.5281/zenodo.23557473) |
 | v3.0.1 — libellés de la Figure 5.1 harmonisés avec le manuscrit | [10.5281/zenodo.23562079](https://doi.org/10.5281/zenodo.23562079) |
 | v2.0 — version de la thèse (2026) | [10.5281/zenodo.23063106](https://doi.org/10.5281/zenodo.23063106) |
@@ -387,11 +397,11 @@ Si vous utilisez ce code ou ces résultats dans vos travaux, merci de citer :
 @software{karim2026code,
   author    = {Karim Attoumani Mohamed and Jérôme Velo},
   title     = {these-gouvernance-numerique-IST : code source et figures
-               de la th{\`e}se (version 3.1.0)},
+               de la th{\`e}se (version 3.2.0)},
   year      = {2026},
   publisher = {Zenodo},
-  version   = {v3.1.0},
-  doi       = {10.5281/zenodo.23591446}
+  version   = {v3.2.0},
+  doi       = {10.5281/zenodo.20242474}
 }
 
 @unpublished{karim2026uaminifu,
@@ -422,12 +432,12 @@ Voir le fichier [LICENSE](LICENSE) pour les termes complets.
 
 **Karim Attoumani Mohamed**
 Université de Toamasina — Faculté des Sciences et Technologies
-attoukarim@gmail.com
+attoukarim[@]gmail.com
 
 **Jérôme Velo** (directeur de thèse)
 Université de Toamasina — Faculté des Sciences et Technologies
-zjvelo@gmail.com
+zjvelo[@]gmail.com
 
 ---
 
-*Dépôt créé en 2025 — Version 3.1.0 (octobre 2026), alignée sur le manuscrit révisé de la thèse et sa version anglaise*
+*Dépôt créé en 2025 — Version 3.2.0 (décembre 2026), alignée sur le manuscrit corrigé après la soutenance*

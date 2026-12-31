@@ -1,0 +1,90 @@
+year|metric|value|qualifier|source_file|pdf_page|selection|note
+2006|registrations|1350|reported|IGF 2006-2007 Athens and Rio.pdf|74|primary|Registered participants, not attendance
+2006|government_delegations|97|reported|IGF 2006-2007 Athens and Rio.pdf|74|primary|Government delegations not total countries
+2007|onsite_participants|1363|reported|IGF 2006-2007 Athens and Rio.pdf|77|primary|Meeting attendance, physical context; press separately described p239
+2007|countries_onsite|109|reported|IGF 2006-2007 Athens and Rio.pdf|77|primary|Countries of delegates
+2007|registrations|2100|reported|IGF 2006-2007 Athens and Rio.pdf|239|primary|Prior registration, not attendance
+2008|onsite_participants|1280|reported|IGF 2008 Hyderabad.pdf|15|primary|Final attendance
+2008|onsite_participants|1400|strict_lower_bound|IGF 2008 Hyderabad.pdf|423|alternative|Workshop report gives more than 1400; differs from final attendance
+2008|onsite_participants|1200|strict_lower_bound|IGF 2008 Hyderabad.pdf|415|alternative|Closing statement more than 1200
+2008|countries_onsite|94|reported|IGF 2008 Hyderabad.pdf|415|primary|Closing statement
+2008|remote_participants|522|reported|IGF 2010 Vilnius.pdf|11|primary|Retrospective; remote hubs only in context
+2009|participants_scope_unspecified|1800|strict_lower_bound|IGF 2009 sharm el sheikh.pdf|125|primary|Meeting attendance, no explicit modality
+2009|countries_scope_unspecified|112|reported|IGF 2009 sharm el sheikh.pdf|125|primary|Attendance passage
+2009|countries_scope_unspecified|100|approximate|IGF 2009 sharm el sheikh.pdf|6|alternative|Introductory account some 100
+2010|registrations|2000|strict_lower_bound|IGF 2010 Vilnius.pdf|361|primary|Registered
+2010|onsite_participants|1451|reported|IGF 2010 Vilnius.pdf|361|primary|Attendance discussion
+2010|onsite_participants|1461|reported|IGF 2010 Vilnius.pdf|29|alternative|Other summary differs by 10
+2010|remote_hub_participants|1300|strict_lower_bound|IGF 2010 Vilnius.pdf|361|primary|Excludes individual remote viewers
+2010|remote_hub_participants|600|strict_lower_bound|IGF 2010 Vilnius.pdf|29|alternative|Other passage gives more than 600
+2010|combined_participants|2750|strict_lower_bound|IGF 2010 Vilnius.pdf|361|primary|Onsite plus hub participants only
+2010|countries_combined|107|reported|IGF 2010 Vilnius.pdf|361|primary|Physical and remote in combined count
+2011|badges|2000|strict_lower_bound|IGF 2011 Nairobi.pdf|29|primary|Badges issued, not verified attendance
+2011|onsite_participants|2000|approximate|IGF 2011 Nairobi.pdf|232|primary|Workshop account some 2000
+2011|government_delegations|125|reported|IGF 2011 Nairobi.pdf|29|primary|Governments, not country count
+2011|remote_hubs|47|reported|IGF 2011 Nairobi.pdf|29|primary|Locations
+2011|remote_hub_participants|823|strict_lower_bound|IGF 2011 Nairobi.pdf|29|primary|More than 823
+2011|remote_connections|2500|approximate|IGF 2011 Nairobi.pdf|29|primary|Connections not people
+2011|countries_remote_connections|89|reported|IGF 2011 Nairobi.pdf|29|primary|Countries of connections
+2012|onsite_participants|1600|strict_lower_bound|IGF 2012 Baku.pdf|19|primary|Chair summary delegates
+2012|onsite_participants|1630|strict_lower_bound|IGF 2012 Baku.pdf|259|alternative|Closing statement higher lower bound
+2012|countries_onsite|128|reported|IGF 2012 Baku.pdf|19|primary|Countries of delegates
+2012|remote_unique_ips|3800|reported|IGF 2012 Baku.pdf|6|primary|IP addresses not persons
+2012|remote_hubs|52|reported|IGF 2012 Baku.pdf|19|primary|Hub count
+2013|badges|2632|reported|IGF 2013 Bali.pdf|19|primary|Footnote 10: number of badges printed; not checked presence
+2013|countries_onsite|111|reported|IGF 2013 Bali.pdf|19|primary|Countries reported in badge-based statistics
+2013|remote_connections|1700|reported|IGF 2013 Bali.pdf|19|primary|Connections to meetings
+2013|countries_remote_connections|83|reported|IGF 2013 Bali.pdf|19|primary|Countries of connections
+2014|onsite_participants|2403|reported|2014 IGF final.pdf|17|primary|Statistics on Participation
+2014|remote_participants|1291|reported|2014 IGF final.pdf|17|primary|Remote participants; overlap with hubs unknown
+2014|remote_hubs|60|reported|2014 IGF final.pdf|17|primary|Hub count
+2014|remote_hub_participants|1852|estimated|2014 IGF final.pdf|17|primary|Estimated hub participants; not added to remote counts
+2014|countries_scope_unspecified|144|reported|2014 IGF final.pdf|17|primary|Countries represented in statistics
+2014|combined_participants|3500|strict_lower_bound|2014 IGF final.pdf|10|primary|Report summary more than 3500
+2015|registrations|2400|strict_lower_bound|2015 IGF Report Part I.pdf|6|primary|Registered participants
+2015|countries_registrations|116|strict_lower_bound|2015 IGF Report Part I.pdf|6|primary|Over 116 countries
+2015|onsite_participants|2137|reported|2015 IGF Report Part I.pdf|372|primary|Participation report cards analysis
+2015|countries_onsite|112|reported|2015 IGF Report Part I.pdf|372|primary|Present
+2015|remote_hubs|50|reported|2015 IGF Report Part I.pdf|372|primary|Hub count
+2015|remote_hub_participants|2000|reported|2015 IGF Report Part I.pdf|372|primary|Further 2000 people; rounded-looking count preserved
+2016|onsite_participants|2000|strict_lower_bound|igf11_full_report_final_2018.pdf|10|primary|2016 edition, despite filename
+2016|countries_onsite|123|reported|igf11_full_report_final_2018.pdf|10|primary|Delegates
+2017|onsite_participants|2000|strict_lower_bound|igf_book_2017.pdf|8|primary|In person
+2017|countries_onsite|142|strict_lower_bound|igf_book_2017.pdf|10|primary|Over 142 countries
+2018|combined_participants|3000|strict_lower_bound|igf2018_chairssummary.pdf|8|primary|Both modes, online included
+2018|countries_scope_unspecified|143|reported|igf2018_chairssummary.pdf|8|primary|Paris welcomed participants from 143 countries
+2018|remote_participants|1000|approximate|igf2018_chairssummary.pdf|8|primary|Included in 3000+ total
+2018|countries_remote|101|reported|igf2018_chairssummary.pdf|8|primary|Online countries
+2019|onsite_participants|3679|reported|igf_2019_chairs_summary.pdf|2|primary|Delegates separate from online
+2019|countries_onsite|161|reported|igf_2019_chairs_summary.pdf|2|primary|Delegates
+2019|countries_scope_unspecified|111|reported|progress_report_igf_2019_finv2.pdf|26|alternative|Different reported scope; use Chair summary
+2019|remote_participants|2925|reported|igf_2019_chairs_summary.pdf|2|primary|Online; no confirmed deduplication
+2019|webcast_views|12000|approximate|igf_2019_chairs_summary.pdf|2|primary|Views not persons
+2020|registrations|6149|reported|IGF 2020 15th_igf_report_24feb21.pdf|9|primary|Virtual edition
+2020|countries_registrations|173|reported|IGF 2020 15th_igf_report_24feb21.pdf|9|primary|Registration geography
+2020|onsite_participants|0|structural_zero|IGF 2020 15th_igf_report_24feb21.pdf|9|primary|Fully virtual event, excluded from physical participation comparisons
+2020|remote_connections|20929|reported|IGF 2020 15th_igf_report_24feb21.pdf|9|primary|Session connections
+2021|registrations|10371|reported|IGF 2021 Report Final export.pdf|10|primary|Registered, not presence
+2021|countries_registrations|175|reported|IGF 2021 Report Final export.pdf|10|primary|Countries of registrants
+2021|onsite_participants|2700|strict_lower_bound|IGF 2021 Report Final export.pdf|10|primary|Over 2700
+2022|combined_participants|5120|reported|IGF2022_summaryreport_final.pdf|43|primary|Annex A, both modes
+2022|onsite_participants|2520|reported|IGF2022_summaryreport_final.pdf|43|primary|Annex A
+2022|remote_participants|2600|reported|IGF2022_summaryreport_final.pdf|43|primary|Annex A
+2022|countries_combined|170|reported|IGF2022_summaryreport_final.pdf|13|primary|Combined attendance
+2023|registrations|11145|reported|IGF 2023 Summary Report.pdf|12|primary|Registrants
+2023|countries_scope_unspecified|178|reported|IGF 2023 Summary Report.pdf|12|primary|Summary countries, annex p48 describes onsite
+2023|onsite_participants|6279|reported|IGF 2023 Summary Report.pdf|48|primary|Annex
+2023|countries_onsite|178|reported|IGF 2023 Summary Report.pdf|48|primary|Annex explicitly specifies onsite
+2023|remote_participants|3000|strict_lower_bound|IGF 2023 Summary Report.pdf|48|primary|Over 3000
+2024|registrations|11749|reported|IGF 2024 Summary Report Final _0.pdf|12|primary|Registry
+2024|onsite_participants|7343|reported|IGF 2024 Summary Report Final _0.pdf|51|primary|Statistical annex
+2024|onsite_participants|11000|reported|IGF 2024 Summary Report Final _0.pdf|10|alternative|Host foreword contradicts annex; do not merge
+2024|countries_onsite|144|reported|IGF 2024 Summary Report Final _0.pdf|51|primary|Annex UN member states
+2024|countries_onsite|170|reported|IGF 2024 Summary Report Final _0.pdf|10|alternative|Host foreword, contrary to annex
+2024|remote_participants|2800|strict_lower_bound|IGF 2024 Summary Report Final _0.pdf|51|primary|Additional online
+2024|combined_participants|10000|strict_lower_bound|IGF 2024 Summary Report Final _0.pdf|51|primary|Explicit overall exceeded 10000
+2025|registrations|9435|strict_lower_bound|IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf|13|primary|Registered 9435+
+2025|onsite_participants|3435|reported|IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf|61|primary|Annex
+2025|countries_onsite|165|reported|IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf|61|primary|Onsite UN members
+2025|remote_participants|6000|strict_lower_bound|IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf|61|primary|Additional 6000+
+2025|combined_participants|9435|strict_lower_bound|IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf|61|primary|Overall combined exceeded 9435

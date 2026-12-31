@@ -17,26 +17,27 @@ traitement appliqué et les figures concernées.
 Données longitudinales de participation aux Forums sur la gouvernance de
 l'Internet couvrant 20 éditions (d'Athènes en 2006 à Lillestrøm en 2025). Incluent la
 distribution géographique des participants, la représentation régionale dans
-les sessions, les données de financement des bourses de voyage et la
-répartition linguistique des documents préparatoires.
+les sessions et les contributions au fonds principal, selon leur disponibilité.
 
 **Source**
 Secrétariat de l'IGF, Nations Unies.
 https://www.intgovforum.org/
 
 **Référence bibliographique**
-IGF Secretariat. (2025). *IGF Secretariat Data (2006–2025)*.
-Unpublished dataset.
+IGF Secretariat. (2006–2025). *Rapports annuels et statistiques de
+participation*. Nations Unies. https://www.intgovforum.org/
 
 **Conditions d'accès**
-Les données agrégées de participation sont publiquement accessibles sur le
-portail officiel de l'IGF. Les données détaillées ont été obtenues dans le
-cadre de la recherche académique auprès du Secrétariat de l'IGF. Ces données
-ne peuvent pas être redistribuées sans autorisation préalable.
+Données extraites par l'auteur des rapports publics de l'IGF.
+**Rectificatif (v3.2.0)** : les versions précédentes mentionnaient un jeu de
+données non publié obtenu auprès du Secrétariat. Aucun jeu de ce type n'a été
+utilisé pour cette série.
 
 **Traitement appliqué**
-- Nettoyage des données manquantes par interpolation linéaire (années 2008
-  et 2012 — données partielles)
+- Aucune interpolation dans la reconstruction (`reconstruction_dsgm/`) : 2016
+  reste manquante et 2012 préliminaire pour la part africaine. Les versions
+  précédentes annonçaient une interpolation pour 2008 et 2012, dont le calcul
+  n'a pas été retrouvé
 - Normalisation des catégories régionales selon la classification ONU
 - Construction des indicateurs de représentation par calcul des ratios de
   participation relative rapportés à la part de la population mondiale et
@@ -80,7 +81,8 @@ académique. API REST officielle disponible sans authentification.
 - Calcul des coefficients de Gini pour la concentration géographique des
   réunions et des auteurs (Gini = 0,72 pour les lieux de réunion)
 - Analyse de variance (ANOVA) pour identifier les facteurs explicatifs de
-  la participation régionale (R² = 0,68, p < 0,01)
+  la participation régionale (R² = 0,68, p < 0,01 ; valeur de l'article, non
+  recalculée ici)
 
 **Figures concernées**
 3.1, 3.2
@@ -344,4 +346,4 @@ https://doi.org/10.1038/sdata.2016.18
 
 ---
 
-*Dernière mise à jour : octobre 2026 — Version 3.1.0 (alignée sur le manuscrit révisé de la thèse). Version anglaise : [README_data_EN.md](README_data_EN.md)*
+*Dernière mise à jour : décembre 2026 — Version 3.2.0. Version anglaise : [README_data_EN.md](README_data_EN.md)*

@@ -1,0 +1,138 @@
+{
+  "verified_inputs": 7,
+  "original_dsgm_r2": null,
+  "full_model_validated_rows": 0,
+  "igf_eligible_same_scope_series": 0,
+  "rfc_bound_rows": 240,
+  "rfc_index_bound_rows": 40,
+  "reproduced_v019_metric_rows": 24,
+  "primary_test": [
+    {
+      "spec": "strict__all_slots",
+      "model": "linear_shrinkage",
+      "split": "historical_test",
+      "r2_pooled": 0.9925051760261374,
+      "r2_within_category_centered": -1.0189784804834043,
+      "rmse_pp": 2.0105365804614026,
+      "mae_pp": 0.9066077246456086,
+      "skill_vs_training_mean": -0.8544165597365274,
+      "n_years": 6,
+      "n_cells": 36
+    },
+    {
+      "spec": "strict__all_slots",
+      "model": "hellinger_shrinkage",
+      "split": "historical_test",
+      "r2_pooled": 0.9924083098481985,
+      "r2_within_category_centered": -1.0450725861525387,
+      "rmse_pp": 2.0234873690219186,
+      "mae_pp": 0.9173805546487036,
+      "skill_vs_training_mean": -0.8783837996710373,
+      "n_years": 6,
+      "n_cells": 36
+    },
+    {
+      "spec": "strict__all_slots",
+      "model": "training_mean",
+      "split": "historical_test",
+      "r2_pooled": 0.9959583924472032,
+      "r2_within_category_centered": -0.08874053668408655,
+      "rmse_pp": 1.4764145986528694,
+      "mae_pp": 0.8160907475267366,
+      "skill_vs_training_mean": 0.0,
+      "n_years": 6,
+      "n_cells": 36
+    },
+    {
+      "spec": "strict__all_slots",
+      "model": "persistence",
+      "split": "historical_test",
+      "r2_pooled": 0.982733962565511,
+      "r2_within_category_centered": -3.651177685429859,
+      "rmse_pp": 3.0515999538808973,
+      "mae_pp": 1.3021137771410976,
+      "skill_vs_training_mean": -3.27207174594204,
+      "n_years": 6,
+      "n_cells": 36
+    }
+  ],
+  "strict_2025": [
+    {
+      "scenario": "strict",
+      "year": 2025,
+      "node": "states",
+      "classified_signatures": 3,
+      "total_signatures": 616,
+      "unclassified_signatures": 247,
+      "lower_pct": 0.487012987012987,
+      "upper_pct": 40.58441558441558,
+      "estimand": "conditional_possible_sector_share_of_IETF_RFC_author_slots"
+    },
+    {
+      "scenario": "strict",
+      "year": 2025,
+      "node": "private_sector",
+      "classified_signatures": 357,
+      "total_signatures": 616,
+      "unclassified_signatures": 247,
+      "lower_pct": 57.95454545454546,
+      "upper_pct": 98.05194805194806,
+      "estimand": "conditional_possible_sector_share_of_IETF_RFC_author_slots"
+    },
+    {
+      "scenario": "strict",
+      "year": 2025,
+      "node": "civil_society",
+      "classified_signatures": 0,
+      "total_signatures": 616,
+      "unclassified_signatures": 247,
+      "lower_pct": 0.0,
+      "upper_pct": 40.0974025974026,
+      "estimand": "conditional_possible_sector_share_of_IETF_RFC_author_slots"
+    },
+    {
+      "scenario": "strict",
+      "year": 2025,
+      "node": "technical_community",
+      "classified_signatures": 9,
+      "total_signatures": 616,
+      "unclassified_signatures": 247,
+      "lower_pct": 1.461038961038961,
+      "upper_pct": 41.55844155844156,
+      "estimand": "conditional_possible_sector_share_of_IETF_RFC_author_slots"
+    },
+    {
+      "scenario": "strict",
+      "year": 2025,
+      "node": "international_organizations",
+      "classified_signatures": 0,
+      "total_signatures": 616,
+      "unclassified_signatures": 247,
+      "lower_pct": 0.0,
+      "upper_pct": 40.0974025974026,
+      "estimand": "conditional_possible_sector_share_of_IETF_RFC_author_slots"
+    },
+    {
+      "scenario": "strict",
+      "year": 2025,
+      "node": "end_users",
+      "classified_signatures": 0,
+      "total_signatures": 616,
+      "unclassified_signatures": 247,
+      "lower_pct": 0.0,
+      "upper_pct": 40.0974025974026,
+      "estimand": "conditional_possible_sector_share_of_IETF_RFC_author_slots"
+    }
+  ],
+  "strict_2025_indices": [
+    {
+      "scenario": "strict",
+      "year": 2025,
+      "unclassified_pct": 40.0974025974026,
+      "H_normalized_min": 0.05969831759475481,
+      "H_normalized_max": 0.7574307827308435,
+      "I_relative_equal_weights_min": 0.16997792494481234,
+      "I_relative_equal_weights_max": 0.2875816993464052
+    }
+  ]
+}

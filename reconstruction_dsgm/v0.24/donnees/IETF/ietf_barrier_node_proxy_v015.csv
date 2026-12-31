@@ -1,0 +1,61 @@
+year,dimension,group,barrier,reverse_mean,n_item,pdf_page,source_file,question,scale,normalized_hindrance,node,status
+2024,sector,Business,time_reading,3.0,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.5,private_sector,sector_proxy_not_validated_node
+2024,sector,Academia,time_reading,2.88,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.53,,unmapped
+2024,sector,Civil society / not-for-profit,time_reading,2.98,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.505,civil_society,sector_proxy_not_validated_node
+2024,sector,Government,time_reading,3.14,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.46499999999999997,states,sector_proxy_not_validated_node
+2024,sector,None of the above,time_reading,3.2,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.44999999999999996,,unmapped
+2024,sector,Business,meeting_cost,3.25,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.4375,private_sector,sector_proxy_not_validated_node
+2024,sector,Academia,meeting_cost,2.83,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.5425,,unmapped
+2024,sector,Civil society / not-for-profit,meeting_cost,2.96,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.51,civil_society,sector_proxy_not_validated_node
+2024,sector,Government,meeting_cost,3.25,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.4375,states,sector_proxy_not_validated_node
+2024,sector,None of the above,meeting_cost,3.3,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.42500000000000004,,unmapped
+2024,sector,Business,process_complexity,3.29,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.4275,private_sector,sector_proxy_not_validated_node
+2024,sector,Academia,process_complexity,3.34,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.41500000000000004,,unmapped
+2024,sector,Civil society / not-for-profit,process_complexity,3.22,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.44499999999999995,civil_society,sector_proxy_not_validated_node
+2024,sector,Government,process_complexity,3.4,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.4,states,sector_proxy_not_validated_node
+2024,sector,None of the above,process_complexity,3.52,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.37,,unmapped
+2024,sector,Business,participant_behavior,3.73,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.3175,private_sector,sector_proxy_not_validated_node
+2024,sector,Academia,participant_behavior,3.8,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.30000000000000004,,unmapped
+2024,sector,Civil society / not-for-profit,participant_behavior,3.53,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.36750000000000005,civil_society,sector_proxy_not_validated_node
+2024,sector,Government,participant_behavior,3.71,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.3225,states,sector_proxy_not_validated_node
+2024,sector,None of the above,participant_behavior,3.79,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.3025,,unmapped
+2024,sector,Business,email_reliance,4.06,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.2350000000000001,private_sector,sector_proxy_not_validated_node
+2024,sector,Academia,email_reliance,4.12,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.21999999999999997,,unmapped
+2024,sector,Civil society / not-for-profit,email_reliance,4.07,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.23249999999999993,civil_society,sector_proxy_not_validated_node
+2024,sector,Government,email_reliance,4.13,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.21750000000000003,states,sector_proxy_not_validated_node
+2024,sector,None of the above,email_reliance,4.0,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.25,,unmapped
+2024,sector,Business,english_reliance,4.55,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.11250000000000004,private_sector,sector_proxy_not_validated_node
+2024,sector,Academia,english_reliance,4.37,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.15749999999999997,,unmapped
+2024,sector,Civil society / not-for-profit,english_reliance,4.46,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.135,civil_society,sector_proxy_not_validated_node
+2024,sector,Government,english_reliance,4.62,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.09499999999999997,states,sector_proxy_not_validated_node
+2024,sector,None of the above,english_reliance,4.5,,33,IETF_Community_Survey_2024.pdf,Q26a,1–5; lower is more hindrance,0.125,,unmapped
+2025,sector,Business,time_reading,2.97,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.5075,private_sector,sector_proxy_not_validated_node
+2025,sector,Academia / Research,time_reading,2.99,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.5025,,unmapped
+2025,sector,Civil society / not-for-profit,time_reading,2.9,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.525,civil_society,sector_proxy_not_validated_node
+2025,sector,Government,time_reading,3.15,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.4625,states,sector_proxy_not_validated_node
+2025,sector,None of the above,time_reading,2.79,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.5525,,unmapped
+2025,sector,Business,meeting_cost,3.27,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.4325,private_sector,sector_proxy_not_validated_node
+2025,sector,Academia / Research,meeting_cost,3.01,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.49750000000000005,,unmapped
+2025,sector,Civil society / not-for-profit,meeting_cost,2.87,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.5325,civil_society,sector_proxy_not_validated_node
+2025,sector,Government,meeting_cost,3.35,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.4125,states,sector_proxy_not_validated_node
+2025,sector,None of the above,meeting_cost,2.81,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.5475,,unmapped
+2025,sector,Business,process_complexity,3.38,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.405,private_sector,sector_proxy_not_validated_node
+2025,sector,Academia / Research,process_complexity,3.43,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.39249999999999996,,unmapped
+2025,sector,Civil society / not-for-profit,process_complexity,3.29,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.4275,civil_society,sector_proxy_not_validated_node
+2025,sector,Government,process_complexity,3.49,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.37749999999999995,states,sector_proxy_not_validated_node
+2025,sector,None of the above,process_complexity,2.75,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.5625,,unmapped
+2025,sector,Business,participant_behavior,3.76,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.31000000000000005,private_sector,sector_proxy_not_validated_node
+2025,sector,Academia / Research,participant_behavior,3.75,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.3125,,unmapped
+2025,sector,Civil society / not-for-profit,participant_behavior,3.59,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.35250000000000004,civil_society,sector_proxy_not_validated_node
+2025,sector,Government,participant_behavior,3.8,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.30000000000000004,states,sector_proxy_not_validated_node
+2025,sector,None of the above,participant_behavior,3.1,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.475,,unmapped
+2025,sector,Business,email_reliance,4.13,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.21750000000000003,private_sector,sector_proxy_not_validated_node
+2025,sector,Academia / Research,email_reliance,4.07,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.23249999999999993,,unmapped
+2025,sector,Civil society / not-for-profit,email_reliance,4.17,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.20750000000000002,civil_society,sector_proxy_not_validated_node
+2025,sector,Government,email_reliance,4.14,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.21500000000000008,states,sector_proxy_not_validated_node
+2025,sector,None of the above,email_reliance,3.43,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.39249999999999996,,unmapped
+2025,sector,Business,english_reliance,4.6,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.10000000000000009,private_sector,sector_proxy_not_validated_node
+2025,sector,Academia / Research,english_reliance,4.48,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.1299999999999999,,unmapped
+2025,sector,Civil society / not-for-profit,english_reliance,4.65,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.08749999999999991,civil_society,sector_proxy_not_validated_node
+2025,sector,Government,english_reliance,4.61,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.09749999999999992,states,sector_proxy_not_validated_node
+2025,sector,None of the above,english_reliance,3.79,,35,IETF_Community_Survey_2025 (1).pdf,Q26a,1–5; lower is more hindrance,0.3025,,unmapped

@@ -1,0 +1,87 @@
+rule_id,pattern,canonical_key,canonical_name,sector
+C01,^(china mobile)$,china mobile,China Mobile,private_sector
+C02,^(at t|at t labs)$,at t at t labs,AT&T / AT&T Labs,private_sector
+C03,^(france telecom)$,france telecom,France Telecom,private_sector
+C04,^(old dog consulting)$,old dog consulting,Old Dog Consulting,private_sector
+C05,^(verizon)$,verizon,Verizon,private_sector
+C06,^(labn consulting l l c)$,labn consulting,LabN Consulting,private_sector
+C07,^(bt)$,bt,BT,private_sector
+C08,^(deutsche telekom( ag)?)$,deutsche telekom,Deutsche Telekom,private_sector
+C09,^(bbn technologies)$,bbn technologies,BBN Technologies,private_sector
+C10,^(avaya)$,avaya,Avaya,private_sector
+C11,^(futurewei( technologies)?)$,futurewei,Futurewei,private_sector
+C12,^(telecom italia)$,telecom italia,Telecom Italia,private_sector
+C13,^(cablelabs)$,cablelabs,CableLabs,research_institution
+C14,^(china telecom)$,china telecom,China Telecom,private_sector
+C15,^(telefonica( i d)?)$,telefonica,Telefónica,private_sector
+C16,^(netapp)$,netapp,NetApp,private_sector
+C17,^(nortel( networks)?)$,nortel networks,Nortel Networks,private_sector
+C18,^(brocade)$,brocade,Brocade,private_sector
+C19,^(siemens)$,siemens,Siemens,private_sector
+C20,^(comcast cable communications)$,comcast cable communications,Comcast Cable Communications,private_sector
+C21,^(ping identity)$,ping identity,Ping Identity,private_sector
+C22,^(alcatel)$,alcatel,Alcatel,private_sector
+C23,^(samsung)$,samsung,Samsung,private_sector
+C24,^(polycom)$,polycom,Polycom,private_sector
+C25,^(tail f systems)$,tail f systems,Tail-f Systems,private_sector
+C26,^(vmware)$,vmware,VMware,private_sector
+C27,^(nec)$,nec,NEC,private_sector
+C28,^(red hat)$,red hat,Red Hat,private_sector
+C29,^(ciena)$,ciena,Ciena,private_sector
+C30,^(dell)$,dell,Dell,private_sector
+C31,^(seacom)$,seacom,SEACOM,private_sector
+C32,^(liquid telecom)$,liquid telecom,Liquid Telecom,private_sector
+C33,^(workonline( communications)?)$,workonline communications,Workonline Communications,private_sector
+C34,^(african network information centre afrinic)$,afrinic,AFRINIC,technical_community
+C35,^(cnnic)$,cnnic,CNNIC,technical_community
+C36,^(internet systems consortium)$,internet systems consortium,Internet Systems Consortium,technical_community
+C37,^(nlnet labs)$,nlnet labs,NLnet Labs,technical_community
+C38,^(inria)$,inria,INRIA,research_institution
+C39,^(etri)$,etri,ETRI,research_institution
+C40,^(us c isi|usc isi)$,usc isi,USC/ISI,academic
+C41,^(national institute of information and communications technology)$,nict,NICT,research_institution
+C42,^(universitaet bremen tzi)$,universitat bremen tzi,Universität Bremen TZI,academic
+C43,^(lix ecole polytechnique)$,lix ecole polytechnique,LIX École Polytechnique,academic
+C44,^(nokia siemens networks)$,nokia siemens networks,Nokia Siemens Networks,private_sector
+C45,^(mozilla corporation)$,mozilla corporation,Mozilla Corporation,private_sector
+C46,^(facebook)$,facebook,Facebook,private_sector
+C47,^(meta platforms)$,meta platforms,Meta Platforms,private_sector
+R01,^cisco( systems)?( inc)?$,cisco systems,Cisco Systems,private_sector
+R02,^huawe(i|i technologies)( co ltd| technologies co ltd)?$,huawei,Huawei,private_sector
+R03,^ericsson( ab| research)?$,ericsson,Ericsson,private_sector
+R04,^juniper( networks)?( inc)?$,juniper networks,Juniper Networks,private_sector
+R05,^nokia( networks| bell labs)?$,nokia,Nokia,private_sector
+R06,^microsoft( corporation| corp| research)?$,microsoft,Microsoft,private_sector
+R07,^google( inc| llc)?$,google,Google,private_sector
+R08,^apple( inc| computer inc)?$,apple,Apple,private_sector
+R09,^alcatel lucent( bell labs)?$,alcatel lucent,Alcatel-Lucent,private_sector
+R10,^ntt( corporation| communications| docomo| labs| research)?$,,,private_sector
+R11,^ibm( corporation| research)?$,ibm,IBM,private_sector
+R12,^intel( corporation| corp)?$,intel,Intel,private_sector
+R13,^qualcomm( incorporated| inc)?$,qualcomm,Qualcomm,private_sector
+R14,^internet society$,internet society,Internet Society,civil_society
+R15,^icann$,icann,ICANN,technical_community
+R16,^iana$,iana,IANA,technical_community
+R17,^ripe ncc$,ripe ncc,RIPE NCC,technical_community
+R18,^apnic$,apnic,APNIC,technical_community
+R19,^afrinic$,afrinic,AFRINIC,technical_community
+R20,^lacnic$,lacnic,LACNIC,technical_community
+R21,^arin$,arin,ARIN,technical_community
+R22,^ietf$|^internet engineering task force$,ietf,IETF,technical_community
+R23,^itu$|^international telecommunication union$,itu,ITU,international_organization
+R24,^nist$|^national institute of standards and technology$,nist,NIST,government
+R25,^nasa$|^national aeronautics and space administration$,nasa,NASA,government
+R26,\b(university|universitat|universite|universidad|universidade|universita|college|polytechnic|hochschule)\b,,,academic
+R27,\b(ministry of|department of defense|department of defence|national security agency|defense advanced research projects agency)\b,,,government
+R28,\b(inc|incorporated|corporation|corp|llc|ltd|limited|gmbh|plc|co ltd|pte ltd|technologies inc)\b,,,private_sector
+R34,^verisign( inc)?$,verisign,Verisign,private_sector
+R35,^akamai( technologies)?$,akamai,Akamai,private_sector
+R36,^orange( labs)?$,orange,Orange,private_sector
+R37,^comcast$,comcast,Comcast,private_sector
+R38,^broadcom$,broadcom,Broadcom,private_sector
+R40,^mozilla foundation$,mozilla foundation,Mozilla Foundation,civil_society
+R41,^fastly$,fastly,Fastly,private_sector
+R42,^cloudflare$,cloudflare,Cloudflare,private_sector
+R44,^sun microsystems$,sun microsystems,Sun Microsystems,private_sector
+R45,^oracle$,oracle,Oracle,private_sector
+R46,^ietf trust$,ietf trust,IETF Trust,technical_community

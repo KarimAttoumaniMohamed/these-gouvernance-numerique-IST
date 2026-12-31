@@ -1,0 +1,3 @@
+spec,lambda_fitted,train_target_years,test_target_years
+onsite_primary,0.0,2015;2016,2017;2018;2019
+include_2013_badges_sensitivity,0.0,2014;2015;2016,2017;2018;2019

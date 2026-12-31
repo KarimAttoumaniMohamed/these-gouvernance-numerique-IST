@@ -105,6 +105,7 @@ these-gouvernance-numerique-IST/
 │   ├── icann86_codage.py            ← I-S-T coding of the 25 ICANN86 sessions (Appendix C)
 │   └── en/                          ← Figure scripts of the English version (translated labels)
 │
+├── simulateur/                      ← Interactive simulator (standalone page, in French) and concordance test
 ├── resultats/                       ← Reference numerical outputs of the scripts
 ├── figures_these/                   ← Figures of the manuscript (thesis numbering)
 ├── figures_these_en/                ← Figures of the English version of the manuscript
@@ -116,12 +117,17 @@ these-gouvernance-numerique-IST/
     └── README_data_EN.md            ← Data sources and assumptions (English)
 ```
 
+### Empirical reconstruction of the DSGM (v3.2.0)
+
+`reconstruction_dsgm/` holds aggregated IGF and IETF data (2006-2025), their sources, scripts and tests carried out after the defence. **It does not replicate the article's R² = 0.82 and does not validate the DSGM dynamics.** By stakeholder category, the reduced model barely improves on each actor's mean (test R²: 0.47 versus 0.42). The `v0.24/` subfolder adds the IGF database built from the reports, the four-group composition and that of RFC author slots. Aggregated tables from all sources and a catalogue of the source documents (file name, SHA-256 hash, original site) are in `v0.24/donnees/`. The `v0.25/` subfolder produces Figures 3.3 to 3.8 and the reduced specifications of chapter 3. Source reports and lists of names are not redistributed.
+
 ### Correspondence between manuscript figures and scripts
 
 | Manuscript figure | Script (`simulation/`) | Output file (`figures_these/`) | English version (`simulation/en/` → `figures_these_en/`) |
 |---|---|---|---|
-| 3.1 | `generate_figures.py` → `generate_figure_3_1` | `Figure_3_1_DSGM_reseau_participation` | already in English (IEEE article) |
-| 3.2 | `generate_figures.py` → `generate_figure_3_2` | `Figure_3_2_participation_scenarios` | already in English (IEEE article) |
+| 3.1 | `figure_3_1_dsgm.py` | `Figure_3_1_DSGM_reseau` | not yet translated (French labels) |
+| 3.2 | `figure_3_2_dsgm.py` | `Figure_3_2_participation_scenarios` | not yet translated (French labels) |
+| 3.3 to 3.8 | `reconstruction_dsgm/v0.25/analysis.py` | `reconstruction_dsgm/v0.25/figures/` | not yet translated (French labels) |
 | 4.1 | `energie.py` | `Figure_4_1_demande_IA` | `figure_4_1_ai_demand_en.py` → `Figure_4_1_AI_demand` |
 | 4.2 | `generate_figures.py` → `generate_figure_4_2` | `Figure_4_2_lambda_orchestration` | already in English (IEEE article) |
 | 5.1 | `figure_5_1_dti.py` | `Figure_5_1_DTI` | `figure_5_1_dti_en.py` → `Figure_5_1_DTI` |
@@ -178,8 +184,8 @@ seed 2026. The console outputs of the scripts (`resultats/`) are in French.
   parameters set in the code. They redo neither the extraction of the
   historical IGF/IETF data nor the statistical calculations of the article
   (R² = 0.82, confidence interval): these values are taken from Karim & Velo
-  (2025a) and are not recomputed. The historical datasets are not included in
-  this repository.
+  (2025a) and are not recomputed. The aggregated data rebuilt after the
+  defence are in `reconstruction_dsgm/`.
 - **Not published**: the individual answers to the two questionnaires (n = 8
   and n = 9), which contain personal data; only aggregated results appear in
   the thesis.
@@ -210,11 +216,15 @@ pip install -r requirements.txt
 
 ## Usage
 
+### Exploring the models without installing Python
+
+Open `simulateur/index.html` in a browser (interface in French). The page works offline and sends no data. It recomputes G(t) (chapter 6), the DTI (chapter 5), energy demand (chapter 4) and the DSGM (chapter 3) with the parameters of the manuscript, which can be changed. Parameters are assumed, not estimated: the page is meant for exploration, not forecasting. See `simulateur/README.md`.
+
 ### Generating the figures of the manuscript
 
-The nine figures of the manuscript are obtained with the commands of the
+Nine figures of the manuscript (3.1, 3.2 and 4.1 to 6.4) are obtained with the commands of the
 section "Reproducing the results of the manuscript" above, together with
-`generate_figures.py` for Figures 3.1, 3.2 and 4.2. Each script saves its
+`figure_3_1_dsgm.py`, `figure_3_2_dsgm.py` and `generate_figures.py` (Figure 4.2). Each script saves its
 figures in the current directory, as PNG and SVG (Figure 6.1: PNG only).
 
 `python simulation/generate_figures.py` also produces the eight historical
@@ -260,7 +270,7 @@ hist = g.run_simulation_G(sc_custom, g.ModelParameters(), T)
 
 ## Figures
 
-The nine figures of the manuscript are in `figures_these/`, and the English
+Nine figures of the manuscript (3.1, 3.2 and 4.1 to 6.4) are in `figures_these/`, and the English
 versions in `figures_these_en/`, for example:
 
 ![Figure 5.1](figures_these_en/Figure_5_1_DTI.png)
@@ -278,9 +288,9 @@ also the section [From the articles to the thesis](#from-the-articles-to-the-the
 ### Participation asymmetries (Figure 3.1 — Karim & Velo, 2025a)
 - 92% of leadership positions at the IETF are held by the Global North
 - The geographical proximity of meeting venues explains 68% of the variance
-  in participation (R² = 0.68, p < 0.01)
+  in participation (R² = 0.68, p < 0.01; value from the article, not recomputed)
 - Targeted reforms could increase Global South participation by 120 to 150%
-  over five years (DSGM model, R² = 0.82)
+  over five years (reported by Karim & Velo, 2025a; not replicated, see `reconstruction_dsgm/`)
 
 ### Energy constraints (Figures 4.1 and 4.2 — Karim & Velo, 2025b)
 - An AI interaction consumes 145 to 250 times more energy than web use
@@ -383,8 +393,8 @@ https://doi.org/10.1038/sdata.2016.18
 
 | Version | DOI |
 |---|---|
-| All versions (concept DOI, resolves to the latest version) | [10.5281/zenodo.20242474](https://doi.org/10.5281/zenodo.20242474) |
-| v3.1.0 — consolidation of the French and English versions, ICANN86 coding; version cited in the thesis | [10.5281/zenodo.23591446](https://doi.org/10.5281/zenodo.23591446) |
+| All versions (concept DOI, resolves to the latest version); cite with "version 3.2.0" | [10.5281/zenodo.20242474](https://doi.org/10.5281/zenodo.20242474) |
+| v3.1.0 — consolidation of the French and English versions, ICANN86 coding | [10.5281/zenodo.23591446](https://doi.org/10.5281/zenodo.23591446) |
 | v3.0 — revised version of the thesis (October 2026) | [10.5281/zenodo.23557473](https://doi.org/10.5281/zenodo.23557473) |
 | v3.0.1 — labels of Figure 5.1 harmonised with the manuscript | [10.5281/zenodo.23562079](https://doi.org/10.5281/zenodo.23562079) |
 | v2.0 — version of the thesis (2026) | [10.5281/zenodo.23063106](https://doi.org/10.5281/zenodo.23063106) |
@@ -427,11 +437,11 @@ If you use this code or these results in your work, please cite:
 @software{karim2026code,
   author    = {Karim Attoumani Mohamed and Jérôme Velo},
   title     = {these-gouvernance-numerique-IST : code source et figures
-               de la th{\`e}se (version 3.1.0)},
+               de la th{\`e}se (version 3.2.0)},
   year      = {2026},
   publisher = {Zenodo},
-  version   = {v3.1.0},
-  doi       = {10.5281/zenodo.23591446}
+  version   = {v3.2.0},
+  doi       = {10.5281/zenodo.20242474}
 }
 
 @unpublished{karim2026uaminifu,
@@ -462,12 +472,12 @@ See the [LICENSE](LICENSE) file for the full terms.
 
 **Karim Attoumani Mohamed**
 University of Toamasina — Faculty of Sciences and Technologies
-attoukarim@gmail.com
+attoukarim[@]gmail.com
 
 **Jérôme Velo** (thesis supervisor)
 University of Toamasina — Faculty of Sciences and Technologies
-zjvelo@gmail.com
+zjvelo[@]gmail.com
 
 ---
 
-*Repository created in 2025 — Version 3.1.0 (October 2026), aligned with the revised manuscript of the thesis and its English version*
+*Repository created in 2025 — Version 3.2.0 (December 2026), aligned with the manuscript corrected after the defence; see `CHANGELOG.md` (in French)*

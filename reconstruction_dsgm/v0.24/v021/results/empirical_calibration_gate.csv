@@ -1,0 +1,11 @@
+platform,variable,n_nonmissing,n_rows
+IETF,P,0,120
+IETF,S,0,120
+IETF,O,0,120
+IETF,pi,0,120
+IETF,complete_P_S_O_pi,0,120
+IGF,P,0,120
+IGF,S,0,120
+IGF,O,0,120
+IGF,pi,0,120
+IGF,complete_P_S_O_pi,0,120

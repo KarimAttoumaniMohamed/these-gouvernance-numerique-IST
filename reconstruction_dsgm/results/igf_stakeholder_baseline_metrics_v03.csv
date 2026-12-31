@@ -1,0 +1,3 @@
+model,n_actor_years,n_test_years,rmse_pp,mae_pp
+fixed_persistence_2023,10,2,13.773162309360911,10.3
+mean_2021_2023,10,2,11.011610034665937,7.3
