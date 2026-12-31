@@ -1,0 +1,21 @@
+﻿year,mag_funded_missions,mag_funded_missions_qualifier,mag_funded_missions_source,mag_supported_members,mag_supported_members_qualifier,mag_supported_members_source,travel_support_people,travel_support_people_qualifier,travel_support_people_source,connectivity_support_people,connectivity_support_people_qualifier,connectivity_support_people_source,multi_event_support_people,multi_event_support_people_qualifier,multi_event_support_people_source,nri_grants,nri_grants_qualifier,nri_grants_source,remote_hub_grants,remote_hub_grants_qualifier,remote_hub_grants_source,remote_hubs,remote_hubs_qualifier,remote_hubs_source,hub_countries,hub_countries_qualifier,hub_countries_source,total_expenditure,total_expenditure_qualifier,total_expenditure_source,travel_accounting_line,travel_accounting_line_qualifier,travel_accounting_line_source,pi_i_t,S_i_t,calibration_ready
+2006,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,,false
+2007,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,,false
+2008,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,,false
+2009,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,,false
+2010,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,,false
+2011,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,,false
+2012,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,,false
+2013,39,reported,CS09:7,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,,false
+2014,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,,false
+2015,54,approximate,TF15:13,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,50,reported,TF15:8,,missing,,1094894,reported,TF05:1,209943,reported,TF05:1,,,false
+2016,70,approximate,TF18:18,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,45,reported,TF18:11,,missing,,1285180,reported,TF05:1,337062,reported,TF05:1,,,false
+2017,50,strict_lower_bound,TF10:17,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,,cross_source_conflict,see crosswalk and prior evidence,,missing,,899608,reported,TF29:1,100976,reported,TF29:1,,,false
+2018,70,reported,TF03:16,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,35,reported,TF03:9,,missing,,970083,reported,TF31:1,215428,reported,TF31:1,,,false
+2019,80,strict_lower_bound,TF35:24,,missing,,76,reported,TF35:23,,missing,,,missing,,,missing,,,missing,,,missing,,,missing,,854054,reported,TF28:1,78021,reported,TF28:1,,,false
+2020,,missing,,30,strict_lower_bound,TF22:23,,missing,,100,strict_lower_bound,TF22:23,,missing,,,missing,,,missing,,27,reported,TF22:15,,missing,,809634,reported,TF08:1,-3002,reported,TF08:1,,,false
+2021,,missing,,12,strict_lower_bound,TF42:23,110,strict_lower_bound,TF42:23,,missing,,,missing,,20,reported,TF42:23,9,reported,CS02:4,39,reported,CS02:4,,missing,,1190997,reported,TF07:1,18270,reported,TF07:1,,,false
+2022,,missing,,14,reported,TF32:28,143,reported,TF32:29,,missing,,,missing,,18,reported,TF32:29,6,reported,TF32:29,34,reported,TF32:21,,missing,,1002913,reported,TF16:1,71748,reported,TF16:1,,,false
+2023,,missing,,15,strict_lower_bound,TF02:28,125,reported,TF02:30,,missing,,,missing,,,conflicting,TF02:29;TF02:29,5,reported,TF02:30,,cross_source_conflict,see crosswalk and prior evidence,24,reported,TF02:21,1118801,reported,TF20:1,13492,reported,TF20:1,,,false
+2024,,missing,,20,strict_lower_bound,TF23:32,128,reported,TF23:33,,missing,,,missing,,,conflicting,TF23:32;TF23:33,5,reported,TF23:33,34,reported,TF23:24,19,reported,TF23:24,1781760,reported,TF17:1,229083,reported,TF17:1,,,false
+2025,,missing,,20,strict_lower_bound,TF19:40,130,reported,TF19:41,,missing,,202,reported,TF19:40,,conflicting,TF19:41;TF19:41,,conflicting,TF19:41;TF19:41,33,reported,TF19:29,,cross_source_conflict,see crosswalk and prior evidence,1903939,reported,TF36:1,377097,reported,TF36:1,,,false

@@ -1,0 +1,32 @@
+                     model          split  n        r2  rmse_pp
+                      lieu     ajustement  9  0.702860 5.680183
+                      lieu  test_recursif  6  0.651026 7.029149
+                      lieu test_sans_2022  5 -0.841816 5.048835
+                      lieu test_sans_2024  5  0.622216 7.686701
+               retard_lieu     ajustement  9  0.702860 5.680183
+               retard_lieu  test_recursif  6  0.651026 7.029149
+               retard_lieu test_sans_2022  5 -0.841816 5.048835
+               retard_lieu test_sans_2024  5  0.622216 7.686701
+         retard_lieu_fonds     ajustement  9  0.744196 5.270297
+         retard_lieu_fonds  test_recursif  6  0.764989 5.768331
+         retard_lieu_fonds test_sans_2022  5 -0.647906 4.775669
+         retard_lieu_fonds test_sans_2024  5  0.773773 5.948266
+retard_lieu_fonds_obstacle     ajustement  9  0.793158 4.739153
+retard_lieu_fonds_obstacle  test_recursif  6  0.655907 6.979815
+retard_lieu_fonds_obstacle test_sans_2022  5 -3.176587 7.602892
+retard_lieu_fonds_obstacle test_sans_2024  5  0.766598 6.041856
+                     model        term   coefficient
+                      lieu   intercept  9.986683e-02
+                      lieu host_africa  2.101332e-01
+               retard_lieu   intercept  9.986683e-02
+               retard_lieu       lag_P  6.329563e-20
+               retard_lieu host_africa  2.101332e-01
+         retard_lieu_fonds   intercept -1.164918e-02
+         retard_lieu_fonds       lag_P  9.628346e-16
+         retard_lieu_fonds host_africa  2.107753e-01
+         retard_lieu_fonds       lag_F  1.769684e-01
+retard_lieu_fonds_obstacle   intercept  4.258802e-01
+retard_lieu_fonds_obstacle       lag_P  8.555768e-21
+retard_lieu_fonds_obstacle host_africa  2.359085e-01
+retard_lieu_fonds_obstacle       lag_F  5.474303e-02
+retard_lieu_fonds_obstacle       lag_O -4.059791e-01

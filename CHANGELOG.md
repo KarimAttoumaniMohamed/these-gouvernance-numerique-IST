@@ -7,6 +7,7 @@
 - Ajout de `reconstruction_dsgm/v0.24/` : sélection publique et rejouable (base IGF issue des rapports, compositions IGF et RFC).
 - **Rectificatif** : `data/README_donnees.md` mentionnait un jeu de données IGF non publié et une interpolation pour 2008 et 2012. Aucun jeu de ce type n'a été utilisé ; la série vient des rapports publics.
 - Ajout de `reconstruction_dsgm/v0.24/donnees/` : tables agrégées IGF, financement, IETF, UIT et Banque mondiale, et catalogue des documents sources.
+- Ajout de `reconstruction_dsgm/v0.25/` : figures 3.3 à 3.8 et spécifications réduites du chapitre 3 (données, script, résultats).
 - Figure 3.2 recalculée sur 20 transitions (`figure_3_2_dsgm.py`) : H normalisée par ln(6) ; seuil d'équité et statistiques non vérifiées retirés.
 - Ajout de `verifications_post_soutenance.py` : viabilité, valeur de bascule, coûts de transaction.
 - Ajout de `simulateur/` : page interactive autonome des quatre modèles, avec un test qui la compare au code Python.

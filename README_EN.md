@@ -119,7 +119,7 @@ these-gouvernance-numerique-IST/
 
 ### Empirical reconstruction of the DSGM (v3.2.0)
 
-`reconstruction_dsgm/` holds aggregated IGF and IETF data (2006-2025), their sources, scripts and tests carried out after the defence. **It does not replicate the article's R² = 0.82 and does not validate the DSGM dynamics.** By stakeholder category, the reduced model barely improves on each actor's mean (test R²: 0.47 versus 0.42). The `v0.24/` subfolder adds the IGF database built from the reports, the four-group composition and that of RFC author slots. Aggregated tables from all sources and a catalogue of the source documents (file name, SHA-256 hash, original site) are in `v0.24/donnees/`. Source reports and lists of names are not redistributed.
+`reconstruction_dsgm/` holds aggregated IGF and IETF data (2006-2025), their sources, scripts and tests carried out after the defence. **It does not replicate the article's R² = 0.82 and does not validate the DSGM dynamics.** By stakeholder category, the reduced model barely improves on each actor's mean (test R²: 0.47 versus 0.42). The `v0.24/` subfolder adds the IGF database built from the reports, the four-group composition and that of RFC author slots. Aggregated tables from all sources and a catalogue of the source documents (file name, SHA-256 hash, original site) are in `v0.24/donnees/`. The `v0.25/` subfolder produces Figures 3.3 to 3.8 and the reduced specifications of chapter 3. Source reports and lists of names are not redistributed.
 
 ### Correspondence between manuscript figures and scripts
 
@@ -127,7 +127,7 @@ these-gouvernance-numerique-IST/
 |---|---|---|---|
 | 3.1 | `figure_3_1_dsgm.py` | `Figure_3_1_DSGM_reseau` | not yet translated (French labels) |
 | 3.2 | `figure_3_2_dsgm.py` | `Figure_3_2_participation_scenarios` | not yet translated (French labels) |
-| 3.3 to 3.8 | not included in this version (empirical grounding of chapter 3) | — | — |
+| 3.3 to 3.8 | `reconstruction_dsgm/v0.25/analysis.py` | `reconstruction_dsgm/v0.25/figures/` | not yet translated (French labels) |
 | 4.1 | `energie.py` | `Figure_4_1_demande_IA` | `figure_4_1_ai_demand_en.py` → `Figure_4_1_AI_demand` |
 | 4.2 | `generate_figures.py` → `generate_figure_4_2` | `Figure_4_2_lambda_orchestration` | already in English (IEEE article) |
 | 5.1 | `figure_5_1_dti.py` | `Figure_5_1_DTI` | `figure_5_1_dti_en.py` → `Figure_5_1_DTI` |

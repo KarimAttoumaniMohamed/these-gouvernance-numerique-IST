@@ -1,0 +1,15 @@
+model,term,coefficient
+lieu,intercept,0.09986683314285717
+lieu,host_africa,0.2101331668571429
+retard_lieu,intercept,0.09986683314285714
+retard_lieu,lag_P,6.32956278280104e-20
+retard_lieu,host_africa,0.21013316685714284
+retard_lieu_fonds,intercept,-0.011649179805887908
+retard_lieu_fonds,lag_P,9.62834597552932e-16
+retard_lieu_fonds,host_africa,0.21077529569724962
+retard_lieu_fonds,lag_F,0.1769684072192593
+retard_lieu_fonds_obstacle,intercept,0.42588015077786934
+retard_lieu_fonds_obstacle,lag_P,8.555768182531781e-21
+retard_lieu_fonds_obstacle,host_africa,0.23590848488022764
+retard_lieu_fonds_obstacle,lag_F,0.05474302518558301
+retard_lieu_fonds_obstacle,lag_O,-0.4059790995781151

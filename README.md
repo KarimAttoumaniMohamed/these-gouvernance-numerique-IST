@@ -110,7 +110,7 @@ these-gouvernance-numerique-IST/
 
 ### Reconstruction empirique du DSGM (v3.2.0)
 
-Le dossier `reconstruction_dsgm/` contient les données agrégées IGF et IETF (2006-2025), leurs sources, les scripts et les tests menés après la soutenance. **Il ne réplique pas le R² = 0,82 de l'article et ne valide pas la dynamique du DSGM.** Par catégorie d'acteurs, le modèle réduit fait à peine mieux que la moyenne de chaque acteur (R² de test : 0,47 contre 0,42). Le sous-dossier `v0.24/` ajoute la base IGF issue des rapports, la composition à quatre groupes et celle des signatures de RFC ; son README en donne la lecture. Les tables agrégées de toutes les sources et le catalogue des documents (titre, empreinte SHA-256, site d'origine) sont dans `v0.24/donnees/`. Les rapports sources et les listes nominatives ne sont pas redistribués.
+Le dossier `reconstruction_dsgm/` contient les données agrégées IGF et IETF (2006-2025), leurs sources, les scripts et les tests menés après la soutenance. **Il ne réplique pas le R² = 0,82 de l'article et ne valide pas la dynamique du DSGM.** Par catégorie d'acteurs, le modèle réduit fait à peine mieux que la moyenne de chaque acteur (R² de test : 0,47 contre 0,42). Le sous-dossier `v0.24/` ajoute la base IGF issue des rapports, la composition à quatre groupes et celle des signatures de RFC ; son README en donne la lecture. Les tables agrégées de toutes les sources et le catalogue des documents (titre, empreinte SHA-256, site d'origine) sont dans `v0.24/donnees/`. Le sous-dossier `v0.25/` produit les figures 3.3 à 3.8 et les spécifications réduites du chapitre 3. Les rapports sources et les listes nominatives ne sont pas redistribués.
 
 ### Correspondance entre figures du manuscrit et scripts
 
@@ -118,7 +118,7 @@ Le dossier `reconstruction_dsgm/` contient les données agrégées IGF et IETF (
 |---|---|---|
 | 3.1 | `figure_3_1_dsgm.py` | `Figure_3_1_DSGM_reseau` |
 | 3.2 | `figure_3_2_dsgm.py` | `Figure_3_2_participation_scenarios` |
-| 3.3 à 3.8 | non inclus dans cette version (ancrage empirique du chapitre 3) | — |
+| 3.3 à 3.8 | `reconstruction_dsgm/v0.25/analysis.py` | `reconstruction_dsgm/v0.25/figures/fig_3_3` à `fig_3_8` |
 | 4.1 | `energie.py` | `Figure_4_1_demande_IA` |
 | 4.2 | `generate_figures.py` → `generate_figure_4_2` | `Figure_4_2_lambda_orchestration` |
 | 5.1 | `figure_5_1_dti.py` | `Figure_5_1_DTI` |
