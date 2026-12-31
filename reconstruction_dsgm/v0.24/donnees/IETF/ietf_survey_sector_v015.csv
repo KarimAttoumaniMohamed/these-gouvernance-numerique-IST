@@ -1,0 +1,25 @@
+year,sector,respondent_pct,respondent_count,source_file,pdf_page,question
+2022,Business,64.59,,IETF Community Survey 2022.pdf,12,Q6a multiple selections; not mutually exclusive
+2022,Academia,23.35,,IETF Community Survey 2022.pdf,12,Q6a multiple selections; not mutually exclusive
+2022,Civil society / not-for-profit,14.73,,IETF Community Survey 2022.pdf,12,Q6a multiple selections; not mutually exclusive
+2022,Government,10.76,,IETF Community Survey 2022.pdf,12,Q6a multiple selections; not mutually exclusive
+2022,None of the above,6.48,,IETF Community Survey 2022.pdf,12,Q6a multiple selections; not mutually exclusive
+2022,Prefer not to answer,2.05,,IETF Community Survey 2022.pdf,12,Q6a multiple selections; not mutually exclusive
+2023,Business,64.02,1160.0,IETF_Community_Survey_2023.pdf,18,Q6a multiple selections; not mutually exclusive
+2023,Academia,21.41,388.0,IETF_Community_Survey_2023.pdf,18,Q6a multiple selections; not mutually exclusive
+2023,Civil society / not-for-profit,14.9,270.0,IETF_Community_Survey_2023.pdf,18,Q6a multiple selections; not mutually exclusive
+2023,Government,12.14,220.0,IETF_Community_Survey_2023.pdf,18,Q6a multiple selections; not mutually exclusive
+2023,None of the above,6.29,114.0,IETF_Community_Survey_2023.pdf,18,Q6a multiple selections; not mutually exclusive
+2023,Prefer not to answer,3.04,55.0,IETF_Community_Survey_2023.pdf,18,Q6a multiple selections; not mutually exclusive
+2024,Business,64.77,897.0,IETF_Community_Survey_2024.pdf,18,Q6a multiple selections; not mutually exclusive
+2024,Academia,21.08,292.0,IETF_Community_Survey_2024.pdf,18,Q6a multiple selections; not mutually exclusive
+2024,Civil society / not-for-profit,15.23,211.0,IETF_Community_Survey_2024.pdf,18,Q6a multiple selections; not mutually exclusive
+2024,Government,12.49,173.0,IETF_Community_Survey_2024.pdf,18,Q6a multiple selections; not mutually exclusive
+2024,None of the above,6.14,85.0,IETF_Community_Survey_2024.pdf,18,Q6a multiple selections; not mutually exclusive
+2024,Prefer not to answer,3.03,42.0,IETF_Community_Survey_2024.pdf,18,Q6a multiple selections; not mutually exclusive
+2025,Business,65.14,964.0,IETF_Community_Survey_2025 (1).pdf,18,Q6a multiple selections; not mutually exclusive
+2025,Academia / Research,32.57,482.0,IETF_Community_Survey_2025 (1).pdf,18,Q6a multiple selections; not mutually exclusive
+2025,Civil society / not-for-profit,16.49,244.0,IETF_Community_Survey_2025 (1).pdf,18,Q6a multiple selections; not mutually exclusive
+2025,Government,13.99,207.0,IETF_Community_Survey_2025 (1).pdf,18,Q6a multiple selections; not mutually exclusive
+2025,None of the above,4.12,61.0,IETF_Community_Survey_2025 (1).pdf,18,Q6a multiple selections; not mutually exclusive
+2025,Prefer not to answer,3.31,49.0,IETF_Community_Survey_2025 (1).pdf,18,Q6a multiple selections; not mutually exclusive

@@ -5,20 +5,16 @@ type: software
 authors:
   - family-names: "Attoumani Mohamed"
     given-names: "Karim"
-    email: "attoukarim@gmail.com"
     affiliation: "Université de Toamasina, Faculté des Sciences et Technologies"
   - family-names: "Velo"
     given-names: "Jérôme"
     affiliation: "Université de Toamasina, Faculté des Sciences et Technologies"
-version: "3.1.0"
-date-released: "2026-10-23"
+version: "3.2.0"
+date-released: "2026-12-31"
 license: MIT
 repository-code: "https://github.com/KarimAttoumaniMohamed/these-gouvernance-numerique-IST"
-doi: "10.5281/zenodo.23591446"
+doi: "10.5281/zenodo.20242474"
 identifiers:
-  - type: doi
-    value: "10.5281/zenodo.23591446"
-    description: "Version 3.1.0"
   - type: doi
     value: "10.5281/zenodo.20242474"
     description: "Concept DOI (all versions) / DOI de concept (toutes versions)"

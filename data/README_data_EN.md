@@ -17,24 +17,25 @@ French version: [README_donnees.md](README_donnees.md).
 Longitudinal data on participation in the Internet Governance Forum covering
 20 editions (from Athens in 2006 to Lillestrøm in 2025). They include the
 geographical distribution of participants, regional representation in the
-sessions, travel fellowship funding data and the linguistic distribution of
-preparatory documents.
+sessions and contributions to the main trust fund, where available.
 
 **Source**
 IGF Secretariat, United Nations.
 https://www.intgovforum.org/
 
 **Bibliographic reference**
-IGF Secretariat. (2025). *IGF Secretariat Data (2006–2025)*.
-Unpublished dataset.
+IGF Secretariat. (2006–2025). *Annual reports and participation statistics*.
+United Nations. https://www.intgovforum.org/
 
 **Conditions of access**
-Aggregated participation data are publicly available on the official IGF
-portal. Detailed data were obtained from the IGF Secretariat for academic
-research. These data may not be redistributed without prior authorisation.
+Data extracted by the author from the public IGF reports.
+**Correction (v3.2.0)**: earlier versions mentioned an unpublished dataset
+obtained from the Secretariat. No such dataset was used for this series.
 
 **Processing applied**
-- Missing data handled by linear interpolation (2008 and 2012 — partial data)
+- No interpolation in the reconstruction (`reconstruction_dsgm/`): 2016 remains
+  missing and 2012 preliminary for the African share. Earlier versions announced
+  an interpolation for 2008 and 2012, whose calculation was not found
 - Regional categories normalised according to the UN classification
 - Representation indicators built as ratios of relative participation to each
   region's share of the world population and of the Internet user base
@@ -76,7 +77,7 @@ available without authentication.
 - Gini coefficients for the geographical concentration of meetings and authors
   (Gini = 0.72 for meeting venues)
 - Analysis of variance (ANOVA) to identify the factors explaining regional
-  participation (R² = 0.68, p < 0.01)
+  participation (R² = 0.68, p < 0.01; value from the article, not recomputed)
 
 **Figures concerned**
 3.1, 3.2
@@ -338,4 +339,4 @@ https://doi.org/10.1038/sdata.2016.18
 
 ---
 
-*Last updated: October 2026 — Version 3.1.0 (aligned with the revised manuscript of the thesis)*
+*Last updated: December 2026 — Version 3.2.0*

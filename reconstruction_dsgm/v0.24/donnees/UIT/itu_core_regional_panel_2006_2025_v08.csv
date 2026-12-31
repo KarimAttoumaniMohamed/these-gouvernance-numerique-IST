@@ -1,0 +1,281 @@
+year,itu_group,internet_users_pct,internet_users_millions,fixed_bb_per100,active_mobile_bb_per100,lte_wimax_coverage_pct
+2006,Africa,2.7,19.5,0.1,,
+2006,Americas,38.8,343.2,9,,
+2006,Arab States,10.3,33.4,0.5,,
+2006,Asia-Pacific,10.6,396.3,2.8,,
+2006,CIS,14.2,32,1.3,,
+2006,Europe,46,302.7,13.8,,
+2006,High-income,55.7,717.5,,,
+2006,Land Locked Developing Countries (LLDCs),2.7,10,,,
+2006,Least Developed Countries (LDCs),1.1,8,0,,
+2006,Low-income,1.2,4.8,,,
+2006,Lower-middle-income,4,88.3,,,
+2006,Small Island Developing States (SIDS),14.3,7.9,,,
+2006,Upper-middle-income,12.3,331.8,,,
+2006,World,17.4,1142.4,4.3,,
+2007,Africa,3.2,24.3,0.1,,
+2007,Americas,42.7,382.1,10.9,,
+2007,Arab States,13.9,46.1,0.9,,
+2007,Asia-Pacific,13.4,505.7,3.2,,
+2007,CIS,19,42.8,2.4,,
+2007,Europe,52,343.3,17.2,,
+2007,High-income,61.3,793.7,,,
+2007,Land Locked Developing Countries (LLDCs),3.3,12.8,,,
+2007,Least Developed Countries (LDCs),1.8,14,0,0,
+2007,Low-income,2.3,9.8,,,
+2007,Lower-middle-income,5.1,114.5,,,
+2007,Small Island Developing States (SIDS),16.5,9.2,,,
+2007,Upper-middle-income,16.3,441.9,,,
+2007,World,20.4,1360,5.2,4,
+2008,Africa,3.7,29,0.1,,
+2008,Americas,44.3,400.1,12.3,,
+2008,Arab States,17.1,58.2,1.3,,
+2008,Asia-Pacific,16.1,616.4,4,,
+2008,CIS,24.6,55.8,4.5,,
+2008,Europe,56.3,372.9,19.5,,
+2008,High-income,64,835.5,,,
+2008,Land Locked Developing Countries (LLDCs),4.2,16.7,,,
+2008,Least Developed Countries (LDCs),2.2,17.4,0,0,
+2008,Low-income,2.7,12.2,,,
+2008,Lower-middle-income,6,135.4,,,
+2008,Small Island Developing States (SIDS),17.9,10.1,,,
+2008,Upper-middle-income,20.7,565.5,,,
+2008,World,22.9,1548.5,6.1,6.3,
+2009,Africa,4.4,35.1,0.1,,
+2009,Americas,46.2,422.4,13,,
+2009,Arab States,19.7,68.6,1.6,,
+2009,Asia-Pacific,18.8,727.4,4.7,,
+2009,CIS,32.8,74.7,6.5,,
+2009,Europe,59.6,396.7,21.2,,
+2009,High-income,66.4,872.4,,,
+2009,Land Locked Developing Countries (LLDCs),5.6,22.6,,,
+2009,Least Developed Countries (LDCs),2.7,21.8,0.1,0.1,
+2009,Low-income,3.4,15.5,,,
+2009,Lower-middle-income,7,161.5,,,
+2009,Small Island Developing States (SIDS),20.2,11.6,,,
+2009,Upper-middle-income,25.1,693,,,
+2009,World,25.5,1742.4,6.9,9,
+2010,Africa,6.1,50.9,0.2,1.7,
+2010,Americas,48.7,450.3,14.3,25.4,
+2010,Arab States,23.3,80.5,2,7.8,
+2010,Asia-Pacific,22.4,873.4,5.5,7.3,
+2010,CIS,39.4,90.2,8.3,25.7,
+2010,Europe,63.2,421.5,22.8,28.7,
+2010,High-income,69,911.9,,,
+2010,Land Locked Developing Countries (LLDCs),7.7,32.4,,,
+2010,Least Developed Countries (LDCs),3.3,27.7,0.1,0.4,
+2010,Low-income,4,18.7,,,
+2010,Lower-middle-income,9.1,213,,,
+2010,Small Island Developing States (SIDS),22.1,12.9,,,
+2010,Upper-middle-income,30.2,841.3,,,
+2010,World,28.6,1984.9,7.6,11.5,
+2011,Africa,7.7,65.5,0.2,2.7,
+2011,Americas,51.1,477.1,15.4,36.2,
+2011,Arab States,25,91.3,2.4,13.4,
+2011,Asia-Pacific,25,987.9,6.4,10.9,
+2011,CIS,47.4,108.9,9.7,36.3,
+2011,Europe,64.7,432.9,24.1,37.8,
+2011,High-income,70.4,936.3,,,
+2011,Land Locked Developing Countries (LLDCs),9.4,40.9,,,
+2011,Least Developed Countries (LDCs),4,34.3,0.1,1.3,
+2011,Low-income,4.4,22,,,
+2011,Lower-middle-income,11,263.5,,,
+2011,Small Island Developing States (SIDS),24.7,14.6,,,
+2011,Upper-middle-income,34.2,960.3,,,
+2011,World,31,2182.1,8.6,16.9,
+2012,Africa,9.4,82.3,0.2,5.9,
+2012,Americas,55.1,519.8,16.3,46.2,
+2012,Arab States,28,104.6,2.8,17,
+2012,Asia-Pacific,27.1,1082.5,7,14.6,
+2012,CIS,54.4,125.9,11.7,41.5,
+2012,Europe,67.2,451.2,25.1,46.2,
+2012,High-income,73.7,986.1,,,
+2012,Land Locked Developing Countries (LLDCs),11.5,50.9,,,
+2012,Least Developed Countries (LDCs),4.8,42.6,0.2,2.8,
+2012,Low-income,5.3,26.8,,,
+2012,Lower-middle-income,12.4,301.5,,,
+2012,Small Island Developing States (SIDS),27.1,16.2,,,
+2012,Upper-middle-income,37.8,1071.2,,,
+2012,World,33.5,2385.8,9.2,21.9,
+2013,Africa,11.4,102.8,0.3,10.5,
+2013,Americas,56,534.1,17,55.5,
+2013,Arab States,30.8,117.7,3.2,25.9,
+2013,Asia-Pacific,29.3,1184.4,7.4,18.7,
+2013,CIS,57.3,133.5,13.3,48.6,
+2013,Europe,69.3,466.4,26.2,53.1,
+2013,High-income,75.1,1011.4,,,
+2013,Land Locked Developing Countries (LLDCs),13.3,60.6,,,
+2013,Least Developed Countries (LDCs),5.9,53.9,0.3,4.7,
+2013,Low-income,6.1,32,,,
+2013,Lower-middle-income,14,346.8,,,
+2013,Small Island Developing States (SIDS),30.6,18.5,,,
+2013,Upper-middle-income,40.8,1168.6,,,
+2013,World,35.5,2558.7,9.7,27.4,
+2014,Africa,13.6,126.2,0.4,13.1,
+2014,Americas,58.2,560.5,17.6,67.9,
+2014,Arab States,34.1,133.9,3.7,34.3,
+2014,Asia-Pacific,31.3,1277.1,7.8,29.3,
+2014,CIS,60.8,142.6,14.1,53.7,
+2014,Europe,71.7,484.3,27.2,64,
+2014,High-income,76.9,1041.3,,,
+2014,Land Locked Developing Countries (LLDCs),15.7,73.2,,,
+2014,Least Developed Countries (LDCs),8.2,76.4,0.5,10.3,
+2014,Low-income,7.4,39.9,,,
+2014,Lower-middle-income,16,402.8,,,
+2014,Small Island Developing States (SIDS),32.3,19.8,,,
+2014,Upper-middle-income,43.6,1261.2,,,
+2014,World,37.6,2745.3,10.1,36.8,
+2015,Africa,16.5,157,0.4,18.9,11.1
+2015,Americas,62.4,606.9,18.6,78.8,73
+2015,Arab States,37.7,151.3,4.7,41.3,18.2
+2015,Asia-Pacific,33.6,1383.3,9.7,37.5,41.3
+2015,CIS,62.2,146.9,15.4,60.4,42.8
+2015,Europe,72.7,493.1,28.2,69.6,73.6
+2015,High-income,78.2,1065.6,29.6,93.7,89.4
+2015,Land Locked Developing Countries (LLDCs),18.8,89.8,1.9,19.5,12.1
+2015,Least Developed Countries (LDCs),10.5,100.1,0.8,14.8,15.4
+2015,Low-income,9.4,51.8,0.3,11.4,4.3
+2015,Lower-middle-income,18.1,462.1,1.7,17.4,12.1
+2015,Small Island Developing States (SIDS),35.8,22.2,6.7,31.4,35.1
+2015,Upper-middle-income,47.2,1379.9,14.2,54,60.5
+2015,World,40,2959.4,11.3,44.6,43.5
+2016,Africa,18.6,182.5,0.4,21.8,15
+2016,Americas,68.1,668.4,19.2,85.3,77.8
+2016,Arab States,40.7,167.4,5.1,44.3,26.5
+2016,Asia-Pacific,37.7,1568.2,11,46.2,72.3
+2016,CIS,65.6,156.2,16,65,52.4
+2016,Europe,74.8,510,29.2,79.5,86.5
+2016,High-income,82.5,1130.9,30.4,100.3,92.1
+2016,Land Locked Developing Countries (LLDCs),20.8,101.3,2.1,24.1,18.6
+2016,Least Developed Countries (LDCs),13.8,134.5,0.9,19.6,19.4
+2016,Low-income,11.5,64.8,0.4,12.9,8.1
+2016,Lower-middle-income,20.4,528.3,1.9,24.7,50.3
+2016,Small Island Developing States (SIDS),41.3,25.9,6.9,38,40.3
+2016,Upper-middle-income,52.6,1550.3,16.1,63,75.2
+2016,World,43.8,3274.3,12.2,51.8,63.8
+2017,Africa,20.6,206.6,0.4,25.1,17.9
+2017,Americas,70.4,698,19.9,89.7,82.3
+2017,Arab States,45.9,192.8,6.9,52.4,49.4
+2017,Asia-Pacific,40.9,1716.9,12.8,61.3,86.9
+2017,CIS,68.2,163.8,17.8,72.7,60.5
+2017,Europe,76.8,525.7,30.3,86.4,89.6
+2017,High-income,84.2,1161.4,31.4,111.3,93.9
+2017,Land Locked Developing Countries (LLDCs),22.7,113,2.3,31.1,24.6
+2017,Least Developed Countries (LDCs),16.5,164.5,1,25.7,23.4
+2017,Low-income,13.2,77,0.4,16.7,10.6
+2017,Lower-middle-income,22.7,597,2.1,32.1,67.8
+2017,Small Island Developing States (SIDS),46.5,29.5,6.9,44.4,51.4
+2017,Upper-middle-income,56.9,1690.9,19.1,78.9,85.7
+2017,World,46.6,3526.3,13.5,62.5,74.5
+2018,Africa,22.5,231.7,0.4,28.1,24.3
+2018,Americas,73,729.9,20.6,91.9,87.6
+2018,Arab States,48.7,208,7.3,57.4,59.8
+2018,Asia-Pacific,44.4,1880.8,13.2,69.6,91.2
+2018,CIS,73.3,177.2,18.5,77.5,66.9
+2018,Europe,79.9,549.5,31.3,92.3,91.4
+2018,High-income,86.1,1193.1,32.1,118.4,95.4
+2018,Land Locked Developing Countries (LLDCs),25.2,128.5,2.5,30.1,27.8
+2018,Least Developed Countries (LDCs),19.7,200.7,1.1,27,30.7
+2018,Low-income,15.3,91.4,0.4,14.3,14.4
+2018,Lower-middle-income,25.1,670.5,2.3,41.1,75.3
+2018,Small Island Developing States (SIDS),51.6,32.6,7,45.6,54.8
+2018,Upper-middle-income,61.6,1845.5,19.9,84,90.2
+2018,World,49.7,3800.6,14,68.6,79.3
+2019,Africa,24,254.3,0.5,33.8,33.6
+2019,Americas,75.9,765.2,21.3,97.7,90.2
+2019,Arab States,54.2,236.4,7.5,60.8,61.8
+2019,Asia-Pacific,50.1,2152.1,14.3,75.2,93.3
+2019,CIS,76.2,185.4,18.5,88.5,80.3
+2019,Europe,81.8,564,32.3,98.2,97.5
+2019,High-income,87.5,1217.8,32.9,124.6,97.7
+2019,Land Locked Developing Countries (LLDCs),27.5,143.5,2.5,37.6,36.2
+2019,Least Developed Countries (LDCs),21.6,225.5,1.2,33.3,36.6
+2019,Low-income,17.1,109.9,0.4,19.7,20.4
+2019,Lower-middle-income,31.4,849.7,2.5,48.3,80.2
+2019,Small Island Developing States (SIDS),54.1,35.1,7.4,51.6,60.5
+2019,Upper-middle-income,66.4,2004.4,21.6,88.1,93.1
+2019,World,53.9,4181.9,14.7,74.2,82.9
+2020,Africa,27,293.5,0.5,38.3,42.6
+2020,Americas,80,813,22.9,101.4,91.4
+2020,Arab States,60.3,267.8,8.6,63.4,73.3
+2020,Asia-Pacific,58.9,2548.6,15.3,77.1,94.4
+2020,CIS,79.5,194.6,19.6,92.4,84.2
+2020,Europe,84.2,582.2,33.4,101.3,97.7
+2020,High-income,88.7,1240,34.2,123.4,98
+2020,Land Locked Developing Countries (LLDCs),29.5,157.6,3,42.3,39.6
+2020,Least Developed Countries (LDCs),24.2,259.6,1.3,37.8,45.9
+2020,Low-income,17.8,117.6,0.4,23.2,27.7
+2020,Lower-middle-income,41.1,1128,3.1,53.8,83.8
+2020,Small Island Developing States (SIDS),56.7,37.1,8,54.3,64.3
+2020,Upper-middle-income,73.7,2239.1,23.4,90.9,95.3
+2020,World,60.3,4724.7,15.6,76.7,85.3
+2021,Africa,29.6,329.9,0.5,39.9,50.3
+2021,Americas,81.5,833,24.3,108.2,92.2
+2021,Arab States,63.8,288.8,9.7,67.4,74.8
+2021,Asia-Pacific,63.8,2779.4,16.8,81.7,94.7
+2021,CIS,83.6,205.4,20.8,98.2,86.9
+2021,Europe,86.6,599.5,34.4,106.4,98.6
+2021,High-income,89.6,1254,35.4,130,97.7
+2021,Land Locked Developing Countries (LLDCs),32.1,175.8,3.5,46.4,43.3
+2021,Least Developed Countries (LDCs),26.7,292.3,1.4,39.6,47.8
+2021,Low-income,19.6,133.2,0.4,26.6,29.4
+2021,Lower-middle-income,45.8,1275.1,3.5,55.7,87.1
+2021,Small Island Developing States (SIDS),58.5,38.5,8.6,55.6,66.8
+2021,Upper-middle-income,78.6,2398.6,25.8,97.6,96
+2021,World,64,5060.9,16.7,81,87
+2022,Africa,32.5,371.6,0.6,45,62.1
+2022,Americas,83,851.6,25.1,112.9,93.2
+2022,Arab States,66.7,307.6,10.6,70.9,81.5
+2022,Asia-Pacific,68.6,3004.4,18.3,88.8,95
+2022,CIS,86.6,213.4,22,100.8,90.3
+2022,Europe,88.3,611.3,35,107.9,99
+2022,High-income,91,1274.8,36.2,140.2,98.2
+2022,Land Locked Developing Countries (LLDCs),34.9,195.5,3.9,53.3,51.3
+2022,Least Developed Countries (LDCs),29.4,330,1.7,43.8,57.1
+2022,Low-income,22.2,155.1,0.5,32.7,39.8
+2022,Lower-middle-income,51.2,1440.7,3.9,58.7,90.4
+2022,Small Island Developing States (SIDS),59,39.1,8.8,60.7,68.8
+2022,Upper-middle-income,82.1,2514.2,27.9,103.9,96.7
+2022,World,67.5,5384.8,17.7,86.6,89.4
+2023,Africa,35.1,410.9,0.7,46.5,68.6
+2023,Americas,84.7,875.4,25.8,118.6,94
+2023,Arab States,69.2,326.7,11.3,77.8,86.3
+2023,Asia-Pacific,72,3168.3,19.5,96.9,96.3
+2023,CIS,88.5,219.6,23.4,108.1,92.4
+2023,Europe,89.6,618.5,35.8,111.8,99.1
+2023,High-income,91.6,1290.9,36.9,147.5,98.2
+2023,Land Locked Developing Countries (LLDCs),37.4,214.1,4.6,55,57.3
+2023,Least Developed Countries (LDCs),31.8,365.4,1.9,47.3,64.2
+2023,Low-income,24.9,178.5,0.5,35.1,47.2
+2023,Lower-middle-income,55.8,1591.1,4.2,62.2,93.2
+2023,Small Island Developing States (SIDS),60.9,40.9,8.8,65.3,70.8
+2023,Upper-middle-income,84.3,2585.3,29.8,114.3,97.8
+2023,World,70.2,5645.8,18.6,92.8,91.4
+2024,Africa,36.7,441.2,0.9,49.8,73.5
+2024,Americas,85.6,890,26.8,126.4,94.1
+2024,Arab States,70.2,338.1,11.8,82.4,87.5
+2024,Asia-Pacific,75.1,3323.5,20.5,98.8,96.7
+2024,CIS,90,224.1,25,115.1,93.5
+2024,Europe,90.7,626.8,36.5,114.1,99.4
+2024,High-income,92.3,1305.5,37.7,153.3,98.3
+2024,Land Locked Developing Countries (LLDCs),38.8,227.5,5,57.6,67.4
+2024,Least Developed Countries (LDCs),34.6,405.8,2,48.6,69.6
+2024,Low-income,27.1,199.9,0.6,39,53.9
+2024,Lower-middle-income,59.8,1729.2,3.9,62.2,93.3
+2024,Small Island Developing States (SIDS),62.5,42.3,9.1,67.1,72
+2024,Upper-middle-income,85.7,2636.1,30,114.9,98.2
+2024,World,72.3,5870.8,19.4,95.8,92.4
+2025,Africa,38.4,472.3,1,54.9,77.8
+2025,Americas,86.2,902.7,27.5,131.3,94.9
+2025,Arab States,71.3,350.3,12.3,87.9,91.4
+2025,Asia-Pacific,77.7,3454.7,21.5,101.4,96.8
+2025,CIS,91.3,227.9,25.3,119.1,95.4
+2025,Europe,91.6,633.2,37.2,116.9,99.4
+2025,High-income,92.7,1312.2,38.3,158.3,98.6
+2025,Land Locked Developing Countries (LLDCs),40.7,244.1,5.3,61.7,76.4
+2025,Least Developed Countries (LDCs),37.3,448.6,2.1,53.7,76.2
+2025,Low-income,29.3,222,0.6,44.2,63.9
+2025,Lower-middle-income,63.5,1857.8,4.5,66.9,93.5
+2025,Small Island Developing States (SIDS),63,43,9.3,70.5,73.8
+2025,Upper-middle-income,86.7,2676.3,31.1,116.5,98.5
+2025,World,74.1,6068.3,20.1,99.2,93.5

@@ -1,0 +1,85 @@
+year,scope,origin,variant,group,share_pct,source_observation_id,source_locator,source_file,lower_pct,upper_pct
+2006,registrations,report,main,government,28.000000000000004,IGF22-0183,PDF 75 Figure 1,IGF 2006-2007 Athens and Rio.pdf,27.500000000000004,28.500000000000004
+2006,registrations,report,main,private_sector,13.0,IGF22-0187,PDF 75,IGF 2006-2007 Athens and Rio.pdf,12.5,13.5
+2006,registrations,report,main,civil_society,28.999999999999996,IGF22-0182,PDF 75,IGF 2006-2007 Athens and Rio.pdf,28.499999999999996,29.5
+2006,registrations,report,main,other_reported_or_residual,30.000000000000004,,"arithmetic complement, not independent source",,28.499999999999993,31.499999999999993
+2007,registrations,report,main,government,30.0,IGF22-0190,PDF 77–78,IGF 2006-2007 Athens and Rio.pdf,29.5,30.5
+2007,registrations,report,main,private_sector,15.0,IGF22-0194,PDF 77–78,IGF 2006-2007 Athens and Rio.pdf,14.499999999999998,15.5
+2007,registrations,report,main,civil_society,32.0,IGF22-0189,PDF 77–78,IGF 2006-2007 Athens and Rio.pdf,31.5,32.5
+2007,registrations,report,main,other_reported_or_residual,23.0,,"arithmetic complement, not independent source",,21.500000000000007,24.50000000000001
+2010,onsite_badges,report,main,government,24.0,IGF22-0197,"PDF 362 (printed 346), Fig. 1, footnote 13",IGF 2010 Vilnius.pdf,23.5,24.5
+2010,onsite_badges,report,main,private_sector,23.0,IGF22-0200,"PDF 362 (printed 346), Fig. 1, footnote 13",IGF 2010 Vilnius.pdf,22.5,23.5
+2010,onsite_badges,report,main,civil_society,21.0,IGF22-0196,"PDF 362 (printed 346), Fig. 1, footnote 13",IGF 2010 Vilnius.pdf,20.5,21.5
+2010,onsite_badges,report,main,other_reported_or_residual,32.00000000000001,,"arithmetic complement, not independent source",,30.500000000000004,33.50000000000001
+2013,onsite_badges_sensitivity,report,main,government,17.0,IGF22-0208,PDF 19,IGF 2013 Bali.pdf,16.5,17.5
+2013,onsite_badges_sensitivity,report,main,private_sector,21.0,IGF22-0212,PDF 19,IGF 2013 Bali.pdf,20.5,21.5
+2013,onsite_badges_sensitivity,report,main,civil_society,46.0,IGF22-0207,PDF 19,IGF 2013 Bali.pdf,45.5,46.5
+2013,onsite_badges_sensitivity,report,main,other_reported_or_residual,15.999999999999993,,"arithmetic complement, not independent source",,14.500000000000002,17.500000000000004
+2014,onsite,report,main,government,23.761964211402415,IGF22-0214,PDF 17,2014 IGF final.pdf,23.761964211402415,23.761964211402415
+2014,onsite,report,main,private_sector,24.178110694964627,IGF22-0217,PDF 17,2014 IGF final.pdf,24.178110694964627,24.178110694964627
+2014,onsite,report,main,civil_society,32.41781106949646,IGF22-0213,PDF 17,2014 IGF final.pdf,32.41781106949646,32.41781106949646
+2014,onsite,report,main,other_reported_or_residual,19.642114024136493,,"arithmetic complement, not independent source",,19.642114024136493,19.642114024136493
+2015,onsite,report,main,government,22.0,IGF22-0220,PDF 374,2015 IGF Report Part I.pdf,21.5,22.5
+2015,onsite,report,main,private_sector,12.0,IGF22-0223,PDF 374,2015 IGF Report Part I.pdf,11.5,12.5
+2015,onsite,report,main,civil_society,44.0,IGF22-0219,PDF 374,2015 IGF Report Part I.pdf,43.5,44.5
+2015,onsite,report,main,other_reported_or_residual,21.999999999999996,,"arithmetic complement, not independent source",,20.500000000000007,23.50000000000001
+2019,onsite,report,main,government,18.0,IGF22-0226,PDF 9,igf_2019_chairs_summary.pdf,17.5,18.5
+2019,onsite,report,main,private_sector,19.0,IGF22-0230,PDF 9,igf_2019_chairs_summary.pdf,18.5,19.5
+2019,onsite,report,main,civil_society,42.0,IGF22-0225,PDF 9,igf_2019_chairs_summary.pdf,41.5,42.5
+2019,onsite,report,main,other_reported_or_residual,20.999999999999996,,"arithmetic complement, not independent source",,19.500000000000007,22.500000000000007
+2021,registrations_annex,report,main,government,19.0,IGF22-0233,PDF 51,IGF 2021 Report Final export.pdf,18.5,19.5
+2021,registrations_annex,report,main,private_sector,25.0,IGF22-0237,PDF 51,IGF 2021 Report Final export.pdf,24.5,25.5
+2021,registrations_annex,report,main,civil_society,35.0,IGF22-0232,PDF 51,IGF 2021 Report Final export.pdf,34.5,35.5
+2021,registrations_annex,report,main,other_reported_or_residual,20.999999999999996,,"arithmetic complement, not independent source",,19.500000000000007,22.500000000000007
+2022,annex_mixed_scope,report,main,government,28.999999999999996,IGF22-0240,PDF 43,IGF2022_summaryreport_final.pdf,28.499999999999996,29.5
+2022,annex_mixed_scope,report,main,private_sector,16.0,IGF22-0243,PDF 43,IGF2022_summaryreport_final.pdf,15.5,16.5
+2022,annex_mixed_scope,report,main,civil_society,32.0,IGF22-0239,PDF 43,IGF2022_summaryreport_final.pdf,31.5,32.5
+2022,annex_mixed_scope,report,main,other_reported_or_residual,23.0,,"arithmetic complement, not independent source",,21.500000000000007,24.50000000000001
+2023,annex_mixed_scope,report,main,government,16.0,IGF22-0247,PDF 48,IGF 2023 Summary Report.pdf,15.5,16.5
+2023,annex_mixed_scope,report,main,private_sector,37.0,IGF22-0250,PDF 48,IGF 2023 Summary Report.pdf,36.5,37.5
+2023,annex_mixed_scope,report,main,civil_society,24.0,IGF22-0246,PDF 48,IGF 2023 Summary Report.pdf,23.5,24.5
+2023,annex_mixed_scope,report,main,other_reported_or_residual,23.0,,"arithmetic complement, not independent source",,21.499999999999996,24.5
+2024,annex_mixed_scope,report,main,government,48.0,IGF22-0254,PDF 51–52,IGF 2024 Summary Report Final _0.pdf,47.5,48.5
+2024,annex_mixed_scope,report,main,private_sector,25.0,IGF22-0257,PDF 51–52,IGF 2024 Summary Report Final _0.pdf,24.5,25.5
+2024,annex_mixed_scope,report,main,civil_society,11.0,IGF22-0253,PDF 51–52,IGF 2024 Summary Report Final _0.pdf,10.5,11.5
+2024,annex_mixed_scope,report,main,other_reported_or_residual,16.000000000000004,,"arithmetic complement, not independent source",,14.500000000000002,17.500000000000004
+2025,annex_mixed_scope,report,main,government,27.0,IGF22-0261,PDF 61,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,26.5,27.500000000000004
+2025,annex_mixed_scope,report,main,private_sector,19.0,IGF22-0264,PDF 61,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,18.5,19.5
+2025,annex_mixed_scope,report,main,civil_society,32.0,IGF22-0260,PDF 61,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,31.5,32.5
+2025,annex_mixed_scope,report,main,other_reported_or_residual,21.999999999999996,,"arithmetic complement, not independent source",,20.499999999999996,23.5
+2008,onsite,official_web_supplement,main,government,23.0,,Fig. 1,https://media.intgovforum.org/en/content/attendance-breakdown-of-the-hyderabad-meeting,22.5,23.5
+2008,onsite,official_web_supplement,main,private_sector,25.0,,Fig. 1,https://media.intgovforum.org/en/content/attendance-breakdown-of-the-hyderabad-meeting,24.5,25.5
+2008,onsite,official_web_supplement,main,civil_society,25.0,,Fig. 1,https://media.intgovforum.org/en/content/attendance-breakdown-of-the-hyderabad-meeting,24.5,25.5
+2008,onsite,official_web_supplement,main,other_reported_or_residual,27.0,,"arithmetic complement, not independent source",,25.5,28.500000000000004
+2009,onsite_badges,official_web_supplement,main,government,28.10810810810811,,Attendance paragraph and footnote 1,https://intgovforum.org/en/content/igf-sharm-el-sheikh-attendance-statistics,28.10810810810811,28.10810810810811
+2009,onsite_badges,official_web_supplement,main,private_sector,16.41891891891892,,Attendance paragraph and footnote 1,https://intgovforum.org/en/content/igf-sharm-el-sheikh-attendance-statistics,16.41891891891892,16.41891891891892
+2009,onsite_badges,official_web_supplement,main,civil_society,18.716216216216218,,Attendance paragraph and footnote 1,https://intgovforum.org/en/content/igf-sharm-el-sheikh-attendance-statistics,18.716216216216218,18.716216216216218
+2009,onsite_badges,official_web_supplement,main,other_reported_or_residual,36.75675675675676,,"arithmetic complement, not independent source",,36.75675675675676,36.75675675675676
+2016,online,official_web_supplement,main,government,24.1,,Stakeholder Group of Online Participants,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,24.05,24.150000000000002
+2016,online,official_web_supplement,main,private_sector,18.4,,Stakeholder Group of Online Participants,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,18.35,18.45
+2016,online,official_web_supplement,main,civil_society,35.4,,Stakeholder Group of Online Participants,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,35.35,35.449999999999996
+2016,online,official_web_supplement,main,other_reported_or_residual,22.099999999999998,,"arithmetic complement, not independent source",,21.950000000000003,22.249999999999993
+2016,onsite,official_web_supplement,main,government,20.5,,Stakeholder Group of Onsite Participants,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,20.45,20.549999999999997
+2016,onsite,official_web_supplement,main,private_sector,15.0,,Stakeholder Group of Onsite Participants,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,14.95,15.049999999999999
+2016,onsite,official_web_supplement,main,civil_society,44.5,,Stakeholder Group of Onsite Participants,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,44.45,44.55
+2016,onsite,official_web_supplement,main,other_reported_or_residual,19.999999999999996,,"arithmetic complement, not independent source",,19.85,20.150000000000002
+2017,online,official_web_supplement,main,government,15.954244431065623,,chart3/chart5 pie_data,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,15.954244431065623,15.954244431065623
+2017,online,official_web_supplement,main,private_sector,19.024683925346178,,chart3/chart5 pie_data,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,19.024683925346178,19.024683925346178
+2017,online,official_web_supplement,main,civil_society,40.87898856110777,,chart3/chart5 pie_data,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,40.87898856110777,40.87898856110777
+2017,online,official_web_supplement,main,other_reported_or_residual,24.142083082480436,,"arithmetic complement, not independent source",,24.142083082480436,24.142083082480436
+2017,onsite,official_web_supplement,main,government,20.257553244180286,,chart3/chart5 pie_data,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,20.257553244180286,20.257553244180286
+2017,onsite,official_web_supplement,main,private_sector,14.561664190193166,,chart3/chart5 pie_data,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,14.561664190193166,14.561664190193166
+2017,onsite,official_web_supplement,main,civil_society,44.57652303120357,,chart3/chart5 pie_data,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,44.57652303120357,44.57652303120357
+2017,onsite,official_web_supplement,main,other_reported_or_residual,20.604259534422976,,"arithmetic complement, not independent source",,20.604259534422976,20.604259534422976
+2018,onsite,official_web_supplement,main,government,16.0,,"Table I, p.2",https://www.intgovforum.org/system/files/filedepot/102/igf2018_chairssummary_final_21feb_1.pdf,15.5,16.5
+2018,onsite,official_web_supplement,main,private_sector,20.0,,"Table I, p.2",https://www.intgovforum.org/system/files/filedepot/102/igf2018_chairssummary_final_21feb_1.pdf,19.5,20.5
+2018,onsite,official_web_supplement,main,civil_society,45.0,,"Table I, p.2",https://www.intgovforum.org/system/files/filedepot/102/igf2018_chairssummary_final_21feb_1.pdf,44.5,45.5
+2018,onsite,official_web_supplement,main,other_reported_or_residual,18.999999999999993,,"arithmetic complement, not independent source",,17.500000000000004,20.500000000000007
+2020,online_registrations,official_web_supplement,main,government,17.0,,IGF 2020 Progress Report p.13,https://www.intgovforum.org/en/filedepot_download/4099/2502,16.5,17.5
+2020,online_registrations,official_web_supplement,main,private_sector,18.0,,IGF 2020 Progress Report p.13,https://www.intgovforum.org/en/filedepot_download/4099/2502,17.5,18.5
+2020,online_registrations,official_web_supplement,main,civil_society,39.0,,IGF 2020 Progress Report p.13,https://www.intgovforum.org/en/filedepot_download/4099/2502,38.5,39.5
+2020,online_registrations,official_web_supplement,main,other_reported_or_residual,26.0,,"arithmetic complement, not independent source",,24.5,27.500000000000004
+2024,annex_mixed_scope,report,civil_society_graphic_alternative,government,48.0,IGF22-0254,PDF 51–52,IGF 2024 Summary Report Final _0.pdf,47.5,48.5
+2024,annex_mixed_scope,report,civil_society_graphic_alternative,private_sector,25.0,IGF22-0257,PDF 51–52,IGF 2024 Summary Report Final _0.pdf,24.5,25.5
+2024,annex_mixed_scope,report,civil_society_graphic_alternative,civil_society,12.0,IGF22-0310,PDF 51 donut,IGF 2024 Summary Report Final _0.pdf,11.5,12.5
+2024,annex_mixed_scope,report,civil_society_graphic_alternative,other_reported_or_residual,15.000000000000002,,"arithmetic complement, not independent source",,13.5,16.500000000000004

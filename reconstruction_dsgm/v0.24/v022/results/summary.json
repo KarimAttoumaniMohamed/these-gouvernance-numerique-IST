@@ -1,0 +1,42 @@
+{
+  "annual_rows": 20,
+  "original_workbook_rows": 18,
+  "observations_report_only": 369,
+  "numeric_report_rows": 366,
+  "supplementary_rows": 84,
+  "verified_source_pdfs": 21,
+  "new_recheck_rows": 45,
+  "year_coverage": {
+    "demography": 8,
+    "geography": 16,
+    "participation": 20,
+    "stakeholder": 13,
+    "support_context": 18
+  },
+  "onsite_reported_pairs": 7,
+  "onsite_descriptive": [
+    {
+      "case": "preferred_report_values",
+      "n": 7,
+      "r2_descriptive": 0.5152477900056907,
+      "slope": 52.335547050878,
+      "years": "2007;2008;2015;2019;2023;2024;2025",
+      "warning": "descriptive in-sample, not DSGM"
+    },
+    {
+      "case": "exclude_conflicting_2024",
+      "n": 6,
+      "r2_descriptive": 0.827388541146597,
+      "slope": 48.33227471218742,
+      "years": "2007;2008;2015;2019;2023;2025",
+      "warning": "descriptive in-sample, not DSGM"
+    }
+  ],
+  "original_dsgm_complete_rows": 0,
+  "original_dsgm_r2": null,
+  "year_2020_registration_conflict": [
+    6149,
+    6150
+  ],
+  "year_2024_region_table_sum": 84
+}

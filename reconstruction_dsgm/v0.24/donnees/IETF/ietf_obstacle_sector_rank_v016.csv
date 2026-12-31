@@ -1,0 +1,91 @@
+year,dimension,group,basket,weight_scenario,O_candidate,scenario_min,scenario_max,item_count,rank_highest_obstacle
+2024,sector,Academia,extended6,equal,0.36083333,0.32450000,0.40150000,6,2.00000000
+2024,sector,Academia,extended6,double_cost,0.38678571,0.32450000,0.40150000,6,1.00000000
+2024,sector,Academia,extended6,double_time_english,0.35656250,0.32450000,0.40150000,6,1.00000000
+2024,sector,Academia,extended6,without_meeting_cost,0.32450000,0.32450000,0.40150000,6,2.00000000
+2024,sector,Academia,extended6,without_process_complexity,0.35000000,0.32450000,0.40150000,6,1.00000000
+2024,sector,Academia,extended6,without_participant_behavior,0.37300000,0.32450000,0.40150000,6,1.00000000
+2024,sector,Academia,extended6,without_email_reliance,0.38900000,0.32450000,0.40150000,6,2.00000000
+2024,sector,Academia,extended6,without_time_reading,0.32700000,0.32450000,0.40150000,6,2.00000000
+2024,sector,Academia,extended6,without_english_reliance,0.40150000,0.32450000,0.40150000,6,2.00000000
+2024,sector,Business,extended6,equal,0.33833333,0.30600000,0.38350000,6,3.00000000
+2024,sector,Business,extended6,double_cost,0.35250000,0.30600000,0.38350000,6,3.00000000
+2024,sector,Business,extended6,double_time_english,0.33031250,0.30600000,0.38350000,6,3.00000000
+2024,sector,Business,extended6,without_meeting_cost,0.31850000,0.30600000,0.38350000,6,3.00000000
+2024,sector,Business,extended6,without_process_complexity,0.32050000,0.30600000,0.38350000,6,3.00000000
+2024,sector,Business,extended6,without_participant_behavior,0.34250000,0.30600000,0.38350000,6,3.00000000
+2024,sector,Business,extended6,without_email_reliance,0.35900000,0.30600000,0.38350000,6,3.00000000
+2024,sector,Business,extended6,without_time_reading,0.30600000,0.30600000,0.38350000,6,3.00000000
+2024,sector,Business,extended6,without_english_reliance,0.38350000,0.30600000,0.38350000,6,3.00000000
+2024,sector,Civil society / not-for-profit,extended6,equal,0.36583333,0.33700000,0.41200000,6,1.00000000
+2024,sector,Civil society / not-for-profit,extended6,double_cost,0.38642857,0.33700000,0.41200000,6,2.00000000
+2024,sector,Civil society / not-for-profit,extended6,double_time_english,0.35437500,0.33700000,0.41200000,6,2.00000000
+2024,sector,Civil society / not-for-profit,extended6,without_meeting_cost,0.33700000,0.33700000,0.41200000,6,1.00000000
+2024,sector,Civil society / not-for-profit,extended6,without_process_complexity,0.35000000,0.33700000,0.41200000,6,1.00000000
+2024,sector,Civil society / not-for-profit,extended6,without_participant_behavior,0.36550000,0.33700000,0.41200000,6,2.00000000
+2024,sector,Civil society / not-for-profit,extended6,without_email_reliance,0.39250000,0.33700000,0.41200000,6,1.00000000
+2024,sector,Civil society / not-for-profit,extended6,without_time_reading,0.33800000,0.33700000,0.41200000,6,1.00000000
+2024,sector,Civil society / not-for-profit,extended6,without_english_reliance,0.41200000,0.33700000,0.41200000,6,1.00000000
+2024,sector,Government,extended6,equal,0.32291667,0.29450000,0.36850000,6,4.00000000
+2024,sector,Government,extended6,double_cost,0.33928571,0.29450000,0.36850000,6,4.00000000
+2024,sector,Government,extended6,double_time_english,0.31218750,0.29450000,0.36850000,6,4.00000000
+2024,sector,Government,extended6,without_meeting_cost,0.30000000,0.29450000,0.36850000,6,4.00000000
+2024,sector,Government,extended6,without_process_complexity,0.30750000,0.29450000,0.36850000,6,5.00000000
+2024,sector,Government,extended6,without_participant_behavior,0.32300000,0.29450000,0.36850000,6,5.00000000
+2024,sector,Government,extended6,without_email_reliance,0.34400000,0.29450000,0.36850000,6,4.00000000
+2024,sector,Government,extended6,without_time_reading,0.29450000,0.29450000,0.36850000,6,4.00000000
+2024,sector,Government,extended6,without_english_reliance,0.36850000,0.29450000,0.36850000,6,4.00000000
+2024,sector,None of the above,extended6,equal,0.32041667,0.29450000,0.35950000,6,5.00000000
+2024,sector,None of the above,extended6,double_cost,0.33535714,0.29450000,0.35950000,6,5.00000000
+2024,sector,None of the above,extended6,double_time_english,0.31218750,0.29450000,0.35950000,6,5.00000000
+2024,sector,None of the above,extended6,without_meeting_cost,0.29950000,0.29450000,0.35950000,6,5.00000000
+2024,sector,None of the above,extended6,without_process_complexity,0.31050000,0.29450000,0.35950000,6,4.00000000
+2024,sector,None of the above,extended6,without_participant_behavior,0.32400000,0.29450000,0.35950000,6,4.00000000
+2024,sector,None of the above,extended6,without_email_reliance,0.33450000,0.29450000,0.35950000,6,5.00000000
+2024,sector,None of the above,extended6,without_time_reading,0.29450000,0.29450000,0.35950000,6,5.00000000
+2024,sector,None of the above,extended6,without_english_reliance,0.35950000,0.29450000,0.35950000,6,5.00000000
+2025,sector,Academia,extended6,equal,0.34458333,0.31300000,0.38750000,6,3.00000000
+2025,sector,Academia,extended6,double_cost,0.36642857,0.31300000,0.38750000,6,3.00000000
+2025,sector,Academia,extended6,double_time_english,0.33750000,0.31300000,0.38750000,6,3.00000000
+2025,sector,Academia,extended6,without_meeting_cost,0.31400000,0.31300000,0.38750000,6,3.00000000
+2025,sector,Academia,extended6,without_process_complexity,0.33500000,0.31300000,0.38750000,6,3.00000000
+2025,sector,Academia,extended6,without_participant_behavior,0.35100000,0.31300000,0.38750000,6,3.00000000
+2025,sector,Academia,extended6,without_email_reliance,0.36700000,0.31300000,0.38750000,6,3.00000000
+2025,sector,Academia,extended6,without_time_reading,0.31300000,0.31300000,0.38750000,6,3.00000000
+2025,sector,Academia,extended6,without_english_reliance,0.38750000,0.31300000,0.38750000,6,3.00000000
+2025,sector,Business,extended6,equal,0.32875000,0.29300000,0.37450000,6,4.00000000
+2025,sector,Business,extended6,double_cost,0.34357143,0.29300000,0.37450000,6,4.00000000
+2025,sector,Business,extended6,double_time_english,0.32250000,0.29300000,0.37450000,6,4.00000000
+2025,sector,Business,extended6,without_meeting_cost,0.30800000,0.29300000,0.37450000,6,4.00000000
+2025,sector,Business,extended6,without_process_complexity,0.31350000,0.29300000,0.37450000,6,4.00000000
+2025,sector,Business,extended6,without_participant_behavior,0.33250000,0.29300000,0.37450000,6,4.00000000
+2025,sector,Business,extended6,without_email_reliance,0.35100000,0.29300000,0.37450000,6,4.00000000
+2025,sector,Business,extended6,without_time_reading,0.29300000,0.29300000,0.37450000,6,4.00000000
+2025,sector,Business,extended6,without_english_reliance,0.37450000,0.29300000,0.37450000,6,4.00000000
+2025,sector,Civil society / not-for-profit,extended6,equal,0.35541667,0.32000000,0.40900000,6,2.00000000
+2025,sector,Civil society / not-for-profit,extended6,double_cost,0.38071429,0.32000000,0.40900000,6,2.00000000
+2025,sector,Civil society / not-for-profit,extended6,double_time_english,0.34312500,0.32000000,0.40900000,6,2.00000000
+2025,sector,Civil society / not-for-profit,extended6,without_meeting_cost,0.32000000,0.32000000,0.40900000,6,2.00000000
+2025,sector,Civil society / not-for-profit,extended6,without_process_complexity,0.34100000,0.32000000,0.40900000,6,2.00000000
+2025,sector,Civil society / not-for-profit,extended6,without_participant_behavior,0.35600000,0.32000000,0.40900000,6,2.00000000
+2025,sector,Civil society / not-for-profit,extended6,without_email_reliance,0.38500000,0.32000000,0.40900000,6,2.00000000
+2025,sector,Civil society / not-for-profit,extended6,without_time_reading,0.32150000,0.32000000,0.40900000,6,2.00000000
+2025,sector,Civil society / not-for-profit,extended6,without_english_reliance,0.40900000,0.32000000,0.40900000,6,2.00000000
+2025,sector,Government,extended6,equal,0.31083333,0.28050000,0.35350000,6,5.00000000
+2025,sector,Government,extended6,double_cost,0.32535714,0.28050000,0.35350000,6,5.00000000
+2025,sector,Government,extended6,double_time_english,0.30312500,0.28050000,0.35350000,6,5.00000000
+2025,sector,Government,extended6,without_meeting_cost,0.29050000,0.28050000,0.35350000,6,5.00000000
+2025,sector,Government,extended6,without_process_complexity,0.29750000,0.28050000,0.35350000,6,5.00000000
+2025,sector,Government,extended6,without_participant_behavior,0.31300000,0.28050000,0.35350000,6,5.00000000
+2025,sector,Government,extended6,without_email_reliance,0.33000000,0.28050000,0.35350000,6,5.00000000
+2025,sector,Government,extended6,without_time_reading,0.28050000,0.28050000,0.35350000,6,5.00000000
+2025,sector,Government,extended6,without_english_reliance,0.35350000,0.28050000,0.35350000,6,5.00000000
+2025,sector,None of the above,extended6,equal,0.47208333,0.45400000,0.50600000,6,1.00000000
+2025,sector,None of the above,extended6,double_cost,0.48285714,0.45400000,0.50600000,6,1.00000000
+2025,sector,None of the above,extended6,double_time_english,0.46093750,0.45400000,0.50600000,6,1.00000000
+2025,sector,None of the above,extended6,without_meeting_cost,0.45700000,0.45400000,0.50600000,6,1.00000000
+2025,sector,None of the above,extended6,without_process_complexity,0.45400000,0.45400000,0.50600000,6,1.00000000
+2025,sector,None of the above,extended6,without_participant_behavior,0.47150000,0.45400000,0.50600000,6,1.00000000
+2025,sector,None of the above,extended6,without_email_reliance,0.48800000,0.45400000,0.50600000,6,1.00000000
+2025,sector,None of the above,extended6,without_time_reading,0.45600000,0.45400000,0.50600000,6,1.00000000
+2025,sector,None of the above,extended6,without_english_reliance,0.50600000,0.45400000,0.50600000,6,1.00000000

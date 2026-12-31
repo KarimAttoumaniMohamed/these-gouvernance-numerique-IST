@@ -1,0 +1,62 @@
+﻿year,indicator,new_value,new_scope,new_qualifier,new_source,new_page,prior_value,prior_scope,prior_qualifier,prior_source,prior_page,comparison
+2016,mag_funded_missions,70,MAG and preparatory/annual activities,approximate,TF18,18,70.0,MAG members from developing/LDC countries for annual and preparatory meetings,approximate,IGF 2016 Progress Report (web),18,numeric_agreement
+2019,travel_support_people,76,annual_meeting,reported,TF35,23,76.0,Germany-funded open-call travel support,reported,progress_report_igf_2019_finv2.pdf,23,numeric_agreement
+2019,travel_support_people,76,annual_meeting,reported,CS07,4,76.0,Germany-funded open-call travel support,reported,progress_report_igf_2019_finv2.pdf,23,numeric_agreement
+2021,travel_support_people,110,annual_meeting,strict_lower_bound,TF42,23,110.0,LDC/LLDC/SIDS or transitional economies travel support,strict_lower_bound,IGF 2021 Annual Progress Report (web),23,numeric_agreement
+2022,travel_support_people,143,annual_meeting,reported,TF32,29,143.0,developing-country individuals receiving travel support,reported,IGF 2022 Annual Progress Report (web),29,numeric_agreement
+2023,travel_support_people,125,annual_meeting,reported,TF02,30,125.0,developing-country participants receiving travel support,reported,IGF 2023 Summary Report.pdf,49,numeric_agreement
+2023,travel_support_people,125,annual_meeting,reported,CS04,4,125.0,developing-country participants receiving travel support,reported,IGF 2023 Summary Report.pdf,49,numeric_agreement
+2024,travel_support_people,128,annual_meeting,reported,TF23,33,128.0,developing-country participants receiving travel support,reported,IGF 2024 Summary Report Final _0.pdf,53,numeric_agreement
+2025,travel_support_people,130,annual_meeting,reported,TF19,41,130.0,developing-country participants receiving travel support,reported,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,62,numeric_agreement
+2025,travel_support_people,130,annual_meeting,reported,TF19,41,130,meeting,reported,https://mail.intgovforum.org/IGF_2025_Summary_Report.pdf#page=62,,numeric_agreement
+2025,travel_support_people,130,annual_meeting,strict_lower_bound,CS12,2,130.0,developing-country participants receiving travel support,reported,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,62,numeric_agreement
+2025,travel_support_people,130,annual_meeting,strict_lower_bound,CS12,2,130,meeting,reported,https://mail.intgovforum.org/IGF_2025_Summary_Report.pdf#page=62,,numeric_agreement
+2021,travel_support_people,100,annual_meeting,strict_lower_bound,CS02,3,110.0,LDC/LLDC/SIDS or transitional economies travel support,strict_lower_bound,IGF 2021 Annual Progress Report (web),23,numeric_difference_review_scope
+2022,travel_support_people,140,annual_meeting,reported,CS06,4,143.0,developing-country individuals receiving travel support,reported,IGF 2022 Annual Progress Report (web),29,numeric_difference_review_scope
+2021,nri_grants,20,annual cycle,reported,TF42,23,20.0,NRIs receiving financial grants,reported,IGF 2021 Annual Progress Report (web),23,numeric_agreement
+2021,nri_grants,20,annual cycle,reported,CS02,3,20.0,NRIs receiving financial grants,reported,IGF 2021 Annual Progress Report (web),23,numeric_agreement
+2022,nri_grants,18,annual cycle,reported,TF32,29,18.0,NRIs receiving financial grants,reported,IGF 2022 Annual Progress Report (web),29,numeric_agreement
+2023,nri_grants,15,annual cycle,reported,TF02,29,15.0,reported Global South NRI grants,reported,IGF 2023 Summary Report.pdf,49,numeric_agreement
+2023,nri_grants,15,annual cycle,reported,TF02,29,16.0,NRI financial support in narrative,reported,IGF 2023 Progress Report (web),29,numeric_difference_review_scope
+2023,nri_grants,16,annual cycle,reported,TF02,29,15.0,reported Global South NRI grants,reported,IGF 2023 Summary Report.pdf,49,numeric_difference_review_scope
+2023,nri_grants,16,annual cycle,reported,TF02,29,16.0,NRI financial support in narrative,reported,IGF 2023 Progress Report (web),29,numeric_agreement
+2024,nri_grants,15,annual cycle,reported,TF23,32,12.0,reported Global South NRI grants,reported,IGF 2024 Summary Report Final _0.pdf,53,numeric_difference_review_scope
+2024,nri_grants,12,annual cycle,reported,TF23,33,12.0,reported Global South NRI grants,reported,IGF 2024 Summary Report Final _0.pdf,53,numeric_agreement
+2025,nri_grants,11,annual cycle,reported,TF19,41,11.0,reported Global South NRI grants,reported,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,62,numeric_agreement
+2025,nri_grants,12,annual cycle,reported,TF19,41,11.0,reported Global South NRI grants,reported,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,62,numeric_difference_review_scope
+2025,nri_grants,11,annual cycle,reported,CS12,2,11.0,reported Global South NRI grants,reported,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,62,numeric_agreement
+2022,remote_hub_grants,6,developing-country hubs,reported,TF32,29,6.0,developing-country remote hubs receiving grants,reported,IGF 2022 Annual Progress Report (web),29,numeric_agreement
+2023,remote_hub_grants,5,developing-country hubs,reported,TF02,30,5.0,reported Global South remote hub grants,reported,IGF 2023 Summary Report.pdf,49,numeric_agreement
+2024,remote_hub_grants,5,developing-country hubs,reported,TF23,33,5.0,reported Global South remote hub grants,reported,IGF 2024 Summary Report Final _0.pdf,53,numeric_agreement
+2025,remote_hub_grants,7,developing-country hubs,reported,TF19,41,7.0,reported Global South remote hub grants,reported,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,62,numeric_agreement
+2025,remote_hub_grants,7,developing-country hubs,reported,TF19,41,7,meeting,reported,https://mail.intgovforum.org/IGF_2025_Summary_Report.pdf#page=62,,numeric_agreement
+2025,remote_hub_grants,6,developing-country hubs,reported,TF19,41,7.0,reported Global South remote hub grants,reported,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,62,numeric_difference_review_scope
+2025,remote_hub_grants,6,developing-country hubs,reported,TF19,41,7,meeting,reported,https://mail.intgovforum.org/IGF_2025_Summary_Report.pdf#page=62,,numeric_difference_review_scope
+2025,remote_hub_grants,7,developing-country hubs,reported,CS12,2,7.0,reported Global South remote hub grants,reported,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,62,numeric_agreement
+2025,remote_hub_grants,7,developing-country hubs,reported,CS12,2,7,meeting,reported,https://mail.intgovforum.org/IGF_2025_Summary_Report.pdf#page=62,,numeric_agreement
+2021,nri_grants_allocated_usd,96518,"annual cycle amount allocated, not disbursed",reported,TF42,23,96518.0,amount allocated for NRI grants,reported,IGF 2021 Annual Progress Report (web),23,numeric_agreement
+2015,remote_hubs,50,annual_meeting,reported,TF15,8,50.0,annual meeting remote hubs,approximate,2015 IGF Report Part I.pdf,374,numeric_agreement
+2015,remote_hubs,50,annual_meeting,reported,TF15,8,50,meeting,reported,https://www.intgovforum.org/en/filedepot_download/4486/572#page=1,,numeric_agreement
+2015,remote_hubs,50,annual_meeting,reported,CS15,2,50.0,annual meeting remote hubs,approximate,2015 IGF Report Part I.pdf,374,numeric_agreement
+2015,remote_hubs,50,annual_meeting,reported,CS15,2,50,meeting,reported,https://www.intgovforum.org/en/filedepot_download/4486/572#page=1,,numeric_agreement
+2016,remote_hubs,45,annual_meeting,reported,TF18,11,45.0,annual meeting remote hubs,reported,IGF 2016 Attendance & Programme Statistics (web),web: attendance paragraph,numeric_agreement
+2016,remote_hubs,45,annual_meeting,reported,TF18,11,45,meeting,reported,https://intgovforum.org/en/content/igf-2016-attendance-programme-statistics,,numeric_agreement
+2018,remote_hubs,35,annual_meeting,reported,TF03,9,35.0,annual meeting remote hubs,reported,igf2018_chairssummary.pdf,12,numeric_agreement
+2018,remote_hubs,35,annual_meeting,reported,TF03,9,35,meeting,reported,https://www.intgovforum.org/en/content/igf-2018-attendance-programme-statistics,,numeric_agreement
+2020,remote_hubs,27,annual_meeting,reported,TF22,15,27.0,annual meeting remote hubs,reported,15th_igf_report_24feb21.pdf,12,numeric_agreement
+2020,remote_hubs,27,annual_meeting,reported,TF22,15,27,meeting,reported,https://www.intgovforum.org/en/content/igf-2020-participation-and-programme-statistics,,numeric_agreement
+2021,remote_hubs,39,annual_meeting,reported,CS02,4,39.0,annual meeting remote hubs,reported,IGF 2021 Report Final export.pdf,52,numeric_agreement
+2021,remote_hubs,39,annual_meeting,reported,CS02,4,39,meeting,reported,https://www.intgovforum.org/en/content/igf-2021-participation-and-programme-statistics,,numeric_agreement
+2022,remote_hubs,34,annual_meeting,reported,TF32,21,34.0,annual meeting remote hubs,reported,IGF2022_summaryreport_final.pdf,44,numeric_agreement
+2023,remote_hubs,34,annual_meeting,reported,TF02,21,35.0,annual meeting remote hubs,reported,IGF 2023 Summary Report.pdf,49,numeric_difference_review_scope
+2023,remote_hubs,34,annual_meeting,reported,TF02,21,34,meeting,reported,https://www.intgovforum.org/en/content/igf-2023-participation-and-programme-statistics,,numeric_agreement
+2024,remote_hubs,34,annual_meeting,reported,TF23,24,34.0,annual meeting remote hubs,reported,IGF 2024 Summary Report Final _0.pdf,53,numeric_agreement
+2024,remote_hubs,34,annual_meeting,reported,TF23,24,34,meeting,reported,https://www.intgovforum.org/en/content/igf-2024-participation-and-programme-statistics,,numeric_agreement
+2025,remote_hubs,33,annual_meeting,reported,TF19,29,33.0,annual meeting remote hubs,reported,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,62,numeric_agreement
+2025,remote_hubs,33,annual_meeting,reported,TF19,29,33,meeting,reported,https://mail.intgovforum.org/IGF_2025_Summary_Report.pdf#page=62,,numeric_agreement
+2023,hub_countries,24,annual_meeting,reported,TF02,21,24.0,countries hosting annual meeting remote hubs,reported,IGF 2023 Summary Report.pdf,49,numeric_agreement
+2023,hub_countries,24,annual_meeting,reported,TF02,21,24,meeting,reported,https://www.intgovforum.org/en/content/igf-2023-participation-and-programme-statistics,,numeric_agreement
+2024,hub_countries,19,annual_meeting,reported,TF23,24,19.0,countries hosting annual meeting remote hubs,reported,IGF 2024 Summary Report Final _0.pdf,53,numeric_agreement
+2024,hub_countries,19,annual_meeting,reported,TF23,24,19,meeting,reported,https://www.intgovforum.org/en/content/igf-2024-participation-and-programme-statistics,,numeric_agreement
+2025,hub_countries,33,annual_meeting,reported,TF19,29,21.0,countries hosting annual meeting remote hubs,reported,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,62,numeric_difference_review_scope
+2025,hub_countries,33,annual_meeting,reported,TF19,29,21,meeting,reported,https://mail.intgovforum.org/IGF_2025_Summary_Report.pdf#page=62,,numeric_difference_review_scope

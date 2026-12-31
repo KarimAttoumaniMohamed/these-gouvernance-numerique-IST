@@ -1,0 +1,55 @@
+{
+  "frozen_inputs": 49,
+  "annual_context_rows": 20,
+  "country_year_rows": 4580,
+  "node_year_platform_rows": 240,
+  "full_model_validated_rows": 0,
+  "original_dsgm_r2": null,
+  "original_gate_exit": 1,
+  "original_gate_message": "Measurement protocol not approved. No empirical R2 calculated.",
+  "igf_composition_candidate_rows": 63,
+  "ietf_classification_candidate_rows": 100,
+  "ietf_O_candidate_rows": 6,
+  "policy_events_context_rows": 29,
+  "support_finance_assertions": 205,
+  "proxy_train_years": 13,
+  "proxy_holdout_years": 6,
+  "proxy_primary_holdout": [
+    {
+      "spec": "strict__all_slots",
+      "model": "shrinkage_AR",
+      "split": "holdout",
+      "r2_pooled": 0.9925051760261374,
+      "r2_within_category_centered": -1.0189784804834061,
+      "rmse_pp": 2.010536580461404,
+      "mae_pp": 0.9066077246456076,
+      "n_target_years": 6,
+      "n_cells": 36,
+      "skill_vs_training_mean": -0.854416559736525
+    },
+    {
+      "spec": "strict__all_slots",
+      "model": "persistence_one_step",
+      "split": "holdout",
+      "r2_pooled": 0.982733962565511,
+      "r2_within_category_centered": -3.65117768542986,
+      "rmse_pp": 3.0515999538808978,
+      "mae_pp": 1.3021137771410976,
+      "n_target_years": 6,
+      "n_cells": 36,
+      "skill_vs_training_mean": -3.272071745942031
+    },
+    {
+      "spec": "strict__all_slots",
+      "model": "training_mean",
+      "split": "holdout",
+      "r2_pooled": 0.9959583924472032,
+      "r2_within_category_centered": -0.08874053668408877,
+      "rmse_pp": 1.4764145986528712,
+      "mae_pp": 0.8160907475267377,
+      "n_target_years": 6,
+      "n_cells": 36,
+      "skill_vs_training_mean": 0.0
+    }
+  ]
+}

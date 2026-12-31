@@ -1,0 +1,237 @@
+﻿year,node,basis,scenario,share_pct,source,locator,quality,version,source_category
+2006,civil_society,registrations,broad_sensitivity,29.0,IGF 2006-2007 Athens and Rio.pdf,PDF 75,reported,v017,Civil society
+2006,international_organizations,registrations,broad_sensitivity,5.0,IGF 2006-2007 Athens and Rio.pdf,PDF 75 Figure 1,reported,v017,IGO
+2006,private_sector,registrations,broad_sensitivity,13.0,IGF 2006-2007 Athens and Rio.pdf,PDF 75,reported,v017,Private sector
+2006,states,registrations,broad_sensitivity,30.0,IGF 2006-2007 Athens and Rio.pdf,PDF 75 Figure 1,reported,v017,Government; Legislator
+2006,technical_community,registrations,broad_sensitivity,11.0,IGF 2006-2007 Athens and Rio.pdf,PDF 75 Figure 1,reported,v017,Academic and technical
+2006,civil_society,registrations,strict,29.0,IGF 2006-2007 Athens and Rio.pdf,PDF 75,reported,v017,Civil society
+2006,international_organizations,registrations,strict,5.0,IGF 2006-2007 Athens and Rio.pdf,PDF 75 Figure 1,reported,v017,IGO
+2006,private_sector,registrations,strict,13.0,IGF 2006-2007 Athens and Rio.pdf,PDF 75,reported,v017,Private sector
+2006,states,registrations,strict,28.0,IGF 2006-2007 Athens and Rio.pdf,PDF 75 Figure 1,reported,v017,Government
+2007,civil_society,registrations,broad_sensitivity,32.0,IGF 2006-2007 Athens and Rio.pdf,PDF 77–78,reported,v017,Civil society
+2007,international_organizations,registrations,broad_sensitivity,5.0,IGF 2006-2007 Athens and Rio.pdf,PDF 78 Figure 4,reported,v017,IGO
+2007,private_sector,registrations,broad_sensitivity,15.0,IGF 2006-2007 Athens and Rio.pdf,PDF 77–78,reported,v017,Private sector
+2007,states,registrations,broad_sensitivity,31.0,IGF 2006-2007 Athens and Rio.pdf,PDF 77–78; PDF 78 Figure 4,reported,v017,Government; Legislator
+2007,technical_community,registrations,broad_sensitivity,10.0,IGF 2006-2007 Athens and Rio.pdf,PDF 77–78,reported,v017,Academic and technical
+2007,civil_society,registrations,strict,32.0,IGF 2006-2007 Athens and Rio.pdf,PDF 77–78,reported,v017,Civil society
+2007,international_organizations,registrations,strict,5.0,IGF 2006-2007 Athens and Rio.pdf,PDF 78 Figure 4,reported,v017,IGO
+2007,private_sector,registrations,strict,15.0,IGF 2006-2007 Athens and Rio.pdf,PDF 77–78,reported,v017,Private sector
+2007,states,registrations,strict,30.0,IGF 2006-2007 Athens and Rio.pdf,PDF 77–78,reported,v017,Government
+2008,civil_society,onsite,broad_sensitivity,25.0,https://media.intgovforum.org/en/content/attendance-breakdown-of-the-hyderabad-meeting,Fig. 1,inconsistent_media_source_2008,v017,Civil society
+2008,international_organizations,onsite,broad_sensitivity,3.0,https://www.intgovforum.org/en/content/attendance-breakdown-of-the-hyderabad-meeting,Figure 1 table,inconsistent_media_source_2008,v017,International Organizations
+2008,private_sector,onsite,broad_sensitivity,25.0,https://media.intgovforum.org/en/content/attendance-breakdown-of-the-hyderabad-meeting,Fig. 1,inconsistent_media_source_2008,v017,Private sector
+2008,states,onsite,broad_sensitivity,23.0,https://media.intgovforum.org/en/content/attendance-breakdown-of-the-hyderabad-meeting,Fig. 1,inconsistent_media_source_2008,v017,Government
+2008,technical_community,onsite,broad_sensitivity,10.0,https://media.intgovforum.org/en/content/attendance-breakdown-of-the-hyderabad-meeting,Fig. 1,inconsistent_media_source_2008,v017,Academic and technical
+2008,civil_society,onsite,strict,25.0,https://media.intgovforum.org/en/content/attendance-breakdown-of-the-hyderabad-meeting,Fig. 1,inconsistent_media_source_2008,v017,Civil society
+2008,private_sector,onsite,strict,25.0,https://media.intgovforum.org/en/content/attendance-breakdown-of-the-hyderabad-meeting,Fig. 1,inconsistent_media_source_2008,v017,Private sector
+2008,states,onsite,strict,23.0,https://media.intgovforum.org/en/content/attendance-breakdown-of-the-hyderabad-meeting,Fig. 1,inconsistent_media_source_2008,v017,Government
+2009,civil_society,onsite_badges,broad_sensitivity,18.716216216216218,https://intgovforum.org/en/content/igf-sharm-el-sheikh-attendance-statistics,Attendance paragraph and footnote 1,reported,v017,Civil society
+2009,international_organizations,onsite_badges,broad_sensitivity,9.594594594594597,https://intgovforum.org/en/content/igf-sharm-el-sheikh-attendance-statistics,Attendance paragraph and footnote 1,reported,v017,IGO
+2009,private_sector,onsite_badges,broad_sensitivity,16.41891891891892,https://intgovforum.org/en/content/igf-sharm-el-sheikh-attendance-statistics,Attendance paragraph and footnote 1,reported,v017,Private sector
+2009,states,onsite_badges,broad_sensitivity,28.10810810810811,https://intgovforum.org/en/content/igf-sharm-el-sheikh-attendance-statistics,Attendance paragraph and footnote 1,reported,v017,Government
+2009,technical_community,onsite_badges,broad_sensitivity,18.58108108108108,https://intgovforum.org/en/content/igf-sharm-el-sheikh-attendance-statistics,Attendance paragraph and footnote 1,reported,v017,Academic and technical
+2009,civil_society,onsite_badges,strict,18.716216216216218,https://intgovforum.org/en/content/igf-sharm-el-sheikh-attendance-statistics,Attendance paragraph and footnote 1,reported,v017,Civil society
+2009,international_organizations,onsite_badges,strict,9.594594594594597,https://intgovforum.org/en/content/igf-sharm-el-sheikh-attendance-statistics,Attendance paragraph and footnote 1,reported,v017,IGO
+2009,private_sector,onsite_badges,strict,16.41891891891892,https://intgovforum.org/en/content/igf-sharm-el-sheikh-attendance-statistics,Attendance paragraph and footnote 1,reported,v017,Private sector
+2009,states,onsite_badges,strict,28.10810810810811,https://intgovforum.org/en/content/igf-sharm-el-sheikh-attendance-statistics,Attendance paragraph and footnote 1,reported,v017,Government
+2010,civil_society,onsite_badges,broad_sensitivity,21.0,IGF 2010 Vilnius.pdf,"PDF 362 (printed 346), Fig. 1, footnote 13",reported,v017,Civil society
+2010,international_organizations,onsite_badges,broad_sensitivity,7.0,IGF 2010 Vilnius.pdf,"PDF 362 (printed 346), Fig. 1, footnote 13",reported,v017,IGO
+2010,private_sector,onsite_badges,broad_sensitivity,23.0,IGF 2010 Vilnius.pdf,"PDF 362 (printed 346), Fig. 1, footnote 13",reported,v017,Private sector
+2010,states,onsite_badges,broad_sensitivity,24.0,IGF 2010 Vilnius.pdf,"PDF 362 (printed 346), Fig. 1, footnote 13",reported,v017,Government
+2010,technical_community,onsite_badges,broad_sensitivity,22.0,IGF 2010 Vilnius.pdf,"PDF 362 (printed 346), Fig. 1, footnote 13",reported,v017,Academic and technical
+2010,civil_society,onsite_badges,strict,21.0,IGF 2010 Vilnius.pdf,"PDF 362 (printed 346), Fig. 1, footnote 13",reported,v017,Civil society
+2010,international_organizations,onsite_badges,strict,7.0,IGF 2010 Vilnius.pdf,"PDF 362 (printed 346), Fig. 1, footnote 13",reported,v017,IGO
+2010,private_sector,onsite_badges,strict,23.0,IGF 2010 Vilnius.pdf,"PDF 362 (printed 346), Fig. 1, footnote 13",reported,v017,Private sector
+2010,states,onsite_badges,strict,24.0,IGF 2010 Vilnius.pdf,"PDF 362 (printed 346), Fig. 1, footnote 13",reported,v017,Government
+2012,civil_society,reported_participants,broad_sensitivity,33.0,IGF 2012 Baku.pdf,PDF 266,tentative_2012,v017,Civil society
+2012,international_organizations,reported_participants,broad_sensitivity,6.0,IGF 2012 Baku.pdf,PDF 266,tentative_2012,v017,IGO
+2012,private_sector,reported_participants,broad_sensitivity,17.0,IGF 2012 Baku.pdf,PDF 266,tentative_2012,v017,Private sector
+2012,states,reported_participants,broad_sensitivity,26.0,IGF 2012 Baku.pdf,PDF 266,tentative_2012,v017,Government
+2012,technical_community,reported_participants,broad_sensitivity,10.0,IGF 2012 Baku.pdf,PDF 266,tentative_2012,v017,Internet community
+2012,civil_society,reported_participants,strict,33.0,IGF 2012 Baku.pdf,PDF 266,tentative_2012,v017,Civil society
+2012,international_organizations,reported_participants,strict,6.0,IGF 2012 Baku.pdf,PDF 266,tentative_2012,v017,IGO
+2012,private_sector,reported_participants,strict,17.0,IGF 2012 Baku.pdf,PDF 266,tentative_2012,v017,Private sector
+2012,states,reported_participants,strict,26.0,IGF 2012 Baku.pdf,PDF 266,tentative_2012,v017,Government
+2013,civil_society,onsite,broad_sensitivity,46.0,IGF 2013 Bali.pdf,PDF 19,reported,v017,Civil society
+2013,international_organizations,onsite,broad_sensitivity,5.0,IGF 2013 Bali.pdf,PDF 19,reported,v017,IGO
+2013,private_sector,onsite,broad_sensitivity,21.0,IGF 2013 Bali.pdf,PDF 19,reported,v017,Private sector
+2013,states,onsite,broad_sensitivity,17.0,IGF 2013 Bali.pdf,PDF 19,reported,v017,Government
+2013,technical_community,onsite,broad_sensitivity,7.0,IGF 2013 Bali.pdf,PDF 19,reported,v017,Internet community
+2013,civil_society,onsite,strict,46.0,IGF 2013 Bali.pdf,PDF 19,reported,v017,Civil society
+2013,international_organizations,onsite,strict,5.0,IGF 2013 Bali.pdf,PDF 19,reported,v017,IGO
+2013,private_sector,onsite,strict,21.0,IGF 2013 Bali.pdf,PDF 19,reported,v017,Private sector
+2013,states,onsite,strict,17.0,IGF 2013 Bali.pdf,PDF 19,reported,v017,Government
+2014,civil_society,onsite,broad_sensitivity,32.417811069496466,2014 IGF final.pdf,PDF 17,reported,v017,Civil society
+2014,international_organizations,onsite,broad_sensitivity,3.995006242197253,2014 IGF final.pdf,PDF 17,reported,v017,IGO
+2014,private_sector,onsite,broad_sensitivity,24.178110694964627,2014 IGF final.pdf,PDF 17,reported,v017,Private sector
+2014,states,onsite,broad_sensitivity,23.76196421140241,2014 IGF final.pdf,PDF 17,reported,v017,Government
+2014,technical_community,onsite,broad_sensitivity,11.06949646275489,2014 IGF final.pdf,PDF 17,reported,v017,Technical community
+2014,civil_society,onsite,strict,32.417811069496466,2014 IGF final.pdf,PDF 17,reported,v017,Civil society
+2014,international_organizations,onsite,strict,3.995006242197253,2014 IGF final.pdf,PDF 17,reported,v017,IGO
+2014,private_sector,onsite,strict,24.178110694964627,2014 IGF final.pdf,PDF 17,reported,v017,Private sector
+2014,states,onsite,strict,23.76196421140241,2014 IGF final.pdf,PDF 17,reported,v017,Government
+2014,technical_community,onsite,strict,11.06949646275489,2014 IGF final.pdf,PDF 17,reported,v017,Technical community
+2015,civil_society,onsite,broad_sensitivity,44.0,2015 IGF Report Part I.pdf,PDF 374,reported,v017,Civil society
+2015,international_organizations,onsite,broad_sensitivity,4.0,2015 IGF Report Part I.pdf,PDF 374,reported,v017,IGO
+2015,private_sector,onsite,broad_sensitivity,12.0,2015 IGF Report Part I.pdf,PDF 374,reported,v017,Private sector
+2015,states,onsite,broad_sensitivity,22.0,2015 IGF Report Part I.pdf,PDF 374,reported,v017,Government
+2015,technical_community,onsite,broad_sensitivity,10.0,2015 IGF Report Part I.pdf,PDF 374,reported,v017,Technical community
+2015,civil_society,onsite,strict,44.0,2015 IGF Report Part I.pdf,PDF 374,reported,v017,Civil society
+2015,international_organizations,onsite,strict,4.0,2015 IGF Report Part I.pdf,PDF 374,reported,v017,IGO
+2015,private_sector,onsite,strict,12.0,2015 IGF Report Part I.pdf,PDF 374,reported,v017,Private sector
+2015,states,onsite,strict,22.0,2015 IGF Report Part I.pdf,PDF 374,reported,v017,Government
+2015,technical_community,onsite,strict,10.0,2015 IGF Report Part I.pdf,PDF 374,reported,v017,Technical community
+2016,civil_society,online,broad_sensitivity,35.4,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,Stakeholder Group of Online Participants,reported,v017,Civil society
+2016,private_sector,online,broad_sensitivity,18.4,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,Stakeholder Group of Online Participants,reported,v017,Private sector
+2016,states,online,broad_sensitivity,24.1,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,Stakeholder Group of Online Participants,reported,v017,Government
+2016,civil_society,online,strict,35.4,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,Stakeholder Group of Online Participants,reported,v017,Civil society
+2016,private_sector,online,strict,18.4,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,Stakeholder Group of Online Participants,reported,v017,Private sector
+2016,states,online,strict,24.1,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,Stakeholder Group of Online Participants,reported,v017,Government
+2016,civil_society,onsite,broad_sensitivity,44.5,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,Stakeholder Group of Onsite Participants,reported,v017,Civil society
+2016,private_sector,onsite,broad_sensitivity,15.0,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,Stakeholder Group of Onsite Participants,reported,v017,Private sector
+2016,states,onsite,broad_sensitivity,20.5,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,Stakeholder Group of Onsite Participants,reported,v017,Government
+2016,civil_society,onsite,strict,44.5,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,Stakeholder Group of Onsite Participants,reported,v017,Civil society
+2016,private_sector,onsite,strict,15.0,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,Stakeholder Group of Onsite Participants,reported,v017,Private sector
+2016,states,onsite,strict,20.5,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,Stakeholder Group of Onsite Participants,reported,v017,Government
+2017,civil_society,online,broad_sensitivity,40.87898856110777,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,reported,v017,Civil society
+2017,international_organizations,online,broad_sensitivity,8.308248043347382,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,reported,v017,IGO
+2017,private_sector,online,broad_sensitivity,19.024683925346174,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,reported,v017,Private sector
+2017,states,online,broad_sensitivity,15.954244431065623,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,reported,v017,Government
+2017,technical_community,online,broad_sensitivity,15.833835039133051,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,reported,v017,Technical community
+2017,civil_society,online,strict,40.87898856110777,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,reported,v017,Civil society
+2017,international_organizations,online,strict,8.308248043347382,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,reported,v017,IGO
+2017,private_sector,online,strict,19.024683925346174,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,reported,v017,Private sector
+2017,states,online,strict,15.954244431065623,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,reported,v017,Government
+2017,technical_community,online,strict,15.833835039133051,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,reported,v017,Technical community
+2017,civil_society,onsite,broad_sensitivity,44.57652303120357,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,reported,v017,Civil society
+2017,international_organizations,onsite,broad_sensitivity,6.141654284299158,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,reported,v017,IGO
+2017,private_sector,onsite,broad_sensitivity,14.561664190193165,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,reported,v017,Private sector
+2017,states,onsite,broad_sensitivity,20.257553244180286,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,reported,v017,Government
+2017,technical_community,onsite,broad_sensitivity,14.066369489846458,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,reported,v017,Technical community
+2017,civil_society,onsite,strict,44.57652303120357,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,reported,v017,Civil society
+2017,international_organizations,onsite,strict,6.141654284299158,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,reported,v017,IGO
+2017,private_sector,onsite,strict,14.561664190193165,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,reported,v017,Private sector
+2017,states,onsite,strict,20.257553244180286,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,reported,v017,Government
+2017,technical_community,onsite,strict,14.066369489846458,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,reported,v017,Technical community
+2018,civil_society,onsite,broad_sensitivity,45.0,https://www.intgovforum.org/system/files/filedepot/102/igf2018_chairssummary_final_21feb_1.pdf,"Table I, p.2",reported,v017,Civil society
+2018,international_organizations,onsite,broad_sensitivity,7.0,https://www.intgovforum.org/system/files/filedepot/102/igf2018_chairssummary_final_21feb_1.pdf,"Table I, p.2",reported,v017,IGO
+2018,private_sector,onsite,broad_sensitivity,20.0,https://www.intgovforum.org/system/files/filedepot/102/igf2018_chairssummary_final_21feb_1.pdf,"Table I, p.2",reported,v017,Private sector
+2018,states,onsite,broad_sensitivity,16.0,https://www.intgovforum.org/system/files/filedepot/102/igf2018_chairssummary_final_21feb_1.pdf,"Table I, p.2",reported,v017,Government
+2018,technical_community,onsite,broad_sensitivity,11.0,https://www.intgovforum.org/system/files/filedepot/102/igf2018_chairssummary_final_21feb_1.pdf,"Table I, p.2",reported,v017,Technical community
+2018,civil_society,onsite,strict,45.0,https://www.intgovforum.org/system/files/filedepot/102/igf2018_chairssummary_final_21feb_1.pdf,"Table I, p.2",reported,v017,Civil society
+2018,international_organizations,onsite,strict,7.0,https://www.intgovforum.org/system/files/filedepot/102/igf2018_chairssummary_final_21feb_1.pdf,"Table I, p.2",reported,v017,IGO
+2018,private_sector,onsite,strict,20.0,https://www.intgovforum.org/system/files/filedepot/102/igf2018_chairssummary_final_21feb_1.pdf,"Table I, p.2",reported,v017,Private sector
+2018,states,onsite,strict,16.0,https://www.intgovforum.org/system/files/filedepot/102/igf2018_chairssummary_final_21feb_1.pdf,"Table I, p.2",reported,v017,Government
+2018,technical_community,onsite,strict,11.0,https://www.intgovforum.org/system/files/filedepot/102/igf2018_chairssummary_final_21feb_1.pdf,"Table I, p.2",reported,v017,Technical community
+2019,civil_society,onsite,broad_sensitivity,42.0,igf_2019_chairs_summary.pdf,PDF 9,reported,v017,Civil society
+2019,international_organizations,onsite,broad_sensitivity,4.0,igf_2019_chairs_summary.pdf,PDF 9,reported,v017,IGO
+2019,private_sector,onsite,broad_sensitivity,19.0,igf_2019_chairs_summary.pdf,PDF 9,reported,v017,Private sector
+2019,states,onsite,broad_sensitivity,21.0,igf_2019_chairs_summary.pdf,PDF 9,reported,v017,Government; Legislator
+2019,technical_community,onsite,broad_sensitivity,11.0,igf_2019_chairs_summary.pdf,PDF 9,reported,v017,Technical community
+2019,civil_society,onsite,strict,42.0,igf_2019_chairs_summary.pdf,PDF 9,reported,v017,Civil society
+2019,international_organizations,onsite,strict,4.0,igf_2019_chairs_summary.pdf,PDF 9,reported,v017,IGO
+2019,private_sector,onsite,strict,19.0,igf_2019_chairs_summary.pdf,PDF 9,reported,v017,Private sector
+2019,states,onsite,strict,18.0,igf_2019_chairs_summary.pdf,PDF 9,reported,v017,Government
+2019,technical_community,onsite,strict,11.0,igf_2019_chairs_summary.pdf,PDF 9,reported,v017,Technical community
+2020,civil_society,online_registrations,broad_sensitivity,39.0,https://www.intgovforum.org/en/filedepot_download/4099/2502,IGF 2020 Progress Report p.13,reported,v017,Civil society
+2020,international_organizations,online_registrations,broad_sensitivity,8.0,https://www.intgovforum.org/en/filedepot_download/4099/2502,IGF 2020 Progress Report p.13,reported,v017,IGO
+2020,private_sector,online_registrations,broad_sensitivity,18.0,https://www.intgovforum.org/en/filedepot_download/4099/2502,IGF 2020 Progress Report p.13,reported,v017,Private sector
+2020,states,online_registrations,broad_sensitivity,17.0,https://www.intgovforum.org/en/filedepot_download/4099/2502,IGF 2020 Progress Report p.13,reported,v017,Government
+2020,technical_community,online_registrations,broad_sensitivity,15.0,https://www.intgovforum.org/en/filedepot_download/4099/2502,IGF 2020 Progress Report p.13,reported,v017,Technical community
+2020,civil_society,online_registrations,strict,39.0,https://www.intgovforum.org/en/filedepot_download/4099/2502,IGF 2020 Progress Report p.13,reported,v017,Civil society
+2020,international_organizations,online_registrations,strict,8.0,https://www.intgovforum.org/en/filedepot_download/4099/2502,IGF 2020 Progress Report p.13,reported,v017,IGO
+2020,private_sector,online_registrations,strict,18.0,https://www.intgovforum.org/en/filedepot_download/4099/2502,IGF 2020 Progress Report p.13,reported,v017,Private sector
+2020,states,online_registrations,strict,17.0,https://www.intgovforum.org/en/filedepot_download/4099/2502,IGF 2020 Progress Report p.13,reported,v017,Government
+2020,technical_community,online_registrations,strict,15.0,https://www.intgovforum.org/en/filedepot_download/4099/2502,IGF 2020 Progress Report p.13,reported,v017,Technical community
+2021,civil_society,combined_reported,broad_sensitivity,35.0,IGF 2021 Report Final export.pdf,PDF 51,reported,v017,Civil society
+2021,international_organizations,combined_reported,broad_sensitivity,8.0,IGF 2021 Report Final export.pdf,PDF 51,reported,v017,IGO
+2021,private_sector,combined_reported,broad_sensitivity,25.0,IGF 2021 Report Final export.pdf,PDF 51,reported,v017,Private sector
+2021,states,combined_reported,broad_sensitivity,21.0,IGF 2021 Report Final export.pdf,PDF 51,reported,v017,Government; Legislator
+2021,technical_community,combined_reported,broad_sensitivity,12.0,IGF 2021 Report Final export.pdf,PDF 51,reported,v017,Technical community
+2021,civil_society,combined_reported,strict,35.0,IGF 2021 Report Final export.pdf,PDF 51,reported,v017,Civil society
+2021,international_organizations,combined_reported,strict,8.0,IGF 2021 Report Final export.pdf,PDF 51,reported,v017,IGO
+2021,private_sector,combined_reported,strict,25.0,IGF 2021 Report Final export.pdf,PDF 51,reported,v017,Private sector
+2021,states,combined_reported,strict,19.0,IGF 2021 Report Final export.pdf,PDF 51,reported,v017,Government
+2021,technical_community,combined_reported,strict,12.0,IGF 2021 Report Final export.pdf,PDF 51,reported,v017,Technical community
+2022,civil_society,combined_reported,broad_sensitivity,32.0,IGF2022_summaryreport_final.pdf,PDF 43,reported,v017,Civil society
+2022,international_organizations,combined_reported,broad_sensitivity,11.0,IGF2022_summaryreport_final.pdf,PDF 43,reported,v017,IGO
+2022,private_sector,combined_reported,broad_sensitivity,16.0,IGF2022_summaryreport_final.pdf,PDF 43,reported,v017,Private sector
+2022,states,combined_reported,broad_sensitivity,29.0,IGF2022_summaryreport_final.pdf,PDF 43,reported,v017,Government
+2022,technical_community,combined_reported,broad_sensitivity,11.0,IGF2022_summaryreport_final.pdf,PDF 43,reported,v017,Technical community
+2022,civil_society,combined_reported,strict,32.0,IGF2022_summaryreport_final.pdf,PDF 43,reported,v017,Civil society
+2022,international_organizations,combined_reported,strict,11.0,IGF2022_summaryreport_final.pdf,PDF 43,reported,v017,IGO
+2022,private_sector,combined_reported,strict,16.0,IGF2022_summaryreport_final.pdf,PDF 43,reported,v017,Private sector
+2022,states,combined_reported,strict,29.0,IGF2022_summaryreport_final.pdf,PDF 43,reported,v017,Government
+2022,technical_community,combined_reported,strict,11.0,IGF2022_summaryreport_final.pdf,PDF 43,reported,v017,Technical community
+2023,civil_society,combined_reported,broad_sensitivity,24.0,IGF 2023 Summary Report.pdf,PDF 48,reported,v017,Civil society
+2023,international_organizations,combined_reported,broad_sensitivity,6.0,IGF 2023 Summary Report.pdf,PDF 48,reported,v017,IGO
+2023,private_sector,combined_reported,broad_sensitivity,37.0,IGF 2023 Summary Report.pdf,PDF 48,reported,v017,Private sector
+2023,states,combined_reported,broad_sensitivity,16.0,IGF 2023 Summary Report.pdf,PDF 48,reported,v017,Government
+2023,technical_community,combined_reported,broad_sensitivity,14.0,IGF 2023 Summary Report.pdf,PDF 48,reported,v017,Technical community
+2023,civil_society,combined_reported,strict,24.0,IGF 2023 Summary Report.pdf,PDF 48,reported,v017,Civil society
+2023,international_organizations,combined_reported,strict,6.0,IGF 2023 Summary Report.pdf,PDF 48,reported,v017,IGO
+2023,private_sector,combined_reported,strict,37.0,IGF 2023 Summary Report.pdf,PDF 48,reported,v017,Private sector
+2023,states,combined_reported,strict,16.0,IGF 2023 Summary Report.pdf,PDF 48,reported,v017,Government
+2023,technical_community,combined_reported,strict,14.0,IGF 2023 Summary Report.pdf,PDF 48,reported,v017,Technical community
+2024,civil_society,combined_reported,broad_sensitivity,11.0,IGF 2024 Summary Report Final _0.pdf,PDF 51–52,reported,v017,Civil society
+2024,international_organizations,combined_reported,broad_sensitivity,7.0,IGF 2024 Summary Report Final _0.pdf,PDF 51–52,reported,v017,IGO
+2024,private_sector,combined_reported,broad_sensitivity,25.0,IGF 2024 Summary Report Final _0.pdf,PDF 51–52,reported,v017,Private sector
+2024,states,combined_reported,broad_sensitivity,48.0,IGF 2024 Summary Report Final _0.pdf,PDF 51–52,reported,v017,Government
+2024,technical_community,combined_reported,broad_sensitivity,7.0,IGF 2024 Summary Report Final _0.pdf,PDF 51–52,reported,v017,Technical community
+2024,civil_society,combined_reported,strict,11.0,IGF 2024 Summary Report Final _0.pdf,PDF 51–52,reported,v017,Civil society
+2024,international_organizations,combined_reported,strict,7.0,IGF 2024 Summary Report Final _0.pdf,PDF 51–52,reported,v017,IGO
+2024,private_sector,combined_reported,strict,25.0,IGF 2024 Summary Report Final _0.pdf,PDF 51–52,reported,v017,Private sector
+2024,states,combined_reported,strict,48.0,IGF 2024 Summary Report Final _0.pdf,PDF 51–52,reported,v017,Government
+2024,technical_community,combined_reported,strict,7.0,IGF 2024 Summary Report Final _0.pdf,PDF 51–52,reported,v017,Technical community
+2025,civil_society,combined_reported,broad_sensitivity,32.0,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,PDF 61,reported,v017,Civil society
+2025,international_organizations,combined_reported,broad_sensitivity,6.0,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,PDF 61,reported,v017,IGO
+2025,private_sector,combined_reported,broad_sensitivity,19.0,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,PDF 61,reported,v017,Private sector
+2025,states,combined_reported,broad_sensitivity,27.0,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,PDF 61,reported,v017,Government
+2025,technical_community,combined_reported,broad_sensitivity,15.0,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,PDF 61,reported,v017,Technical community
+2025,civil_society,combined_reported,strict,32.0,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,PDF 61,reported,v017,Civil society
+2025,international_organizations,combined_reported,strict,6.0,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,PDF 61,reported,v017,IGO
+2025,private_sector,combined_reported,strict,19.0,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,PDF 61,reported,v017,Private sector
+2025,states,combined_reported,strict,27.0,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,PDF 61,reported,v017,Government
+2025,technical_community,combined_reported,strict,15.0,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,PDF 61,reported,v017,Technical community
+2006,states,attendance,web_direct_category,37.0,https://www.intgovforum.org/en/content/igf-2006-attendance-breakdown-by-region-and-stakeholder-group,2006_web,reported_rounded,v018a,stakeholder_government
+2006,international_organizations,attendance,web_direct_category,8.0,https://www.intgovforum.org/en/content/igf-2006-attendance-breakdown-by-region-and-stakeholder-group,2006_web,reported_rounded,v018a,stakeholder_IGO
+2020,states,registered,web_direct_category,17.0,https://www.intgovforum.org/en/filedepot_download/4099/2502#page=13,2020_progress,reported_rounded,v018a,stakeholder_government
+2020,international_organizations,registered,web_direct_category,8.0,https://www.intgovforum.org/en/filedepot_download/4099/2502#page=13,2020_progress,reported_rounded,v018a,stakeholder_IGO
+2020,civil_society,registered,web_direct_category,39.0,https://www.intgovforum.org/en/filedepot_download/4099/2502#page=13,2020_progress,reported_rounded,v018a,stakeholder_civil_society
+2020,technical_community,registered,web_direct_category,15.0,https://www.intgovforum.org/en/filedepot_download/4099/2502#page=13,2020_progress,reported_rounded,v018a,stakeholder_technical
+2020,private_sector,registered,web_direct_category,18.0,https://www.intgovforum.org/en/filedepot_download/4099/2502#page=13,2020_progress,reported_rounded,v018a,stakeholder_private
+2022,civil_society,unspecified_participants,web_direct_category,32.0,https://www.intgovforum.org/en/content/igf-2022-participation-and-programme-statistics,2022_web,reported_rounded,v018a,stakeholder_civil_society
+2022,states,unspecified_participants,web_direct_category,29.0,https://www.intgovforum.org/en/content/igf-2022-participation-and-programme-statistics,2022_web,reported_rounded,v018a,stakeholder_government
+2022,private_sector,unspecified_participants,web_direct_category,16.0,https://www.intgovforum.org/en/content/igf-2022-participation-and-programme-statistics,2022_web,reported_rounded,v018a,stakeholder_private
+2022,technical_community,unspecified_participants,web_direct_category,11.0,https://www.intgovforum.org/en/content/igf-2022-participation-and-programme-statistics,2022_web,reported_rounded,v018a,stakeholder_technical
+2022,international_organizations,unspecified_participants,web_direct_category,11.0,https://www.intgovforum.org/en/content/igf-2022-participation-and-programme-statistics,2022_web,reported_rounded,v018a,stakeholder_IGO
+2023,private_sector,unspecified_participants,web_direct_category,37.0,https://www.intgovforum.org/en/content/igf-2023-participation-and-programme-statistics,2023_web,reported_rounded,v018a,stakeholder_private
+2023,civil_society,unspecified_participants,web_direct_category,24.0,https://www.intgovforum.org/en/content/igf-2023-participation-and-programme-statistics,2023_web,reported_rounded,v018a,stakeholder_civil_society
+2023,states,unspecified_participants,web_direct_category,16.0,https://www.intgovforum.org/en/content/igf-2023-participation-and-programme-statistics,2023_web,reported_rounded,v018a,stakeholder_government
+2023,technical_community,unspecified_participants,web_direct_category,14.0,https://www.intgovforum.org/en/content/igf-2023-participation-and-programme-statistics,2023_web,reported_rounded,v018a,stakeholder_technical
+2023,international_organizations,unspecified_participants,web_direct_category,6.0,https://www.intgovforum.org/en/content/igf-2023-participation-and-programme-statistics,2023_web,reported_rounded,v018a,stakeholder_IGO
+2024,states,unspecified_participants,web_direct_category,48.0,https://www.intgovforum.org/en/content/igf-2024-participation-and-programme-statistics,2024_web,reported_rounded,v018a,stakeholder_government
+2024,private_sector,unspecified_participants,web_direct_category,25.0,https://www.intgovforum.org/en/content/igf-2024-participation-and-programme-statistics,2024_web,reported_rounded,v018a,stakeholder_private
+2024,civil_society,unspecified_participants,web_direct_category,12.0,https://www.intgovforum.org/en/content/igf-2024-participation-and-programme-statistics,2024_web,reported_rounded,v018a,stakeholder_civil_society
+2024,technical_community,unspecified_participants,web_direct_category,7.0,https://www.intgovforum.org/en/content/igf-2024-participation-and-programme-statistics,2024_web,reported_rounded,v018a,stakeholder_technical
+2024,international_organizations,unspecified_participants,web_direct_category,7.0,https://www.intgovforum.org/en/content/igf-2024-participation-and-programme-statistics,2024_web,reported_rounded,v018a,stakeholder_IGO
+2025,states,web_text,web_direct_category,35.0,https://www.intgovforum.org/en/content/igf-2025-participation-and-programme-statistics,2025_web,reported_rounded,v018a,stakeholder_government
+2025,civil_society,web_text,web_direct_category,34.0,https://www.intgovforum.org/en/content/igf-2025-participation-and-programme-statistics,2025_web,reported_rounded,v018a,stakeholder_civil_society
+2025,private_sector,web_text,web_direct_category,14.0,https://www.intgovforum.org/en/content/igf-2025-participation-and-programme-statistics,2025_web,reported_rounded,v018a,stakeholder_private
+2025,technical_community,web_text,web_direct_category,10.0,https://www.intgovforum.org/en/content/igf-2025-participation-and-programme-statistics,2025_web,reported_rounded,v018a,stakeholder_technical
+2025,international_organizations,web_text,web_direct_category,6.0,https://www.intgovforum.org/en/content/igf-2025-participation-and-programme-statistics,2025_web,reported_rounded,v018a,stakeholder_IGO
+2025,states,web_graph_alt,web_direct_category,27.0,https://www.intgovforum.org/en/content/igf-2025-participation-and-programme-statistics,2025_web,reported_rounded,v018a,stakeholder_government
+2025,civil_society,web_graph_alt,web_direct_category,32.0,https://www.intgovforum.org/en/content/igf-2025-participation-and-programme-statistics,2025_web,reported_rounded,v018a,stakeholder_civil_society
+2025,private_sector,web_graph_alt,web_direct_category,19.0,https://www.intgovforum.org/en/content/igf-2025-participation-and-programme-statistics,2025_web,reported_rounded,v018a,stakeholder_private
+2025,technical_community,web_graph_alt,web_direct_category,15.0,https://www.intgovforum.org/en/content/igf-2025-participation-and-programme-statistics,2025_web,reported_rounded,v018a,stakeholder_technical
+2025,international_organizations,web_graph_alt,web_direct_category,6.0,https://www.intgovforum.org/en/content/igf-2025-participation-and-programme-statistics,2025_web,reported_rounded,v018a,stakeholder_IGO
+2025,states,summary_registration_breakdown,web_direct_category,27.0,https://intgovforum.org/en/filedepot_download/334/29868#page=61,2025_summary,reported_rounded,v018a,stakeholder_government
+2025,civil_society,summary_registration_breakdown,web_direct_category,32.0,https://intgovforum.org/en/filedepot_download/334/29868#page=61,2025_summary,reported_rounded,v018a,stakeholder_civil_society
+2025,private_sector,summary_registration_breakdown,web_direct_category,19.0,https://intgovforum.org/en/filedepot_download/334/29868#page=61,2025_summary,reported_rounded,v018a,stakeholder_private
+2025,technical_community,summary_registration_breakdown,web_direct_category,15.0,https://intgovforum.org/en/filedepot_download/334/29868#page=61,2025_summary,reported_rounded,v018a,stakeholder_technical
+2025,international_organizations,summary_registration_breakdown,web_direct_category,6.0,https://intgovforum.org/en/filedepot_download/334/29868#page=61,2025_summary,reported_rounded,v018a,stakeholder_IGO
+2025,states,progress_report_unspecified,web_direct_category,35.0,https://www.intgovforum.org/en/filedepot_download/315/30254#page=25,2025_progress,reported_rounded,v018a,stakeholder_government
+2025,civil_society,progress_report_unspecified,web_direct_category,34.0,https://www.intgovforum.org/en/filedepot_download/315/30254#page=25,2025_progress,reported_rounded,v018a,stakeholder_civil_society
+2025,private_sector,progress_report_unspecified,web_direct_category,14.0,https://www.intgovforum.org/en/filedepot_download/315/30254#page=25,2025_progress,reported_rounded,v018a,stakeholder_private
+2025,technical_community,progress_report_unspecified,web_direct_category,10.0,https://www.intgovforum.org/en/filedepot_download/315/30254#page=25,2025_progress,reported_rounded,v018a,stakeholder_technical
+2025,international_organizations,progress_report_unspecified,web_direct_category,6.0,https://www.intgovforum.org/en/filedepot_download/315/30254#page=25,2025_progress,reported_rounded,v018a,stakeholder_IGO

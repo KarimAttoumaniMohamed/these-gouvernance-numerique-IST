@@ -345,10 +345,7 @@ def generate_figure_3_2(save=True):
     ax_d.axvline(x=T//4, color='#d62728', linestyle=':', linewidth=1.2, alpha=0.7)
     ax_d.axhline(y=0.75, color='green', linestyle='--', linewidth=1.2,
                  alpha=0.6, label='Seuil équitable')
-    ax_d.annotate('R² = 0,82 (p < 0,01)\nIC 95% : [118%, 153%]',
-                  xy=(18, 0.90), xytext=(13, 0.96), fontsize=8, color='#1a5276',
-                  bbox=dict(boxstyle='round,pad=0.35', facecolor='#eaf4fb', alpha=0.90),
-                  ha='center')
+    # v3.2.0 : annotation « R² = 0,82 » retirée (valeur de l'article, jamais calculée ici, non répliquée)
     ax_d.set_title("(D) Indice d'inclusivité I(t) et entropie H(t) normalisée",
                    fontweight='bold')
     ax_d.set_xlabel("Période (t)"); ax_d.set_ylabel("Indice normalisé")

@@ -1,0 +1,111 @@
+year,basis,category,value,unit,source,locator,note
+2006,registrations,Civil society,29.0,percentage,IGF 2006-2007 Athens and Rio.pdf,PDF 75,Partial figures
+2006,registrations,Government and parliament,30.0,percentage,IGF 2006-2007 Athens and Rio.pdf,PDF 75,Partial figures
+2006,registrations,Private sector,13.0,percentage,IGF 2006-2007 Athens and Rio.pdf,PDF 75,Partial figures
+2007,registrations,Academic and technical,10.0,percentage,IGF 2006-2007 Athens and Rio.pdf,PDF 77–78,Partial figures
+2007,registrations,Civil society,32.0,percentage,IGF 2006-2007 Athens and Rio.pdf,PDF 77–78,Partial figures
+2007,registrations,Government,30.0,percentage,IGF 2006-2007 Athens and Rio.pdf,PDF 77–78,Partial figures
+2007,registrations,Private sector,15.0,percentage,IGF 2006-2007 Athens and Rio.pdf,PDF 77–78,Partial figures
+2008,onsite,Academic and technical,10.0,percentage,https://media.intgovforum.org/en/content/attendance-breakdown-of-the-hyderabad-meeting,Fig. 1,Partial figures; approximate
+2008,onsite,Civil society,25.0,percentage,https://media.intgovforum.org/en/content/attendance-breakdown-of-the-hyderabad-meeting,Fig. 1,Partial figures; approximate
+2008,onsite,Government,23.0,percentage,https://media.intgovforum.org/en/content/attendance-breakdown-of-the-hyderabad-meeting,Fig. 1,Partial figures; approximate
+2008,onsite,Private sector,25.0,percentage,https://media.intgovforum.org/en/content/attendance-breakdown-of-the-hyderabad-meeting,Fig. 1,Partial figures; approximate
+2010,onsite_badges,Academic and technical,22.0,percentage,IGF 2010 Vilnius.pdf,"PDF 362 (printed 346), Fig. 1, footnote 13",Badge-based distribution; distinct from attendance and remote hubs
+2010,onsite_badges,Civil society,21.0,percentage,IGF 2010 Vilnius.pdf,"PDF 362 (printed 346), Fig. 1, footnote 13",Badge-based distribution; distinct from attendance and remote hubs
+2010,onsite_badges,Government,24.0,percentage,IGF 2010 Vilnius.pdf,"PDF 362 (printed 346), Fig. 1, footnote 13",Badge-based distribution; distinct from attendance and remote hubs
+2010,onsite_badges,IGO,7.0,percentage,IGF 2010 Vilnius.pdf,"PDF 362 (printed 346), Fig. 1, footnote 13",Badge-based distribution; distinct from attendance and remote hubs
+2010,onsite_badges,Media,3.0,percentage,IGF 2010 Vilnius.pdf,"PDF 362 (printed 346), Fig. 1, footnote 13",Badge-based distribution; distinct from attendance and remote hubs
+2010,onsite_badges,Private sector,23.0,percentage,IGF 2010 Vilnius.pdf,"PDF 362 (printed 346), Fig. 1, footnote 13",Badge-based distribution; distinct from attendance and remote hubs
+2012,reported_participants,Civil society,33.0,percentage,IGF 2012 Baku.pdf,PDF 266,Pre-event version date; tentative
+2012,reported_participants,Government,26.0,percentage,IGF 2012 Baku.pdf,PDF 266,Pre-event version date; tentative
+2012,reported_participants,IGO,6.0,percentage,IGF 2012 Baku.pdf,PDF 266,Pre-event version date; tentative
+2012,reported_participants,Internet community,10.0,percentage,IGF 2012 Baku.pdf,PDF 266,Pre-event version date; tentative
+2012,reported_participants,Media,8.0,percentage,IGF 2012 Baku.pdf,PDF 266,Pre-event version date; tentative
+2012,reported_participants,Private sector,17.0,percentage,IGF 2012 Baku.pdf,PDF 266,Pre-event version date; tentative
+2013,onsite,Civil society,46.0,percentage,IGF 2013 Bali.pdf,PDF 19,
+2013,onsite,Government,17.0,percentage,IGF 2013 Bali.pdf,PDF 19,
+2013,onsite,IGO,5.0,percentage,IGF 2013 Bali.pdf,PDF 19,
+2013,onsite,Internet community,7.0,percentage,IGF 2013 Bali.pdf,PDF 19,
+2013,onsite,Media,4.0,percentage,IGF 2013 Bali.pdf,PDF 19,
+2013,onsite,Private sector,21.0,percentage,IGF 2013 Bali.pdf,PDF 19,
+2014,onsite,Civil society,779.0,count,2014 IGF final.pdf,PDF 17,
+2014,onsite,Government,571.0,count,2014 IGF final.pdf,PDF 17,
+2014,onsite,IGO,96.0,count,2014 IGF final.pdf,PDF 17,
+2014,onsite,Media,110.0,count,2014 IGF final.pdf,PDF 17,
+2014,onsite,Private sector,581.0,count,2014 IGF final.pdf,PDF 17,
+2014,onsite,Technical community,266.0,count,2014 IGF final.pdf,PDF 17,
+2015,onsite,Civil society,44.0,percentage,2015 IGF Report Part I.pdf,PDF 374,
+2015,onsite,Government,22.0,percentage,2015 IGF Report Part I.pdf,PDF 374,
+2015,onsite,IGO,4.0,percentage,2015 IGF Report Part I.pdf,PDF 374,
+2015,onsite,Media,8.0,percentage,2015 IGF Report Part I.pdf,PDF 374,
+2015,onsite,Private sector,12.0,percentage,2015 IGF Report Part I.pdf,PDF 374,
+2015,onsite,Technical community,10.0,percentage,2015 IGF Report Part I.pdf,PDF 374,
+2016,online,Civil society,35.4,percentage,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,Stakeholder Group of Online Participants,Only labelled slices
+2016,online,Government,24.1,percentage,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,Stakeholder Group of Online Participants,Only labelled slices
+2016,online,Private sector,18.4,percentage,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,Stakeholder Group of Online Participants,Only labelled slices
+2016,onsite,Civil society,44.5,percentage,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,Stakeholder Group of Onsite Participants,Only labelled slices
+2016,onsite,Government,20.5,percentage,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,Stakeholder Group of Onsite Participants,Only labelled slices
+2016,onsite,Private sector,15.0,percentage,https://intgovforum.org/sites/default/files/inline-images/IGF%202016AttendanceProgrammeStatistics.png,Stakeholder Group of Onsite Participants,Only labelled slices
+2017,online,Civil society,679.0,count,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,
+2017,online,Government,265.0,count,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,
+2017,online,IGO,138.0,count,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,
+2017,online,Private sector,316.0,count,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,
+2017,online,Technical community,263.0,count,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,
+2017,onsite,Civil society,900.0,count,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,
+2017,onsite,Government,409.0,count,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,
+2017,onsite,IGO,124.0,count,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,
+2017,onsite,Media,8.0,count,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,
+2017,onsite,Private sector,294.0,count,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,
+2017,onsite,Technical community,284.0,count,https://intgovforum.org/en/content/igf-2017-attendance-programme-statistics-1,chart3/chart5 pie_data,
+2018,onsite,Civil society,45.0,percentage,https://www.intgovforum.org/system/files/filedepot/102/igf2018_chairssummary_final_21feb_1.pdf,"Table I, p.2",
+2018,onsite,Government,16.0,percentage,https://www.intgovforum.org/system/files/filedepot/102/igf2018_chairssummary_final_21feb_1.pdf,"Table I, p.2",
+2018,onsite,IGO,7.0,percentage,https://www.intgovforum.org/system/files/filedepot/102/igf2018_chairssummary_final_21feb_1.pdf,"Table I, p.2",
+2018,onsite,Media,1.0,percentage,https://www.intgovforum.org/system/files/filedepot/102/igf2018_chairssummary_final_21feb_1.pdf,"Table I, p.2",
+2018,onsite,Private sector,20.0,percentage,https://www.intgovforum.org/system/files/filedepot/102/igf2018_chairssummary_final_21feb_1.pdf,"Table I, p.2",
+2018,onsite,Technical community,11.0,percentage,https://www.intgovforum.org/system/files/filedepot/102/igf2018_chairssummary_final_21feb_1.pdf,"Table I, p.2",
+2019,onsite,Civil society,42.0,percentage,igf_2019_chairs_summary.pdf,PDF 9,
+2019,onsite,Government,18.0,percentage,igf_2019_chairs_summary.pdf,PDF 9,
+2019,onsite,IGO,4.0,percentage,igf_2019_chairs_summary.pdf,PDF 9,
+2019,onsite,Legislator,3.0,percentage,igf_2019_chairs_summary.pdf,PDF 9,
+2019,onsite,Media,3.0,percentage,igf_2019_chairs_summary.pdf,PDF 9,
+2019,onsite,Private sector,19.0,percentage,igf_2019_chairs_summary.pdf,PDF 9,
+2019,onsite,Technical community,11.0,percentage,igf_2019_chairs_summary.pdf,PDF 9,
+2020,online_registrations,Civil society,39.0,percentage,https://www.intgovforum.org/en/filedepot_download/4099/2502,IGF 2020 Progress Report p.13,Published values sum 97%; omitted categories not assumed
+2020,online_registrations,Government,17.0,percentage,https://www.intgovforum.org/en/filedepot_download/4099/2502,IGF 2020 Progress Report p.13,Published values sum 97%; omitted categories not assumed
+2020,online_registrations,IGO,8.0,percentage,https://www.intgovforum.org/en/filedepot_download/4099/2502,IGF 2020 Progress Report p.13,Published values sum 97%; omitted categories not assumed
+2020,online_registrations,Private sector,18.0,percentage,https://www.intgovforum.org/en/filedepot_download/4099/2502,IGF 2020 Progress Report p.13,Published values sum 97%; omitted categories not assumed
+2020,online_registrations,Technical community,15.0,percentage,https://www.intgovforum.org/en/filedepot_download/4099/2502,IGF 2020 Progress Report p.13,Published values sum 97%; omitted categories not assumed
+2021,combined_reported,Civil society,35.0,percentage,IGF 2021 Report Final export.pdf,PDF 51,Rounded; no normalization
+2021,combined_reported,Government,19.0,percentage,IGF 2021 Report Final export.pdf,PDF 51,Rounded; no normalization
+2021,combined_reported,IGO,8.0,percentage,IGF 2021 Report Final export.pdf,PDF 51,Rounded; no normalization
+2021,combined_reported,Legislator,2.0,percentage,IGF 2021 Report Final export.pdf,PDF 51,Rounded; no normalization
+2021,combined_reported,Media,1.0,percentage,IGF 2021 Report Final export.pdf,PDF 51,Rounded; no normalization
+2021,combined_reported,Private sector,25.0,percentage,IGF 2021 Report Final export.pdf,PDF 51,Rounded; no normalization
+2021,combined_reported,Technical community,12.0,percentage,IGF 2021 Report Final export.pdf,PDF 51,Rounded; no normalization
+2022,combined_reported,Civil society,32.0,percentage,IGF2022_summaryreport_final.pdf,PDF 43,Rounded; no normalization
+2022,combined_reported,Government,29.0,percentage,IGF2022_summaryreport_final.pdf,PDF 43,Rounded; no normalization
+2022,combined_reported,IGO,11.0,percentage,IGF2022_summaryreport_final.pdf,PDF 43,Rounded; no normalization
+2022,combined_reported,Media,1.0,percentage,IGF2022_summaryreport_final.pdf,PDF 43,Rounded; no normalization
+2022,combined_reported,Private sector,16.0,percentage,IGF2022_summaryreport_final.pdf,PDF 43,Rounded; no normalization
+2022,combined_reported,Technical community,11.0,percentage,IGF2022_summaryreport_final.pdf,PDF 43,Rounded; no normalization
+2023,combined_reported,Children,1.0,percentage,IGF 2023 Summary Report.pdf,PDF 48,Rounded; no normalization
+2023,combined_reported,Civil society,24.0,percentage,IGF 2023 Summary Report.pdf,PDF 48,Rounded; no normalization
+2023,combined_reported,Government,16.0,percentage,IGF 2023 Summary Report.pdf,PDF 48,Rounded; no normalization
+2023,combined_reported,IGO,6.0,percentage,IGF 2023 Summary Report.pdf,PDF 48,Rounded; no normalization
+2023,combined_reported,Media,2.0,percentage,IGF 2023 Summary Report.pdf,PDF 48,Rounded; no normalization
+2023,combined_reported,Private sector,37.0,percentage,IGF 2023 Summary Report.pdf,PDF 48,Rounded; no normalization
+2023,combined_reported,Technical community,14.0,percentage,IGF 2023 Summary Report.pdf,PDF 48,Rounded; no normalization
+2024,combined_reported,Children,1.0,percentage,IGF 2024 Summary Report Final _0.pdf,PDF 51–52,"2024 uses printed table, not chart"
+2024,combined_reported,Civil society,11.0,percentage,IGF 2024 Summary Report Final _0.pdf,PDF 51–52,"2024 uses printed table, not chart"
+2024,combined_reported,Government,48.0,percentage,IGF 2024 Summary Report Final _0.pdf,PDF 51–52,"2024 uses printed table, not chart"
+2024,combined_reported,IGO,7.0,percentage,IGF 2024 Summary Report Final _0.pdf,PDF 51–52,"2024 uses printed table, not chart"
+2024,combined_reported,Media,1.0,percentage,IGF 2024 Summary Report Final _0.pdf,PDF 51–52,"2024 uses printed table, not chart"
+2024,combined_reported,Private sector,25.0,percentage,IGF 2024 Summary Report Final _0.pdf,PDF 51–52,"2024 uses printed table, not chart"
+2024,combined_reported,Technical community,7.0,percentage,IGF 2024 Summary Report Final _0.pdf,PDF 51–52,"2024 uses printed table, not chart"
+2025,combined_reported,Children,1.0,percentage,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,PDF 61,Rounded; no normalization
+2025,combined_reported,Civil society,32.0,percentage,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,PDF 61,Rounded; no normalization
+2025,combined_reported,Government,27.0,percentage,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,PDF 61,Rounded; no normalization
+2025,combined_reported,IGO,6.0,percentage,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,PDF 61,Rounded; no normalization
+2025,combined_reported,Media,1.0,percentage,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,PDF 61,Rounded; no normalization
+2025,combined_reported,Private sector,19.0,percentage,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,PDF 61,Rounded; no normalization
+2025,combined_reported,Technical community,15.0,percentage,IGF+2025+Summary+Report+final+version+5Aug25-compressed.pdf,PDF 61,Rounded; no normalization

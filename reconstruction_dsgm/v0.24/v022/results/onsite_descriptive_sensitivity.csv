@@ -1,0 +1,3 @@
+case,n,r2_descriptive,slope,years,warning
+preferred_report_values,7,0.5152477900056907,52.335547050878,2007;2008;2015;2019;2023;2024;2025,"descriptive in-sample, not DSGM"
+exclude_conflicting_2024,6,0.827388541146597,48.33227471218742,2007;2008;2015;2019;2023;2025,"descriptive in-sample, not DSGM"

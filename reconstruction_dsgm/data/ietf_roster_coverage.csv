@@ -1,0 +1,61 @@
+meeting,year,roster_rows,past_meetings_total,published_roster_total,coverage,source_url,note
+65,2006,,1264,,missing,,Archived list has no structured country field; not inferred
+66,2006,,1257,,missing,,Archived list has no structured country field; not inferred
+67,2006,,1245,,missing,,Archived list has no structured country field; not inferred
+68,2007,,1193,,missing,,Archived list has no structured country field; not inferred
+69,2007,,1175,,missing,,Archived list has no structured country field; not inferred
+70,2007,,1128,,missing,,Archived list has no structured country field; not inferred
+71,2008,,1174,,missing,,Archived list has no structured country field; not inferred
+72,2008,1181.0,1181,,mode_unspecified,https://www.ietf.org/proceedings/72/attendee.html,"Separate roster denominator, not Past Meetings total"
+73,2008,,962,,missing,,Roster archive table not reliably retrievable
+74,2009,,1185,,missing,,Roster archive table not reliably retrievable
+75,2009,,1124,,missing,,Roster archive table not reliably retrievable
+76,2009,,1152,,missing,,Roster archive table not reliably retrievable
+77,2010,,1248,,missing,,Roster archive table not reliably retrievable
+78,2010,,1192,,missing,,Roster archive table not reliably retrievable
+79,2010,1207.0,1207,,mode_unspecified,https://www.ietf.org/proceedings/79/attendee.html,"Separate roster denominator, not Past Meetings total"
+80,2011,1317.0,1231,,mode_unspecified,https://www.ietf.org/proceedings/80/attendee.html,"Separate roster denominator, not Past Meetings total"
+81,2011,1244.0,1127,,mode_unspecified,https://www.ietf.org/proceedings/81/attendee.html,"Separate roster denominator, not Past Meetings total"
+82,2011,1051.0,948,,mode_unspecified,https://www.ietf.org/proceedings/82/attendee.html,"Separate roster denominator, not Past Meetings total"
+83,2012,1529.0,1395,,mode_unspecified,https://www.ietf.org/proceedings/83/attendee.html,"Separate roster denominator, not Past Meetings total"
+84,2012,1356.0,1199,,mode_unspecified,https://www.ietf.org/proceedings/84/attendee.html,"Separate roster denominator, not Past Meetings total"
+85,2012,1351.0,1157,,mode_unspecified,https://www.ietf.org/proceedings/85/attendee.html,"Separate roster denominator, not Past Meetings total"
+86,2013,1223.0,1115,,mode_unspecified,https://www.ietf.org/proceedings/86/attendee.html,"Separate roster denominator, not Past Meetings total"
+87,2013,1585.0,1435,,mode_unspecified,https://www.ietf.org/proceedings/87/attendee.html,"Separate roster denominator, not Past Meetings total"
+88,2013,1363.0,1189,,mode_unspecified,https://www.ietf.org/proceedings/88/attendee.html,"Separate roster denominator, not Past Meetings total"
+89,2014,1570.0,1400,,mode_unspecified,https://www.ietf.org/proceedings/89/attendee.html,"Separate roster denominator, not Past Meetings total"
+90,2014,1519.0,1237,,mode_unspecified,https://www.ietf.org/proceedings/90/attendee.html,"Separate roster denominator, not Past Meetings total"
+91,2014,1396.0,1470,,mode_unspecified,https://www.ietf.org/proceedings/91/attendee.html,"Separate roster denominator, not Past Meetings total"
+92,2015,1449.0,1642,,mode_unspecified,https://www.ietf.org/proceedings/92/attendee.html,"Separate roster denominator, not Past Meetings total"
+93,2015,1555.0,1774,,mode_unspecified,https://www.ietf.org/proceedings/93/attendee.html,"Separate roster denominator, not Past Meetings total"
+94,2015,1487.0,1677,,mode_unspecified,https://www.ietf.org/proceedings/94/attendee.html,"Separate roster denominator, not Past Meetings total"
+95,2016,1824.0,1657,,mode_unspecified,https://www.ietf.org/proceedings/95/attendee.html,"Separate roster denominator, not Past Meetings total"
+96,2016,1902.0,1791,,mode_unspecified,https://www.ietf.org/proceedings/96/attendee.html,"Separate roster denominator, not Past Meetings total"
+97,2016,1042.0,1409,,mode_unspecified,https://datatracker.ietf.org/meeting/97/proceedings/attendees/,"Separate roster denominator, not Past Meetings total"
+98,2017,1127.0,1442,,mode_unspecified,https://datatracker.ietf.org/meeting/98/proceedings/attendees/,"Separate roster denominator, not Past Meetings total"
+99,2017,1232.0,1736,,mode_unspecified,https://datatracker.ietf.org/meeting/99/proceedings/attendees/,"Separate roster denominator, not Past Meetings total"
+100,2017,1018.0,1486,,mode_unspecified,https://datatracker.ietf.org/meeting/100/proceedings/attendees/,"Separate roster denominator, not Past Meetings total"
+101,2018,1235.0,1810,,mode_unspecified,https://datatracker.ietf.org/meeting/101/proceedings/attendees/,"Separate roster denominator, not Past Meetings total"
+102,2018,1078.0,1625,,mode_unspecified,https://datatracker.ietf.org/meeting/102/proceedings/attendees/,"Separate roster denominator, not Past Meetings total"
+103,2018,880.0,1400,,mode_unspecified,https://datatracker.ietf.org/meeting/103/proceedings/attendees/,"Separate roster denominator, not Past Meetings total"
+104,2019,1213.0,2077,,mode_unspecified,https://datatracker.ietf.org/meeting/104/proceedings/attendees/,"Separate roster denominator, not Past Meetings total"
+105,2019,1103.0,1964,,mode_unspecified,https://datatracker.ietf.org/meeting/105/proceedings/attendees/,"Separate roster denominator, not Past Meetings total"
+106,2019,1009.0,1611,,mode_unspecified,https://datatracker.ietf.org/meeting/106/proceedings/attendees/,"Separate roster denominator, not Past Meetings total"
+107,2020,,701,,missing,,No attendee country table retrieved for IETF 107
+108,2020,1172.0,1102,,mode_unspecified,https://datatracker.ietf.org/meeting/108/proceedings/attendees/,"Separate roster denominator, not Past Meetings total"
+109,2020,1279.0,1061,,mode_unspecified,https://datatracker.ietf.org/meeting/109/proceedings/attendees/,"Separate roster denominator, not Past Meetings total"
+110,2021,1329.0,1327,,mode_unspecified,https://datatracker.ietf.org/meeting/110/proceedings/attendees/,"Separate roster denominator, not Past Meetings total"
+111,2021,1411.0,1409,,mode_unspecified,https://datatracker.ietf.org/meeting/111/proceedings/attendees/,"Separate roster denominator, not Past Meetings total"
+112,2021,1344.0,1344,,mode_unspecified,https://datatracker.ietf.org/meeting/112/proceedings/attendees/,"Separate roster denominator, not Past Meetings total"
+113,2022,1428.0,1290,,mode_unspecified,https://datatracker.ietf.org/meeting/113/proceedings/attendees/,"Separate roster denominator, not Past Meetings total"
+114,2022,1427.0,1297,,mode_unspecified,https://datatracker.ietf.org/meeting/114/proceedings/attendees/,"Separate roster denominator, not Past Meetings total"
+115,2022,1631.0,1515,,mode_unspecified,https://datatracker.ietf.org/meeting/115/proceedings/attendees/,"Separate roster denominator, not Past Meetings total"
+116,2023,1773.0,1579,,mode_unspecified,https://datatracker.ietf.org/meeting/116/proceedings/attendees/,"Separate roster denominator, not Past Meetings total"
+117,2023,1579.0,1434,,mode_unspecified,https://datatracker.ietf.org/meeting/117/proceedings/attendees/,"Separate roster denominator, not Past Meetings total"
+118,2023,1637.0,1637,1637.0,mode_available,https://datatracker.ietf.org/meeting/118/proceedings/attendees/,"Separate roster denominator, not Past Meetings total"
+119,2024,1271.0,1271,1271.0,mode_available,https://datatracker.ietf.org/meeting/119/proceedings/attendees/,"Separate roster denominator, not Past Meetings total"
+120,2024,1385.0,1384,1384.0,mode_available,https://datatracker.ietf.org/meeting/120/proceedings/attendees/,"Separate roster denominator, not Past Meetings total; published roster header differs from table rows"
+121,2024,1483.0,1483,1483.0,mode_available,https://datatracker.ietf.org/meeting/121/proceedings/attendees/,"Separate roster denominator, not Past Meetings total"
+122,2025,1297.0,1297,1297.0,mode_available,https://datatracker.ietf.org/meeting/122/proceedings/attendees/,"Separate roster denominator, not Past Meetings total"
+123,2025,1632.0,1632,1632.0,mode_available,https://datatracker.ietf.org/meeting/123/proceedings/attendees/,"Separate roster denominator, not Past Meetings total"
+124,2025,1626.0,1625,1625.0,mode_available,https://datatracker.ietf.org/meeting/124/proceedings/attendees/,"Separate roster denominator, not Past Meetings total; published roster header differs from table rows"

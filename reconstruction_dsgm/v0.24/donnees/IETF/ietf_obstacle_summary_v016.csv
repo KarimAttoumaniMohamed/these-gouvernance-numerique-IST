@@ -1,0 +1,61 @@
+year,dimension,group,basket,weight_scenario,O_candidate,scenario_min,scenario_max,item_count
+2023,all,All,common4,equal,0.33875000,0.29750000,0.37833333,4
+2023,region,Africa,common4,equal,0.44812500,0.38250000,0.50166667,4
+2023,region,Asia,common4,equal,0.40187500,0.33250000,0.44500000,4
+2023,region,Europe,common4,equal,0.31375000,0.26083333,0.35833333,4
+2023,region,Latin America,common4,equal,0.41687500,0.32666667,0.47916667,4
+2023,region,Middle East,common4,equal,0.42437500,0.38666667,0.46000000,4
+2023,region,North America,common4,equal,0.33375000,0.30750000,0.36916667,4
+2023,region,Oceania,common4,equal,0.36812500,0.32166667,0.41416667,4
+2024,all,All,common4,equal,0.35812500,0.32666667,0.39833333,4
+2024,all,All,extended6,equal,0.34375000,0.31200000,0.38700000,6
+2024,region,Africa,common4,equal,0.59187500,0.51166667,0.64750000,4
+2024,region,Africa,extended6,equal,0.55166667,0.49550000,0.59178571,6
+2024,region,Asia,common4,equal,0.41125000,0.38166667,0.43333333,4
+2024,region,Asia,extended6,equal,0.41625000,0.39650000,0.43200000,6
+2024,region,Europe,common4,equal,0.34250000,0.30333333,0.38583333,4
+2024,region,Europe,extended6,equal,0.33125000,0.29550000,0.37600000,6
+2024,region,Latin America,common4,equal,0.46750000,0.41250000,0.51083333,4
+2024,region,Latin America,extended6,equal,0.46958333,0.43700000,0.49750000,6
+2024,region,Middle East,common4,equal,0.30812500,0.26916667,0.33583333,4
+2024,region,Middle East,extended6,equal,0.34625000,0.30650000,0.37050000,6
+2024,region,North America,common4,equal,0.34062500,0.31416667,0.38500000,4
+2024,region,North America,extended6,equal,0.31791667,0.28550000,0.36850000,6
+2024,region,Oceania,common4,equal,0.34500000,0.29666667,0.39333333,4
+2024,region,Oceania,extended6,equal,0.32958333,0.29700000,0.37450000,6
+2024,sector,Academia,common4,equal,0.36937500,0.31166667,0.41916667,4
+2024,sector,Academia,extended6,equal,0.36083333,0.32450000,0.40150000,6
+2024,sector,Business,common4,equal,0.35437500,0.32666667,0.39416667,4
+2024,sector,Business,extended6,equal,0.33833333,0.30600000,0.38350000,6
+2024,sector,Civil society / not-for-profit,common4,equal,0.38875000,0.34833333,0.44083333,4
+2024,sector,Civil society / not-for-profit,extended6,equal,0.36583333,0.33700000,0.41200000,6
+2024,sector,Government,common4,equal,0.34437500,0.31333333,0.38666667,4
+2024,sector,Government,extended6,equal,0.32291667,0.29450000,0.36850000,6
+2024,sector,None of the above,common4,equal,0.33687500,0.30750000,0.36583333,4
+2024,sector,None of the above,extended6,equal,0.32041667,0.29450000,0.35950000,6
+2025,all,All,common4,equal,0.35312500,0.31916667,0.39416667,4
+2025,all,All,extended6,equal,0.33791667,0.30550000,0.38250000,6
+2025,region,Africa,common4,equal,0.50875000,0.46000000,0.53800000,4
+2025,region,Africa,extended6,equal,0.46416667,0.42600000,0.49650000,6
+2025,region,Asia,common4,equal,0.43062500,0.39166667,0.45833333,4
+2025,region,Asia,extended6,equal,0.43875000,0.41700000,0.45700000,6
+2025,region,Europe,common4,equal,0.34437500,0.29500000,0.39166667,4
+2025,region,Europe,extended6,equal,0.33375000,0.29350000,0.38250000,6
+2025,region,Latin America,common4,equal,0.42500000,0.34833333,0.50000000,4
+2025,region,Latin America,extended6,equal,0.40958333,0.36050000,0.45150000,6
+2025,region,Middle East,common4,equal,0.45562500,0.39583333,0.49150000,4
+2025,region,Middle East,extended6,equal,0.44958333,0.40750000,0.49650000,6
+2025,region,North America,common4,equal,0.31187500,0.28750000,0.35000000,4
+2025,region,North America,extended6,equal,0.28833333,0.25750000,0.33800000,6
+2025,region,Oceania,common4,equal,0.38000000,0.35166667,0.40666667,4
+2025,region,Oceania,extended6,equal,0.34500000,0.30750000,0.41050000,6
+2025,sector,Academia,common4,equal,0.35875000,0.31250000,0.40083333,4
+2025,sector,Academia,extended6,equal,0.34458333,0.31300000,0.38750000,6
+2025,sector,Business,common4,equal,0.34125000,0.31083333,0.38250000,4
+2025,sector,Business,extended6,equal,0.32875000,0.29300000,0.37450000,6
+2025,sector,Civil society / not-for-profit,common4,equal,0.38000000,0.32916667,0.43750000,4
+2025,sector,Civil society / not-for-profit,extended6,equal,0.35541667,0.32000000,0.40900000,6
+2025,sector,Government,common4,equal,0.32625000,0.29750000,0.36333333,4
+2025,sector,Government,extended6,equal,0.31083333,0.28050000,0.35350000,6
+2025,sector,None of the above,common4,equal,0.49437500,0.47166667,0.52833333,4
+2025,sector,None of the above,extended6,equal,0.47208333,0.45400000,0.50600000,6

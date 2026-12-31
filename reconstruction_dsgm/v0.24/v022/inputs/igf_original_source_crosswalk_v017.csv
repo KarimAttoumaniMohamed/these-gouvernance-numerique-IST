@@ -1,0 +1,21 @@
+year,original_participants,original_countries,original_remote,original_youth,original_multilingual,source_participation_assertions,source_country_assertions,original_row_status
+2006,1300+,90,Oui,Oui,Oui,registrations=1350 (reported; p74),,present
+2007,1300+,100,Oui,Oui,Oui,onsite_participants=1363 (reported; p77) ; registrations=2100 (reported; p239),countries_onsite=109 (reported; p77),present
+2008,1300+,100,Oui,Oui,Oui,onsite_participants=1280 (reported; p15) ; remote_participants=522 (reported; p11),countries_onsite=94 (reported; p415),present
+2009,1800+,100,Oui,Oui,Oui,participants_scope_unspecified=1800 (strict_lower_bound; p125),countries_scope_unspecified=112 (reported; p125),present
+2010,1500+,115,Oui,Oui,Oui,registrations=2000 (strict_lower_bound; p361) ; onsite_participants=1451 (reported; p361) ; remote_hub_participants=1300 (strict_lower_bound; p361) ; combined_participants=2750 (strict_lower_bound; p361),countries_combined=107 (reported; p361),present
+2011,2000+,110,Oui (800 hubs),Oui,Oui,badges=2000 (strict_lower_bound; p29) ; onsite_participants=2000 (approximate; p232) ; remote_hub_participants=823 (strict_lower_bound; p29) ; remote_connections=2500 (approximate; p29),countries_remote_connections=89 (reported; p29),present
+2012,1600+,128,Oui,Oui,Oui,onsite_participants=1600 (strict_lower_bound; p19) ; remote_unique_ips=3800 (reported; p6),countries_onsite=128 (reported; p19),present
+2013,1500+,111,Oui,Oui,Oui,badges=2632 (reported; p19) ; remote_connections=1700 (reported; p19),countries_onsite=111 (reported; p19) ; countries_remote_connections=83 (reported; p19),present
+2014,2400+,144,Oui,Oui,Oui,onsite_participants=2403 (reported; p17) ; remote_participants=1291 (reported; p17) ; remote_hub_participants=1852 (estimated; p17) ; combined_participants=3500 (strict_lower_bound; p10),countries_scope_unspecified=144 (reported; p17),present
+2015,2400+,116,Oui (50 hubs),Oui,Oui,registrations=2400 (strict_lower_bound; p6) ; onsite_participants=2137 (reported; p372) ; remote_hub_participants=2000 (reported; p372),countries_registrations=116 (strict_lower_bound; p6) ; countries_onsite=112 (reported; p372),present
+2016,2500+,123,Oui,Oui,Oui,onsite_participants=2000 (strict_lower_bound; p10),countries_onsite=123 (reported; p10),present
+2017,2500+ (site) + 3000 (ligne),142,Oui,Oui,Oui,onsite_participants=2000 (strict_lower_bound; p8),countries_onsite=142 (strict_lower_bound; p10),present
+2018,3000+,143,Oui,Oui,Oui,combined_participants=3000 (strict_lower_bound; p8) ; remote_participants=1000 (approximate; p8),countries_scope_unspecified=143 (reported; p8) ; countries_remote=101 (reported; p8),present
+2019,"3,679 (site) + 2,925 (en ligne)",161,Oui (2925 connectés + 12k vues),Oui,Oui,onsite_participants=3679 (reported; p2) ; remote_participants=2925 (reported; p2),countries_onsite=161 (reported; p2),present
+2020,,,,,,registrations=6149 (reported; p9) ; onsite_participants=0 (structural_zero; p9) ; remote_connections=20929 (reported; p9),countries_registrations=173 (reported; p9),missing_in_original
+2021,"10,000+",175,Oui (hybride),Oui,Oui,registrations=10371 (reported; p10) ; onsite_participants=2700 (strict_lower_bound; p10),countries_registrations=175 (reported; p10),present
+2022,5000 (site) + 3000 (ligne),170,Oui (hybride),Oui,Oui,combined_participants=5120 (reported; p43) ; onsite_participants=2520 (reported; p43) ; remote_participants=2600 (reported; p43),countries_combined=170 (reported; p13),present
+2023,9000+,178,Oui (hybride),Oui,Oui,registrations=11145 (reported; p12) ; onsite_participants=6279 (reported; p48) ; remote_participants=3000 (strict_lower_bound; p48),countries_scope_unspecified=178 (reported; p12) ; countries_onsite=178 (reported; p48),present
+2024,8000+,175,Oui (hybride),Oui,Oui,registrations=11749 (reported; p12) ; onsite_participants=7343 (reported; p51) ; remote_participants=2800 (strict_lower_bound; p51) ; combined_participants=10000 (strict_lower_bound; p51),countries_onsite=144 (reported; p51),present
+2025,,,,,,registrations=9435 (strict_lower_bound; p13) ; onsite_participants=3435 (reported; p61) ; remote_participants=6000 (strict_lower_bound; p61) ; combined_participants=9435 (strict_lower_bound; p61),countries_onsite=165 (reported; p61),missing_in_original
